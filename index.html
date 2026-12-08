@@ -115,6 +115,8 @@ a{color:inherit;text-decoration:none}
 .chips2 span{font-size:3.5cqw;font-weight:700;color:#1F2A44;background:#F6F1E7;border:1px solid #E4DAC4;border-radius:5cqw;padding:1.6cqw 3.2cqw}
 .chips2 i{font-style:normal;color:#C9A45C;font-weight:800;align-self:center;font-size:3.4cqw}
 .stat{margin-top:3.5cqw;text-align:center}
+.facts{margin-top:6cqw}
+.facts .fh{text-align:center;font-size:3.6cqw;font-weight:800;letter-spacing:.12em;color:#A9802F;margin:0 0 1cqw}
 .stat .big{font-size:17cqw;font-weight:900;color:#1F2A44;letter-spacing:-.04em;line-height:1}
 .stat .big em{font-style:normal;color:#A9802F}
 html[lang=en] .stat .big{font-size:13cqw;letter-spacing:-.02em}
@@ -274,6 +276,7 @@ function buildLang() {
     const k = K.episodes[n], e = EN.episodes[n];
     if (!e) continue;
     eps[n] = { ...k, coverTitle: e.coverTitle, closing: e.closing, hook: e.hook, summary: e.summary,
+      facts: k.facts && e.facts ? k.facts.map((b, i) => ({ ...b, ...(e.facts[i] || {}) })) : k.facts,
       blocks: k.blocks.map((b, i) => {
         const o = e.blocks[i]; if (!o) return b;
         const m = { ...b };
@@ -288,9 +291,9 @@ const ready = n => !!W.episodes[n];
 function toggleLang() { LANG = LANG === 'en' ? 'ko' : 'en'; localStorage.setItem(langKey, LANG); if (QS.has('lang')) { QS.delete('lang'); history.replaceState(null, '', location.pathname + (QS.toString() ? '?' + QS : '') + location.hash); } buildLang(); route(); }
 const langBtnLabel = () => LANG === 'en' ? '한국어' : 'English';
 
-function bubble(b) {
-  if (b.sfx) return `<div class="sfx${b.gold ? ' gold' : ''}" style="left:${(b.x / 1080 * 100).toFixed(2)}%;top:${(b.y / 1350 * 100).toFixed(2)}%;font-size:${((b.fs || 70) / 1080 * 100).toFixed(2)}cqw;${b.rot != null ? `--rot:${b.rot}deg;` : ''}">${b.sfx}</div>`;
-  const style = `left:${(b.x / 1080 * 100).toFixed(2)}%;top:${(b.y / 1350 * 100).toFixed(2)}%;${b.tx ? `--tx:${b.tx};` : ''}${b.fs ? `font-size:max(${(b.fs / 1080 * 100).toFixed(2)}cqw,${b.kind === 'shout' ? 15 : 14}px);` : ''}`;
+function bubble(b, H = 1350) {
+  if (b.sfx) return `<div class="sfx${b.gold ? ' gold' : ''}" style="left:${(b.x / 1080 * 100).toFixed(2)}%;top:${(b.y / H * 100).toFixed(2)}%;font-size:${((b.fs || 70) / 1080 * 100).toFixed(2)}cqw;${b.rot != null ? `--rot:${b.rot}deg;` : ''}">${b.sfx}</div>`;
+  const style = `left:${(b.x / 1080 * 100).toFixed(2)}%;top:${(b.y / H * 100).toFixed(2)}%;${b.tx ? `--tx:${b.tx};` : ''}${b.fs ? `font-size:max(${(b.fs / 1080 * 100).toFixed(2)}cqw,${b.kind === 'shout' ? 15 : 14}px);` : ''}`;
   return `<div class="bub${b.think ? ' think' : ''}${b.kind ? ' ' + b.kind : ''}" style="${style}${b.rot != null ? `--rot:${b.rot}deg;` : ''}">${b.who ? `<span class="who">${b.who}</span>` : ''}${nl(b.t)}${b.think ? '<i></i><u></u>' : ''}</div>`;
 }
 
@@ -320,7 +323,7 @@ function renderEp(n) {
   let h = `<div class="bar" id="bar"><a class="btn" href="#">${U.back}</a><div class="t">${U.ep(n)}</div><div class="rt"><button class="lg" onclick="toggleLang()">${LANG === 'en' ? '한' : 'EN'}</button><button class="share" onclick="share(${n})">${U.share}</button></div></div>`;
   for (const b of ep.blocks) {
     if (b.cover) h += `<div class="panel cover"><img src="${b.cover}" alt=""><div class="shade"></div><div class="t"><div class="eyebrow">${W.series}</div><div class="epno">${U.ep(n)}</div><div class="title">${nl(ep.coverTitle || W.titles[n])}</div></div></div>`;
-    else if (b.img) h += `<div class="panel${b.sepia ? ' sepia' : ''}"><img src="${b.img}" alt="" loading="lazy">${b.tag ? `<div class="tag">${b.tag}</div>` : ''}${(b.bubbles || []).map(bubble).join('')}</div>`;
+    else if (b.img) h += `<div class="panel${b.sepia ? ' sepia' : ''}"${b.h ? ` style="aspect-ratio:1080/${b.h}"` : ''}><img src="${b.img}" alt="" loading="lazy">${b.tag ? `<div class="tag">${b.tag}</div>` : ''}${(b.bubbles || []).map(x => bubble(x, b.h || 1350)).join('')}</div>`;
     else if (b.narr) h += `<div class="narr"><div class="bl"></div>${nl(b.narr)}</div>`;
     else if (b.gap) h += `<div class="gap"></div>`;
     else if (b.flow) h += `<div class="info"><div class="it">${b.flow.label || U.flow}</div><div class="ih">${nl(b.flow.title)}</div><div class="flow">${b.flow.steps.map((s, i) => `<div class="st"><div class="n">${i + 1}</div><div><div class="k">${s.k}</div>${s.d ? `<div class="d">${nl(s.d)}</div>` : ''}</div></div>`).join('')}</div></div>`;
@@ -406,9 +409,16 @@ function seasonTOC() {
   return h;
 }
 
+function infoBlock(b) {
+  if (b.narr) return `<div class="narr"><div class="bl"></div>${nl(b.narr)}</div>`;
+  if (b.chips) return `<div class="info"><div class="it">${b.chips.label || U.flow}</div><div class="ih">${nl(b.chips.title)}</div><div class="chips2">${b.chips.items.map(t => `<span>${t}</span>`).join('<i>›</i>')}</div></div>`;
+  if (b.stat) return `<div class="info"><div class="it">${b.stat.label || U.stat}</div><div class="stat"><div class="big">${b.stat.big}</div><div class="d">${nl(b.stat.d)}</div></div></div>`;
+  return '';
+}
 function epExtras(n) {
-  const x = X.ep[n]; if (!x) return ''; const t = T(); let h = '';
+  const x = X.ep[n] || {}; const t = T(); let h = ''; const ep = W.episodes[n];
   if (x.real) h += `<div class="xcard real"><div class="xh">📍 ${t.realH}</div><img src="${x.real.img}" alt="" loading="lazy"><p>${x.real[LANG] || x.real.ko}</p>${n % 4 === 0 ? `<a class="yt" href="${X.youtube}" target="_blank" rel="noopener">▶ ${t.yt}</a>` : ''}</div>`;
+  if (ep && ep.facts) h += `<div class="facts"><div class="fh">📚 ${LANG === 'en' ? 'From the Records' : '기록 노트'}</div>${ep.facts.map(infoBlock).join('')}</div>`;
   if (x.tryit || x.talk) h += `<div class="xcard two">${x.tryit ? `<div class="xi"><div class="xh">✅ ${t.tryH}</div><p>${x.tryit[LANG] || x.tryit.ko}</p></div>` : ''}${x.talk ? `<div class="xi"><div class="xh">💬 ${t.talkH}</div><p>${x.talk[LANG] || x.talk.ko}</p>${LANG === 'ko' && x.talk.en ? `<p class="sub">${x.talk.en}</p>` : ''}</div>` : ''}</div>`;
   return h;
 }
