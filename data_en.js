@@ -2,7 +2,7 @@
 // blocks[] align 1:1 with the Korean blocks. null = no text to change.
 window.WEBTOON_EN = {
   series: "Esther Pak, a Star of Korea",
-  intro: "From a girl with no name\nto Korea's first woman doctor:\nthe story of a woman who was given three names.",
+  intro: "In an age when women were seldom called by name,\nKim Jeom-dong, a third daughter, became Korea's first woman doctor:\nthe story of a woman known by three names.",
   ui: {
     start: "Start with Ep. 1", cont: n => `Continue · Ep. ${n}`,
     starterH: "Meeting Esther for the first time?", starterSub: "The turning points of her life",
@@ -21,16 +21,16 @@ window.WEBTOON_EN = {
     { name: "Part 4", title: "Dr. Esther Pak" },
   ],
   titles: {
-    1: "The Girl With No Name", 2: "A Prayer on a Rainy Night", 3: "The Young Interpreter at Bogu Yeogwan",
+    1: "A Name Seldom Spoken", 2: "A Prayer on a Rainy Night", 3: "The Young Interpreter at Bogu Yeogwan",
     4: "Esther: A New Name", 5: "A Woman Who Works for God",
     6: "The Road to Pyongyang", 7: "1894: Two Farewells", 8: "I Will Not Give Up", 9: "A Korean Student in Baltimore",
     10: "Sixteen Days", 11: "Home to Korea", 12: "Those Who Owe a Debt of Light",
   },
   episodes: {
     1: {
-      coverTitle: "The Girl\nWith No Name",
-      summary: ["Kim Jeom-dong was born on March 16, 1877, in Jeong-dong, Seoul, the third of Kim Hong-taek’s four daughters.", "In her day, Korean women had no names of their own. They were called someone’s daughter, someone’s wife, or someone’s mother.", "Because her father worked for the missionary Henry Appenzeller, Jeom-dong entered Ewha Hakdang, Korea’s first modern school for girls, and learned the Korean Bible and English."],
-      closing: "To a girl who had no name,\nGod\n<em>called her by name</em>",
+      coverTitle: "A Name\nSeldom Spoken",
+      summary: ["Kim Jeom-dong was born on March 16, 1877, in Jeong-dong, Seoul, the third of Kim Hong-taek’s four daughters.", "In her day, Korean women had names but were rarely called by them. They were known as someone’s daughter, wife, or mother, and their place was far below that of men.", "Because her father worked for the missionary Henry Appenzeller, Jeom-dong entered Ewha Hakdang, Korea’s first modern school for girls, and learned the Korean Bible and English."],
+      closing: "In an age when she was only someone’s daughter,\nGod\n<em>called Jeom-dong by name</em>",
       hook: "“Why did Jeom-dong kneel down on that rainy night?” — Haeun",
       blocks: [
         null,
@@ -41,9 +41,10 @@ window.WEBTOON_EN = {
         { stat: { label: "A new memorial in the Smith family plot", big: "<em>2018</em>", d: "Pak Yeo-seon was buried\nin the Smith family plot in Baltimore.\nEven the Smith family does not know\nhow he came to rest there.\n\nOn April 3, 2018, with the Smith family’s permission\nand the help of anonymous Methodists,\na new memorial honoring\nYeo-seon and Esther Pak was erected.\n(Dedicated on April 21)" } },
         { narr: "Haeun’s question opens\n<b>the story of one woman.</b>\n\nLet’s go back more than 140 years,\nto Seoul in the days of Joseon." },
         { tag: "March 16, 1877 · Jeong-dong, Seoul", bubbles: [{ t: "Another… girl." }, { t: "But look\nhow beautiful she is." }] },
-        { narr: "To Kim Hong-taek and his wife of the Yeonan Lee clan,\na poor family with four daughters,\na <b>third daughter</b> was born.\nShe was simply called “Jeom-dong.”" },
-        { stat: { label: "A Korean woman’s name in those days", big: "<em>No</em> name", d: "As a child, “so-and-so’s daughter.”\nMarried, “so-and-so’s wife.”\nWith a son, “so-and-so’s mother.”\n\n“Korean women have no names.”\n— Rosetta Hall’s diary, October 20, 1890" } },
-        { narr: "To have no name\nwas to be <b>as if you did not exist.</b>\nJeom-dong, too,\nwas a child the world would forget." },
+        { narr: "To Kim Hong-taek and his wife of the Yeonan Lee clan,\na poor family with four daughters,\na <b>third daughter</b> was born.\nHer name was <b>Jeom-dong.</b>\nBut few would ever call her by it." },
+        { stat: { label: "A Korean woman’s name in those days", big: "A name <em>unspoken</em>", d: "Even with a name,\na girl was “so-and-so’s daughter,”\na wife “so-and-so’s wife,”\nand a mother “so-and-so’s mother.”\n\n“They are called ‘Little one’ or ‘Pretty one,’\nand only after bearing a son\nare they called by his name, like ‘Changsik’s mother.’”\n— Rosetta Hall’s diary, October 20, 1890" } },
+        { narr: "Not to be called by name\nmeant <b>not to be treated as a full person.</b>\nA woman was there to serve and sacrifice for men,\nnot regarded as their equal." },
+        { chips: { label: "A woman’s place in 1870s Korea", title: "Far below\nthe place of men", items: ["Housework, not schooling", "Kept apart from men and the outside", "No male doctor when sick", "Titles instead of names"] } },
         { tag: "1886 · A missionary home in Jeong-dong", bubbles: [{ t: "Mrs. Scranton\nhas opened a school\njust for girls!", who: "Rev. Appenzeller" }, { t: "(A school…\nfor girls?)" }] },
         { narr: "Her father, Kim Hong-taek,\nworked in the home of <b>Henry Appenzeller</b>,\nthe first Methodist missionary to Korea.\nThere his eyes began to open\nto a whole new world." },
         { narr: "The girls’ school would give\nnot only lessons but <b>rice and clothes.</b>\nPoor as he was, the father valued learning,\nand he decided to send his daughter." },
@@ -56,7 +57,7 @@ window.WEBTOON_EN = {
         { narr: "And remarkably,\nthe daughters of this poor home\neach left <b>a name of her own.</b>" },
         { stat: { label: "The four Kim sisters", big: "Sisters with <em>names</em>", d: "Older sister Maria Kim (1873-1921)\nstudied at Jeongsin Girls’ School after marriage\nand from 1896 taught at her alma mater,\ndevoted to women’s education and evangelism.\n\nYounger sister Bae-se Kim (1886-1944)\nwas the first to complete Severance’s nurse training\nand became Korea’s first fully trained nurse.\n\nAnd the third daughter, Jeom-dong…" } },
         null,
-        { bubbles: [{ t: "A girl who didn’t even have a name…\nreally became a doctor?" }, { t: "She really did.\nAnd she was given\nnot one name, but three.", who: "Pastor" }] },
+        { bubbles: [{ t: "Jeom-dong, the third daughter…\nreally became a doctor?" }, { t: "She really did.\nAnd she would come to be known\nby three names.", who: "Pastor" }] },
       ],
     },
   },
