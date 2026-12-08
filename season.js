@@ -17,6 +17,8 @@ window.WEBTOON_X = {
       talk: { ko: '요즘 내 마음을 가장 두렵게 하는 것은 무엇인가요? 그 두려움을 하나님께 어떻게 말씀드릴 수 있을까요?', en: 'What makes you most afraid these days? How could you tell God about that fear?' } },
     3: { tryit: { ko: '이번 주, 아프거나 외로운 사람 한 명에게 안부 전화나 카드를 보내 보기', en: 'This week, call or send a card to one person who is sick or lonely.' },
       talk: { ko: '내가 누군가를 돕고 싶다고 느낀 때는 언제였나요? 그 마음이 어떤 꿈이 될 수 있을까요?', en: 'When did you feel you wanted to help someone? What dream could that feeling become?' } },
+    4: { tryit: { ko: '이번 주, 기쁜 일도 속상한 일도 숨김없이 담아 하나님께 편지 한 통 써 보기', en: 'This week, write one honest letter to God about both your joys and your hurts.' },
+      talk: { ko: '에스더처럼 내 마음이 난로처럼 ‘빨갛게 달아오르는’ 때는 언제인가요? 어떻게 하면 유리처럼 맑고 세상처럼 넓은 마음이 될까요?', en: 'When does your heart get “red hot” like Esther’s stove? How can it become clear as glass and wide as the world?' } },
   },
   // 시즌 퀴즈 (정답·해설은 소책자 문장 기준). 시즌 1 퀴즈는 1~3화 완성 후 추가
   quiz: {
