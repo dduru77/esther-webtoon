@@ -1,0 +1,652 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex,nofollow">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>조선의 별, 박에스더 · 베다니 웹툰</title>
+<meta name="description" content="베다니 한인연합감리교회 웹툰 「조선의 별, 박에스더」 모바일판">
+<meta property="og:title" content="조선의 별, 박에스더 · 베다니 웹툰">
+<meta property="og:description" content="조선 최초의 여의사 박에스더의 생애를 쉽고 따뜻하게 풀어낸 베다니 웹툰">
+<meta property="og:image" content="https://dduru77.github.io/esther-webtoon/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:url" content="https://dduru77.github.io/esther-webtoon/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="베다니 웹툰">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="apple-touch-icon" href="icon180.png">
+<link rel="icon" type="image/png" href="favicon.png">
+<meta name="theme-color" content="#F6F1E7">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html{background:#ECE5D6}
+body{font-family:'Pretendard',-apple-system,'Apple SD Gothic Neo',sans-serif;color:#1F2638;-webkit-font-smoothing:antialiased;-webkit-tap-highlight-color:transparent;word-break:keep-all;overflow-wrap:break-word}
+a{color:inherit;text-decoration:none}
+.app{max-width:600px;margin:0 auto;background:#F6F1E7;min-height:100vh;position:relative}
+.wrap{container-type:inline-size}
+/* 상단바 */
+.bar{position:sticky;top:0;z-index:10;display:flex;align-items:center;justify-content:space-between;height:52px;padding:0 14px;background:rgba(246,241,231,.94);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border-bottom:1px solid #E4DAC4;transition:transform .25s}
+.bar.hide{transform:translateY(-100%)}
+.bar .t{font-size:15px;font-weight:700;color:#1F2A44;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:60%}
+.bar button,.bar a.btn{background:none;border:0;font:inherit;font-size:14px;font-weight:600;color:#6B6252;padding:8px 6px;cursor:pointer}
+/* 홈 */
+.hero{position:relative}
+.hero img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover}
+.hero .shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(246,241,231,.94) 0%,rgba(246,241,231,.6) 30%,rgba(246,241,231,0) 50%,rgba(246,241,231,0) 78%,#F6F1E7 100%)}
+.hero .tx{position:absolute;left:0;right:0;top:9%;text-align:center;padding:0 20px}
+.hero .ey{font-size:13px;font-weight:600;letter-spacing:.3em;color:#9A7A3E}
+.hero h1{margin-top:14px;font-size:clamp(30px,9cqw,46px);font-weight:800;letter-spacing:-.03em;color:#1F2A44;line-height:1.2}
+.hero p{margin-top:14px;font-size:15px;line-height:1.6;color:#3A4156;white-space:pre-line}
+.cta{display:flex;gap:10px;padding:4px 20px 8px}
+.cta a{flex:1;text-align:center;padding:15px 10px;border-radius:14px;font-size:16px;font-weight:700}
+.cta .p{background:#1F2A44;color:#fff}
+.cta .s{background:#fff;border:1.5px solid #D9C9A3;color:#1F2A44}
+.sec{padding:34px 20px 8px}
+.sec h2{font-size:19px;font-weight:800;letter-spacing:-.02em;color:#1F2A44}
+.sec .sub{margin-top:4px;font-size:13.5px;color:#7C7466}
+.chips{display:flex;gap:10px;overflow-x:auto;padding:14px 20px 6px;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch}
+.chips::-webkit-scrollbar{display:none}
+.chip{flex:0 0 150px;scroll-snap-align:start;background:#fff;border:1px solid #E4DAC4;border-radius:16px;padding:14px;min-height:112px;display:flex;flex-direction:column;justify-content:space-between}
+.chip .n{font-size:12px;font-weight:700;color:#A9802F;letter-spacing:.06em}
+.chip .q{margin-top:6px;font-size:14.5px;font-weight:600;line-height:1.4;color:#1F2A44}
+.chip.off{opacity:.55}
+.part{margin:14px 20px 0;background:#fff;border:1px solid #E4DAC4;border-radius:16px;overflow:hidden}
+.part summary{list-style:none;cursor:pointer;padding:16px 18px;display:flex;align-items:center;gap:12px}
+.part summary::-webkit-details-marker{display:none}
+.part .pn{flex:0 0 auto;font-size:12px;font-weight:800;color:#fff;background:#C9A45C;border-radius:8px;padding:4px 8px}
+.part .pt{flex:1;font-size:15.5px;font-weight:700;color:#1F2A44;line-height:1.35}
+.part .cnt{font-size:12.5px;color:#9A917F}
+.part[open] summary{border-bottom:1px solid #EFE7D6}
+.ep-row{display:flex;align-items:center;gap:12px;padding:13px 18px;border-top:1px solid #F3EDE0}
+.ep-row:first-of-type{border-top:0}
+.ep-row .no{flex:0 0 44px;font-size:13px;font-weight:700;color:#A9802F}
+.ep-row .q{flex:1;font-size:14.5px;line-height:1.4;color:#1F2A44}
+.ep-row .tag{font-size:11.5px;color:#9A917F;white-space:nowrap}
+.ep-row .tag.new{color:#fff;background:#1F2A44;border-radius:6px;padding:3px 7px;font-weight:700}
+.ep-row.off .q{color:#9A917F}
+.home-foot{padding:44px 20px 60px;text-align:center}
+.home-foot img{width:210px;mix-blend-mode:multiply;opacity:.9}
+.home-foot p{margin-top:10px;font-size:12px;color:#9A917F}
+.home-foot .vc{margin-top:14px;font-size:11.5px;letter-spacing:.02em;color:#A79E8B;font-variant-numeric:tabular-nums;min-height:16px;opacity:0;transition:opacity .4s}
+.home-foot .vc.on{opacity:1}
+.home-foot .vc b{font-weight:700;color:#8A7F68}
+.home-foot .vc i{display:inline-block;width:3px;height:3px;border-radius:50%;background:#CFC6B2;margin:0 9px;vertical-align:middle;font-style:normal}
+/* 에피소드 (모든 크기는 화면 폭 기준 cqw) */
+.panel{position:relative;width:100%;aspect-ratio:1080/1350;overflow:hidden;container-type:inline-size}
+.panel img{display:block;width:100%;height:100%;object-fit:cover}
+.gap{height:6.48cqw}
+.cover .shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(246,241,231,.92) 0%,rgba(246,241,231,.55) 30%,rgba(246,241,231,0) 48%)}
+.cover .t{position:absolute;left:0;right:0;top:11.1cqw;text-align:center}
+.cover .eyebrow{font-size:3.15cqw;font-weight:600;letter-spacing:.32em;color:#9A7A3E}
+.cover .epno{display:inline-block;margin-top:3.1cqw;font-size:2.8cqw;font-weight:700;letter-spacing:.2em;color:#fff;background:#1F2A44;border-radius:4cqw;padding:1.1cqw 2.8cqw}
+.cover .title{margin-top:3.3cqw;font-size:6.67cqw;line-height:1.32;font-weight:800;letter-spacing:-.02em;color:#1F2A44}
+.narr{padding:10.2cqw 8.9cqw;text-align:center;font-size:4.26cqw;line-height:1.62;font-weight:500;letter-spacing:-.01em;color:#2A3146}
+.narr b{font-weight:700;color:#1F2A44;background:linear-gradient(transparent 62%,#EBD9A8 62%)}
+.narr .bl{width:5.2cqw;height:.37cqw;background:#C9A45C;margin:0 auto 4.3cqw;border-radius:2px}
+.bub{position:absolute;background:#fff;border:.28cqw solid #1F2638;border-radius:4.3cqw;padding:2.2cqw 3.5cqw;font-size:3.89cqw;line-height:1.42;font-weight:600;letter-spacing:-.02em;text-align:center;white-space:nowrap;box-shadow:0 .55cqw 0 rgba(31,38,56,.12)}
+.bub:after{content:'';position:absolute;width:2.8cqw;height:2.8cqw;background:#fff;border-right:.28cqw solid #1F2638;border-bottom:.28cqw solid #1F2638;bottom:-1.6cqw;left:var(--tx,50%);transform:translateX(-50%) rotate(45deg)}
+.think{border-radius:5.6cqw}
+.think:after{display:none}
+.think i,.think u{position:absolute;background:#fff;border:.28cqw solid #1F2638;border-radius:50%}
+.think i{width:2.4cqw;height:2.4cqw;bottom:-3.2cqw;left:var(--tx,50%)}
+.think u{width:1.5cqw;height:1.5cqw;bottom:-5.4cqw;left:calc(var(--tx,50%) + 1.5cqw)}
+.bub.inner{border-style:dashed;color:#4A5066;font-weight:500;background:rgba(255,255,255,.93)}
+.bub.inner:after{display:none}
+.bub.whisper{font-size:3.3cqw;font-weight:500;color:#3A4156}
+.bub.shout{font-size:4.6cqw;font-weight:800;border-width:.5cqw;border-radius:2.2cqw;background:#FFF9E6;transform:rotate(var(--rot,-2deg))}
+.bub.shout:after{background:#FFF9E6;border-width:.5cqw}
+.sfx{position:absolute;font-weight:900;letter-spacing:-.02em;color:#fff;-webkit-text-stroke:.45cqw #1F2638;paint-order:stroke fill;transform:rotate(var(--rot,-8deg));white-space:nowrap;text-shadow:0 .5cqw 0 rgba(31,38,56,.18)}
+.sfx.gold{color:#F2C94C}
+.nav .h{margin-top:1.4cqw;font-size:3.1cqw;color:#7C7466;font-weight:500}
+.who{display:block;font-size:2.4cqw;font-weight:700;color:#9A7A3E;margin-bottom:.4cqw;letter-spacing:.04em}
+/* 정보 카드 */
+.info{margin:2cqw 6.5cqw 4cqw;background:#fff;border:1px solid #E4DAC4;border-radius:3.5cqw;padding:6cqw 6cqw 5cqw;box-shadow:0 1cqw 3cqw rgba(31,42,68,.06)}
+.info .it{font-size:2.6cqw;font-weight:700;letter-spacing:.24em;color:#A9802F;text-align:center}
+.info .ih{margin-top:1.6cqw;font-size:4.6cqw;font-weight:800;color:#1F2A44;text-align:center;letter-spacing:-.02em;line-height:1.35}
+.flow{margin-top:4.5cqw;position:relative}
+.flow .st{display:flex;gap:3.6cqw;align-items:flex-start;padding:2.6cqw 0;position:relative}
+.flow .st:not(:last-child):before{content:'';position:absolute;left:3.7cqw;top:9.6cqw;bottom:-2.6cqw;width:.35cqw;background:#E8DCC0}
+.flow .n{flex:0 0 7.4cqw;height:7.4cqw;border-radius:50%;background:#1F2A44;color:#fff;font-size:3.4cqw;font-weight:800;display:flex;align-items:center;justify-content:center;position:relative;z-index:1}
+.flow .k{font-size:4.1cqw;font-weight:800;color:#1F2A44;line-height:1.3}
+.flow .d{margin-top:.8cqw;font-size:3.5cqw;line-height:1.55;color:#4A5066}
+.chips2{margin-top:4.5cqw;display:flex;flex-wrap:wrap;gap:2cqw;justify-content:center}
+.chips2 span{font-size:3.5cqw;font-weight:700;color:#1F2A44;background:#F6F1E7;border:1px solid #E4DAC4;border-radius:5cqw;padding:1.6cqw 3.2cqw}
+.chips2 i{font-style:normal;color:#C9A45C;font-weight:800;align-self:center;font-size:3.4cqw}
+.stat{margin-top:3.5cqw;text-align:center}
+.stat .big{font-size:17cqw;font-weight:900;color:#1F2A44;letter-spacing:-.04em;line-height:1}
+.stat .big em{font-style:normal;color:#A9802F}
+html[lang=en] .stat .big{font-size:13cqw;letter-spacing:-.02em}
+.stat .d{margin-top:2.5cqw;font-size:3.8cqw;line-height:1.6;color:#4A5066}
+.sum{margin:6cqw 6.5cqw 0;background:#1F2A44;border-radius:3.5cqw;padding:6cqw 6.5cqw;color:#fff}
+.sum .it{font-size:2.6cqw;font-weight:700;letter-spacing:.24em;color:#E3C47E}
+.sum ol{list-style:none;margin-top:3cqw;counter-reset:s}
+.sum li{counter-increment:s;display:flex;gap:3cqw;font-size:3.9cqw;line-height:1.55;padding:1.6cqw 0;border-top:1px solid rgba(255,255,255,.12)}
+.sum li:first-child{border-top:0}
+.sum li:before{content:counter(s);flex:0 0 auto;font-weight:800;color:#E3C47E}
+.panel.sepia img{filter:sepia(.55) saturate(.8) brightness(1.03)}
+.panel .tag{position:absolute;left:4cqw;top:4cqw;background:rgba(31,42,68,.85);color:#fff;font-size:2.8cqw;font-weight:700;border-radius:2cqw;padding:1.2cqw 2.6cqw;letter-spacing:.05em}
+.closing{padding:11cqw 7.4cqw 6.5cqw;text-align:center;font-size:5.56cqw;line-height:1.45;font-weight:800;letter-spacing:-.025em;color:#1F2A44}
+.closing em{font-style:normal;color:#A9802F}
+.nav{display:flex;gap:2.6cqw;padding:2cqw 7.4cqw 0}
+.nav a,.nav span{flex:1;display:block;border:2px solid #D9C9A3;border-radius:2.6cqw;padding:4cqw 3cqw;text-align:center;background:#FBF8F1}
+.nav .k{font-size:2.6cqw;font-weight:700;letter-spacing:.2em;color:#A9802F}
+.nav .q{margin-top:1.3cqw;font-size:3.9cqw;font-weight:700;color:#1F2A44;line-height:1.35}
+.nav span{opacity:.6}
+.nav span .q{color:#7C7466}
+.toc{display:block;margin:4cqw 7.4cqw 0;text-align:center;padding:3.6cqw;border-radius:2.6cqw;background:#1F2A44;color:#fff;font-size:3.9cqw;font-weight:700}
+.efoot{padding:8.3cqw 0 10cqw;text-align:center}
+.efoot img{width:38.9cqw;mix-blend-mode:multiply;opacity:.92}
+.efoot .s{margin-top:2cqw;font-size:2.2cqw;color:#8A8577}
+/* 캡처 모드(카톡용 긴 이미지) */
+.capture html,.capture{background:#F6F1E7}
+.capture .app{max-width:none}
+.capture .bar,.capture .toc,.capture .share{display:none}
+.lang{position:absolute;top:14px;right:14px;z-index:3;background:rgba(255,255,255,.88);border:1px solid #D9C9A3;border-radius:999px;padding:7px 13px;font:inherit;font-size:13px;font-weight:700;color:#1F2A44;cursor:pointer;letter-spacing:.02em}
+.bar .rt{display:flex;align-items:center;gap:4px}
+.bar .lg{border:1px solid #D9C9A3 !important;border-radius:999px;padding:5px 10px !important;font-size:12.5px !important;color:#1F2A44 !important}
+html[lang=en] .bub{letter-spacing:-.01em}
+html[lang=en] .narr{letter-spacing:0}
+html[lang=en] .narr,html[lang=en] .closing,html[lang=en] .sum li{text-wrap:pretty}
+.capture .lang,.capture .lg{display:none}
+html.capture{scrollbar-width:none}
+html.capture::-webkit-scrollbar,.capture ::-webkit-scrollbar{display:none;width:0}
+/* 시즌 · 퀴즈 · 카드 */
+.part.season .pn{background:#1F2A44}
+.part.season .pt small{display:block;margin-top:3px;font-size:12.5px;font-weight:500;color:#6B6355}
+.sbadge{flex:0 0 auto;font-size:12px;font-weight:800;border-radius:999px;padding:4px 9px}
+.sbadge.done{background:#EAF3E6;color:#3E7B3A}.sbadge.lock{background:#F3EEE3}
+.part.locked .ep-row{opacity:.6}
+.lockrow{margin:10px 16px 2px;padding:10px 12px;border-radius:12px;background:#FBF6EA;font-size:13px;color:#6B6252;line-height:1.5}
+.lockrow a{color:#A9802F;font-weight:800;white-space:nowrap}
+.partlabel{padding:12px 18px 4px;font-size:11.5px;font-weight:800;letter-spacing:.04em;color:#A9802F}
+.ep-row.rd .no{color:#B9AE97}
+.ep-row.quizrow{background:#FBF6EA}.ep-row.quizrow .no{color:#A9802F;font-weight:900}
+.xcard{margin:0 6.5cqw 4.5cqw;background:#fff;border:1px solid #E4DAC4;border-radius:3.5cqw;overflow:hidden;box-shadow:0 1cqw 3cqw rgba(31,42,68,.06)}
+.xcard .xh{font-size:3.1cqw;font-weight:800;color:#A9802F;letter-spacing:.02em}
+.xcard.real .xh{padding:4.4cqw 5.5cqw 3cqw}
+.xcard.real img{display:block;width:100%}
+.xcard.real p{padding:3.6cqw 5.5cqw 4.6cqw;font-size:3.7cqw;line-height:1.55;color:#2A3146}
+.xcard .yt{display:block;margin:0 5.5cqw 4.6cqw;padding:3cqw;text-align:center;border-radius:2.4cqw;background:#F6F1E7;color:#B3261E;font-weight:800;font-size:3.5cqw}
+.xcard.two{padding:1cqw 0}
+.xcard .xi{padding:4cqw 5.5cqw}.xcard .xi+.xi{border-top:1px dashed #E4DAC4}
+.xcard .xi p{margin-top:2cqw;font-size:4cqw;line-height:1.55;font-weight:600;color:#1F2A44}
+.xcard .xi p.sub{margin-top:1.4cqw;font-size:3.3cqw;font-weight:500;color:#7C7466}
+.quizgo{display:block;margin:0 6.5cqw 4cqw;padding:5cqw;border-radius:3.5cqw;background:linear-gradient(135deg,#1F2A44,#34436B);color:#fff;text-align:center}
+.quizgo .k{font-size:2.8cqw;font-weight:800;letter-spacing:.3em;color:#E9C77B}
+.quizgo .q{margin-top:1.6cqw;font-size:4.4cqw;font-weight:800;line-height:1.4}
+.quizgo .h{margin-top:1.4cqw;font-size:3.2cqw;color:#D9D3C4}
+.nav a.skipnext{opacity:.75}
+.quizbox{padding:24px 22px 40px;text-align:center}
+.quizbox .qimg img{width:100%;border-radius:18px;aspect-ratio:16/10;object-fit:cover}
+.quizbox h2{margin-top:18px;font-size:21px;font-weight:800;line-height:1.45;color:#1F2A44;letter-spacing:-.02em}
+.quizbox p{margin-top:10px;font-size:15px;line-height:1.6;color:#4A5066}
+.pre{white-space:pre-line}
+.qtag{margin-top:16px;font-size:12.5px;font-weight:800;letter-spacing:.1em;color:#A9802F}
+.qbtn{display:block;width:100%;margin-top:14px;padding:16px;border-radius:14px;border:0;font:inherit;font-size:16.5px;font-weight:800;cursor:pointer;text-align:center}
+.qbtn.p{background:#1F2A44;color:#fff}.qbtn.p:disabled{opacity:.35}
+.qbtn.link{background:none;color:#7C7466;font-weight:600;font-size:14.5px;text-decoration:underline}
+.qprog{height:6px;border-radius:9px;background:#E9E1CF;overflow:hidden}.qprog span{display:block;height:100%;background:#C9A45C}
+.quizbox.q{text-align:left}.quizbox.q h2{font-size:20px}
+.ox{display:flex;gap:12px;margin-top:20px}.ox button{flex:1;padding:22px 8px;border-radius:16px;border:2px solid #E4DAC4;background:#fff;font:inherit;font-size:19px;font-weight:900;color:#1F2A44;cursor:pointer}
+.mc{margin-top:18px;display:flex;flex-direction:column;gap:10px}.mc button{display:flex;gap:12px;align-items:center;text-align:left;padding:15px 16px;border-radius:14px;border:2px solid #E4DAC4;background:#fff;font:inherit;font-size:16px;font-weight:600;color:#1F2A44;line-height:1.4;cursor:pointer}
+.mc button b{flex:0 0 28px;height:28px;border-radius:50%;background:#F3EEE3;display:flex;align-items:center;justify-content:center;font-size:14px}
+.hint{font-size:13.5px!important;color:#9A917F!important}
+.ord{margin-top:12px;display:flex;flex-direction:column;gap:10px}.ord button{position:relative;padding:15px 50px 15px 16px;border-radius:14px;border:2px solid #E4DAC4;background:#fff;font:inherit;font-size:16px;font-weight:700;color:#1F2A44;text-align:left;cursor:pointer}
+.ord button i{position:absolute;right:14px;top:50%;transform:translateY(-50%);width:28px;height:28px;border-radius:50%;font-style:normal;font-weight:900;display:flex;align-items:center;justify-content:center}
+.ord button.on{border-color:#C9A45C;background:#FBF6EA}.ord button.on i{background:#C9A45C;color:#fff}
+button.right{border-color:#3E9B4F!important;background:#EAF6EC!important}button.bad{border-color:#D0584C!important;background:#FBECEA!important}
+.fb{margin-top:18px;padding:16px;border-radius:16px;background:#fff;border:1px solid #E4DAC4}
+.fb .who{font-size:12px;font-weight:800;color:#A9802F}.fb .say{margin-top:4px;font-size:17px;font-weight:800;color:#1F2A44}
+.fb.no .say{color:#B3261E}.fb p{font-size:15px!important}
+.fb .epl{display:inline-block;margin-top:10px;font-size:13.5px;font-weight:700;color:#A9802F}
+.big{font-size:84px;font-weight:900;color:#1F2A44;line-height:1}.big small{font-size:30px;color:#9A917F}.big.ok{color:#A9802F}
+.review{margin-top:18px;text-align:left;background:#fff;border:1px solid #E4DAC4;border-radius:16px;padding:14px 16px}
+.review .xh,.certbox .xh{font-size:13px;font-weight:800;color:#A9802F;margin-bottom:6px}
+.review a{display:block;padding:9px 0;border-top:1px solid #F0E9DA;font-size:14.5px;font-weight:600;color:#1F2A44}
+.certbox{margin-top:18px;background:#fff;border:1px solid #E4DAC4;border-radius:16px;padding:16px}
+.certbox input{width:100%;padding:14px;border-radius:12px;border:1.5px solid #D9C9A3;font:inherit;font-size:16px;text-align:center}
+.certimg{width:100%;margin-top:14px;border-radius:12px}
+.capture .quizgo,.capture .xcard .yt{display:none}
+/* 디자인 개선: 작은 글씨 최소 크기와 대비 */
+.bub{font-size:max(3.89cqw,14.5px)}.bub.whisper{font-size:max(3.3cqw,14px)}.bub.inner{font-size:max(3.3cqw,14px)}.bub.shout{font-size:max(4.6cqw,16px)}
+.who{font-size:max(2.4cqw,11px);color:#80601D}
+.info .it,.nav .k{font-size:max(2.6cqw,11.5px);color:#80601D}.sum .it{font-size:max(2.6cqw,11.5px)}
+.nav .h{font-size:max(3.1cqw,12.5px);color:#5F5849}
+.efoot .s{font-size:max(2.2cqw,11px);color:#6B6355}
+.xcard .xh{font-size:max(3.1cqw,12.5px);color:#80601D}.xcard .xi p.sub{color:#5F5849}
+.flow .d,.chips2 span{font-size:max(3.5cqw,13.5px)}
+.hero .ey,.chip .n,.ep-row .no,.partlabel,.quizbox .qtag,.qtag,.fb .who,.review .xh,.certbox .xh{color:#80601D}
+.sec .sub,.part .pt small,.home-foot p,.part .cnt,.ep-row .tag,.ep-row.off .q{color:#6B6355}
+.partlabel{font-size:12px}.part .pt small{font-size:12.5px}.home-foot p{font-size:12.5px}
+/* 썸네일 목차 */
+.ep-row{gap:12px;padding:10px 14px}
+.ep-row .th{flex:0 0 92px;height:55px;border-radius:8px;object-fit:cover;background:#EFE7D6}
+.ep-row .th.ph{display:flex;align-items:center;justify-content:center;font-size:20px;color:#C9B98F}
+.ep-row .mid{flex:1;min-width:0}.ep-row .mid .no{display:block;font-size:12px;font-weight:800;margin-bottom:2px}
+.ep-row .mid .q{display:block}
+.ep-row.rd .th{opacity:.55}
+.sban{display:block;width:100%;height:110px;object-fit:cover;border-bottom:1px solid #EFE7D6}
+.part.season summary{flex-wrap:nowrap}
+/* 읽기 진행 막대 · 끝 '다음 화' 버튼 */
+#prog{position:fixed;left:0;top:0;height:3px;width:0;background:#C9A45C;z-index:20;transition:width .1s}
+#fnext{position:fixed;left:50%;bottom:calc(16px + env(safe-area-inset-bottom));transform:translate(-50%,140%);z-index:20;background:#1F2A44;color:#fff;border-radius:999px;padding:13px 22px;font-size:15px;font-weight:800;box-shadow:0 8px 24px rgba(31,42,68,.28);transition:transform .25s;white-space:nowrap;max-width:92vw;overflow:hidden;text-overflow:ellipsis}
+#fnext.show{transform:translate(-50%,0)}
+.capture #prog,.capture #fnext{display:none}
+.pbtnwrap{padding:4px 20px 0}.pbtn{width:100%;padding:12px;border-radius:12px;border:1.5px dashed #C9A45C;background:#FBF6EA;color:#80601D;font:inherit;font-size:14px;font-weight:800;cursor:pointer}
+.qbtn.ghost{background:#fff;border:1.5px solid #D9C9A3;color:#1F2A44;font-size:15px}
+.pastebox{margin-top:16px;text-align:left;background:#fff;border:1px solid #E4DAC4;border-radius:16px;padding:14px 16px}.pastebox .xh{font-size:13px;font-weight:800;color:#80601D}
+.pastebox input{width:100%;margin-top:8px;padding:12px;border-radius:10px;border:1.5px solid #D9C9A3;font:inherit;font-size:14px}
+#toast{position:fixed;left:50%;bottom:calc(84px + env(safe-area-inset-bottom));transform:translate(-50%,30px);opacity:0;z-index:40;background:#1F2A44;color:#fff;border-radius:999px;padding:12px 20px;font-size:14.5px;font-weight:700;transition:.25s;pointer-events:none;max-width:90vw;text-align:center}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+.capture .pbtnwrap{display:none}
+</style>
+</head>
+<body>
+<div id="prog"></div><a id="fnext" href="#" style="display:none"></a>
+<div class="app wrap" id="app"></div>
+<script src="data.js?v=202611082155"></script>
+<script src="data_en.js?v=202611082155"></script>
+<script src="season.js?v=202611082155"></script>
+<script>
+const K = window.WEBTOON, EN = window.WEBTOON_EN;
+const QS = new URLSearchParams(location.search);
+const CAPTURE = QS.has('capture');
+if (CAPTURE) document.documentElement.classList.add('capture');
+const langKey = 'esther-webtoon-lang';
+let LANG = QS.get('lang') || localStorage.getItem(langKey) || 'ko';
+if (LANG !== 'en') LANG = 'ko';
+const app = document.getElementById('app');
+const nl = s => s.replace(/\n/g, '<br>');
+const lastKey = 'esther-webtoon-last';
+const UI_KO = { start: '1화부터 보기', cont: n => `이어 보기 · ${n}화`, starterH: '박에스더를 처음 만난다면', starterSub: '그녀의 생애를 바꾼 결정적 장면들',
+  tocH: '전체 목차', tocSub: '4부 · 12화', cnt: n => `${n}화`, read: '보기', soon: '준비 중', ep: n => `제${n}화`, epShort: n => `${n}화`,
+  back: '← 목차', share: '공유', copied: '링크를 복사했어요', sum: '오늘의 정리', prev: 'PREV', next: 'NEXT EPISODE', nextSoon: 'NEXT EPISODE · 준비 중', toc: '전체 목차 보기', restart: '처음부터 다시 보기',
+  foot: `웹툰 「${K.series}」 · 모바일판`, homeFoot: '웹툰 「조선의 별, 박에스더」 · 원작 박대성 『조선 최초의 여의사 박에스더』', flow: '한눈에 보기', stat: '기억하기', siteTitle: '조선의 별, 박에스더 · 베다니 웹툰' };
+let W, U;
+function buildLang() {
+  document.documentElement.lang = LANG;
+  if (LANG !== 'en') { W = K; U = UI_KO; return; }
+  U = EN.ui;
+  const eps = {};
+  for (const n in K.episodes) {
+    const k = K.episodes[n], e = EN.episodes[n];
+    if (!e) continue;
+    eps[n] = { ...k, coverTitle: e.coverTitle, closing: e.closing, hook: e.hook, summary: e.summary,
+      blocks: k.blocks.map((b, i) => {
+        const o = e.blocks[i]; if (!o) return b;
+        const m = { ...b };
+        if (o.bubbles) m.bubbles = (b.bubbles || []).map((x, j) => ({ ...x, ...(o.bubbles[j] || {}), who: x.who ? (o.bubbles[j] && o.bubbles[j].who) || x.who : undefined }));
+        for (const f of ['narr', 'flow', 'chips', 'stat', 'tag']) if (o[f]) m[f] = o[f];
+        return m;
+      }) };
+  }
+  W = { ...K, series: EN.series, intro: EN.intro, titles: EN.titles, parts: K.parts.map((p, i) => ({ ...p, ...EN.parts[i] })), episodes: eps };
+}
+const ready = n => !!W.episodes[n];
+function toggleLang() { LANG = LANG === 'en' ? 'ko' : 'en'; localStorage.setItem(langKey, LANG); if (QS.has('lang')) { QS.delete('lang'); history.replaceState(null, '', location.pathname + (QS.toString() ? '?' + QS : '') + location.hash); } buildLang(); route(); }
+const langBtnLabel = () => LANG === 'en' ? '한국어' : 'English';
+
+function bubble(b) {
+  if (b.sfx) return `<div class="sfx${b.gold ? ' gold' : ''}" style="left:${(b.x / 1080 * 100).toFixed(2)}%;top:${(b.y / 1350 * 100).toFixed(2)}%;font-size:${((b.fs || 70) / 1080 * 100).toFixed(2)}cqw;${b.rot != null ? `--rot:${b.rot}deg;` : ''}">${b.sfx}</div>`;
+  const style = `left:${(b.x / 1080 * 100).toFixed(2)}%;top:${(b.y / 1350 * 100).toFixed(2)}%;${b.tx ? `--tx:${b.tx};` : ''}${b.fs ? `font-size:max(${(b.fs / 1080 * 100).toFixed(2)}cqw,${b.kind === 'shout' ? 15 : 14}px);` : ''}`;
+  return `<div class="bub${b.think ? ' think' : ''}${b.kind ? ' ' + b.kind : ''}" style="${style}${b.rot != null ? `--rot:${b.rot}deg;` : ''}">${b.who ? `<span class="who">${b.who}</span>` : ''}${nl(b.t)}${b.think ? '<i></i><u></u>' : ''}</div>`;
+}
+
+function renderHome() {
+  document.title = U.siteTitle;
+  const last = +localStorage.getItem(lastKey) || 0;
+  const firstReady = Object.keys(W.episodes).map(Number).sort((a, b) => a - b)[0];
+  let h = `<div class="hero"><img src="cover.jpg" alt=""><div class="shade"></div><button class="lang" onclick="toggleLang()">${langBtnLabel()}</button>
+    <div class="tx"><div class="ey">BETHANY WEBTOON</div><h1>${W.series}</h1><p>${W.intro}</p></div></div>
+    <div class="cta"><a class="p" href="#ep-${firstReady}">${U.start}</a>${last && ready(last) ? `<a class="s" href="#ep-${last}">${U.cont(last)}</a>` : ''}</div>
+    <div class="sec"><h2>${U.starterH}</h2><div class="sub">${U.starterSub}</div></div>
+    <div class="chips">${W.starter.map(n => ready(n)
+      ? `<a class="chip" href="#ep-${n}"><div class="n">${U.ep(n)}</div><div class="q">${W.titles[n]}</div></a>`
+      : `<div class="chip off"><div class="n">${U.ep(n)} · ${U.soon}</div><div class="q">${W.titles[n]}</div></div>`).join('')}</div>
+    <div class="sec"><h2>${U.tocH}</h2><div class="sub">${U.tocSub} · ${T().allSeasons}</div></div><div class="pbtnwrap"><button class="pbtn" onclick="shareProgress()">${PTT().btn}</button></div>`;
+  h += seasonTOC();
+  h += `<div class="home-foot"><img src="logo.png" alt="Bethany Korean United Methodist Church"><p>${U.homeFoot}</p><div class="vc" id="vc"></div></div>`;
+  app.innerHTML = h; paintVC();
+  window.scrollTo(0, 0);
+}
+
+function renderEp(n) {
+  const ep = W.episodes[n];
+  if (!ep) { location.hash = ''; return; }
+  localStorage.setItem(lastKey, n); if (!CAPTURE) markRead(n);
+  document.title = `${U.ep(n)} ${W.titles[n]} · ${LANG === 'en' ? 'Bethany Webtoon' : '베다니 웹툰'}`;
+  let h = `<div class="bar" id="bar"><a class="btn" href="#">${U.back}</a><div class="t">${U.ep(n)}</div><div class="rt"><button class="lg" onclick="toggleLang()">${LANG === 'en' ? '한' : 'EN'}</button><button class="share" onclick="share(${n})">${U.share}</button></div></div>`;
+  for (const b of ep.blocks) {
+    if (b.cover) h += `<div class="panel cover"><img src="${b.cover}" alt=""><div class="shade"></div><div class="t"><div class="eyebrow">${W.series}</div><div class="epno">${U.ep(n)}</div><div class="title">${nl(ep.coverTitle || W.titles[n])}</div></div></div>`;
+    else if (b.img) h += `<div class="panel${b.sepia ? ' sepia' : ''}"><img src="${b.img}" alt="" loading="lazy">${b.tag ? `<div class="tag">${b.tag}</div>` : ''}${(b.bubbles || []).map(bubble).join('')}</div>`;
+    else if (b.narr) h += `<div class="narr"><div class="bl"></div>${nl(b.narr)}</div>`;
+    else if (b.gap) h += `<div class="gap"></div>`;
+    else if (b.flow) h += `<div class="info"><div class="it">${b.flow.label || U.flow}</div><div class="ih">${nl(b.flow.title)}</div><div class="flow">${b.flow.steps.map((s, i) => `<div class="st"><div class="n">${i + 1}</div><div><div class="k">${s.k}</div>${s.d ? `<div class="d">${nl(s.d)}</div>` : ''}</div></div>`).join('')}</div></div>`;
+    else if (b.chips) h += `<div class="info"><div class="it">${b.chips.label || U.flow}</div><div class="ih">${nl(b.chips.title)}</div><div class="chips2">${b.chips.items.map(t => `<span>${t}</span>`).join('<i>›</i>')}</div></div>`;
+    else if (b.stat) h += `<div class="info"><div class="it">${b.stat.label || U.stat}</div><div class="stat"><div class="big">${b.stat.big}</div><div class="d">${nl(b.stat.d)}</div></div></div>`;
+  }
+  if (ep.summary) h += `<div class="sum"><div class="it">${U.sum}</div><ol>${ep.summary.map(s => `<li><span>${s}</span></li>`).join('')}</ol></div>`;
+  const prev = n - 1, next = n + 1;
+  h += `<div class="closing">${nl(ep.closing)}</div>${epExtras(n)}${seasonGateNav(n)}<div class="nav">`;
+  if (prev >= 1 && !CAPTURE) h += ready(prev) ? `<a href="#ep-${prev}"><div class="k">${U.prev}</div><div class="q">${U.ep(prev)}</div></a>` : `<span><div class="k">${U.prev}</div><div class="q">${U.ep(prev)}</div></span>`;
+  const gate = seasonGateNav(n) !== '';
+  if (next <= 63) h += ready(next) ? `<a href="#ep-${next}"${gate ? ' class="skipnext"' : ''}><div class="k">${gate ? T().justNext : U.next}</div><div class="q">${U.ep(next)} · ${W.titles[next]}</div>${ep.hook ? `<div class="h">${ep.hook}</div>` : ''}</a>` : `<span><div class="k">${U.nextSoon}</div><div class="q">${U.ep(next)} · ${W.titles[next]}</div>${ep.hook ? `<div class="h">${ep.hook}</div>` : ''}</span>`;
+  if (next > 63) h += `<a href="#ep-1"><div class="k">THE END</div><div class="q">${U.restart}</div></a>`;
+  h += `</div><a class="toc" href="#">${U.toc}</a><div class="efoot"><img src="logo.png" alt="Bethany Korean United Methodist Church"><div class="s">${U.foot}</div></div>`;
+  app.innerHTML = h;
+  fitBubbles(); if (document.fonts && document.fonts.ready) document.fonts.ready.then(fitBubbles);
+  window.scrollTo(0, 0);
+  let lastY = 0; const bar = document.getElementById('bar');
+  const pb = document.getElementById('prog'), fn = document.getElementById('fnext');
+  const nx = (n < 63 && ready(n + 1) && seasonGateNav(n) === '') ? `#ep-${n + 1}` : (seasonGateNav(n) ? `#quiz-${seasonOf(n).n}` : (n >= 63 ? '#ep-1' : ''));
+  if (fn) { fn.style.display = nx ? '' : 'none'; fn.href = nx; fn.textContent = nx.startsWith('#quiz') ? `${T().quiz(seasonOf(n).n)} →` : n >= 63 ? U.restart : `${U.ep(n + 1)} →`; }
+  window.onscroll = () => { const y = window.scrollY; if (bar) bar.classList.toggle('hide', y > lastY && y > 120); lastY = y; const H = document.documentElement.scrollHeight - innerHeight; const r = H > 0 ? y / H : 0; if (pb) pb.style.width = (r * 100).toFixed(1) + '%'; if (fn) { const nv = document.querySelector('.nav'); const navIn = nv && nv.getBoundingClientRect().top < innerHeight - 20; fn.classList.toggle('show', r > .7 && !navIn); } };
+}
+
+async function share(n) {
+  const url = location.href.split('#')[0].split('?')[0] + (LANG === 'en' ? '?lang=en' : '') + '#ep-' + n;
+  const data = { title: LANG === 'en' ? `Bethany Webtoon · Episode ${n}` : `베다니 웹툰 제${n}화`, text: W.titles[n], url };
+  try { if (navigator.share) await navigator.share(data); else { await navigator.clipboard.writeText(url); alert(U.copied); } } catch (e) {}
+}
+
+// ===== 시즌 · 퀴즈 · 화별 카드 =====
+const X = window.WEBTOON_X || { seasons: [], ep: {}, quiz: {} };
+const QK = 'esther-webtoon-quiz', SKIPK = 'esther-webtoon-skip', READK = 'esther-webtoon-read', NAMEK = 'esther-webtoon-name';
+const jget = (k, d) => { try { return JSON.parse(localStorage.getItem(k)) ?? d; } catch (e) { return d; } };
+const jset = (k, v) => localStorage.setItem(k, JSON.stringify(v));
+const QT = {
+  ko: { season: n => `시즌 ${n}`, eps: (a, b) => `${a}~${b}화`, lockT: n => `시즌 ${n} 퀴즈를 풀면 열려요`, open: '열림', done: '수료',
+    read: (a, b) => `${a}/${b}화 읽음`, quiz: n => `시즌 ${n} 퀴즈`, quizGo: n => `시즌 ${n} 완주! 퀴즈 풀고 다음 시즌 열기`, quizSub: '10문제 중 6개 이상 맞히면 다음 시즌이 열려요',
+    justNext: '퀴즈 없이 다음 화 보기', lockH: '잠깐! 다음 시즌은 퀴즈를 풀면 열려요', lockP: (s) => `시즌 ${s} 내용을 퀴즈로 한 번 정리해 볼까요?\n10문제 중 6개 이상이면 통과예요. 몇 번이든 다시 도전할 수 있어요.`,
+    takeQuiz: '퀴즈 풀러 가기', skip: '그냥 볼게요', start: '시작하기', qof: (i, t) => `${i} / ${t}`, o: 'O 맞아요', x: 'X 아니에요', check: '확인', next: '다음 문제', result: '결과 보기',
+    orderHint: '순서대로 눌러 주세요. 다시 누르면 취소돼요.', right: ['정답! 나 천재 아니야?', '딩동댕~!', '와, 완전 정답!'], wrong: '근데 그건 왜 그런 거예요?', host: '하민', dad: '아빠',
+    score: (s, t) => `${t}문제 중 ${s}개 정답`, pass: '통과! 다음 시즌이 열렸어요', fail: '아쉬워요! 6개 이상이면 열려요', retry: '다시 도전', review: '다시 보면 좋은 화', goNext: n => `시즌 ${n} 시작하기`,
+    cert: '수료 카드 만들기', namePh: '이름을 적어 주세요', save: '카드 저장·공유', certT: '수료 카드', certLine: (s) => `시즌 ${s} 수료`, home: '목차로',
+    intro: n => `시즌 ${n}에서 배운 예배 이야기를\n퀴즈로 정리해 볼까요?`, readMore: '이 내용은', inEp: n => `${n}화에 있어요`,
+    realH: '실제 기록에서는', tryH: '이번 주에 해 보기', talkH: '가족과 나눌 질문', yt: '박에스더 이야기 더 보기', allSeasons: '시즌별 보기', partLabel: '소책자' },
+  en: { season: n => `Season ${n}`, eps: (a, b) => `Ep. ${a}–${b}`, lockT: n => `Unlocks after the Season ${n} quiz`, open: 'Open', done: 'Completed',
+    read: (a, b) => `${a}/${b} read`, quiz: n => `Season ${n} Quiz`, quizGo: n => `Season ${n} complete! Take the quiz to unlock the next season`, quizSub: 'Get 6 out of 10 right to unlock the next season',
+    justNext: 'Skip the quiz and keep reading', lockH: 'Hold on! The next season unlocks with a quiz', lockP: (s) => `Want to review Season ${s} with a quick quiz?\nGet 6 out of 10 to pass. You can retry as many times as you like.`,
+    takeQuiz: 'Take the quiz', skip: 'Just let me read', start: 'Start', qof: (i, t) => `${i} / ${t}`, o: 'O  True', x: 'X  False', check: 'Check', next: 'Next', result: 'See results',
+    orderHint: 'Tap in order. Tap again to undo.', right: ['Correct! Am I a genius or what?', 'Ding-ding-ding!', 'Totally right!'], wrong: 'Wait, but why is that?', host: 'Hamin', dad: 'Dad',
+    score: (s, t) => `${s} of ${t} correct`, pass: 'You passed! The next season is unlocked', fail: 'So close! You need 6 to pass', retry: 'Try again', review: 'Episodes worth another look', goNext: n => `Start Season ${n}`,
+    cert: 'Make my completion card', namePh: 'Your name', save: 'Save / share card', certT: 'Completion Card', certLine: (s) => `Season ${s} Completed`, home: 'Contents',
+    intro: n => `Ready to review what you learned\nin Season ${n}?`, readMore: 'Find this in', inEp: n => `Episode ${n}`,
+    realH: 'At the Real Bethany', tryH: 'Try It This Sunday', talkH: 'Talk About It as a Family', yt: 'Watch Bethany worship videos', allSeasons: 'By Season', partLabel: 'Book' },
+};
+const T = () => QT[LANG] || QT.ko;
+const seasonOf = n => X.seasons.find(s => n >= s.eps[0] && n <= s.eps[1]);
+const quizPassed = s => (jget(QK, {})[s] || 0) >= ((X.quiz[s] || {}).pass || 6);
+const seasonUnlocked = s => s <= 1 || !X.quiz[s - 1] || quizPassed(s - 1) || (jget(SKIPK, {})[s] === true);
+function markRead(n) { const r = jget(READK, []); if (!r.includes(n)) { r.push(n); jset(READK, r); } }
+
+function seasonTOC() {
+  const t = T(); const rd = jget(READK, []);
+  let h = '';
+  X.seasons.forEach((s, i) => {
+    const st = s[LANG] || s.ko; const [a, b] = s.eps; const eps = []; for (let k = a; k <= b; k++) eps.push(k);
+    const nread = eps.filter(k => rd.includes(k)).length; const un = seasonUnlocked(s.n); const passed = quizPassed(s.n);
+    const badge = passed ? `<span class="sbadge done">✓ ${t.done}</span>` : !un ? `<span class="sbadge lock">🔒</span>` : '';
+    h += `<details class="part season${un ? '' : ' locked'}"${i === 0 ? ' open' : ''}><summary><span class="pn">${t.season(s.n)}</span><span class="pt">${st.title}<small>${t.eps(a, b)} · ${t.partLabel} ${st.parts}${nread ? ` · ${t.read(nread, eps.length)}` : ''}</small></span>${badge}</summary><img class="sban" src="thumb_s${s.n}.webp" alt="" loading="lazy" onerror="this.remove()">`;
+    if (!un) h += `<div class="lockrow">🔒 ${t.lockT(s.n - 1)} <a href="#quiz-${s.n - 1}">${t.takeQuiz} →</a></div>`;
+    let lastPart = null;
+    for (const k of eps) {
+      const p = W.parts.find(pp => pp.eps.includes(k));
+      if (p && p !== lastPart) { h += `<div class="partlabel">${p.name} · ${p.title}</div>`; lastPart = p; }
+      const href = un ? `#ep-${k}` : `#lock-${s.n}-${k}`;
+      const th = `<img class="th" src="thumb_ep${String(k).padStart(2, '0')}.webp" alt="" loading="lazy" onerror="this.outerHTML='<span class=&quot;th ph&quot;>✦</span>'">`;
+      h += ready(k) ? `<a class="ep-row${rd.includes(k) ? ' rd' : ''}" href="${href}">${th}<span class="mid"><span class="no">${U.epShort(k)}</span><span class="q">${W.titles[k]}</span></span><span class="tag new">${rd.includes(k) ? '✓' : U.read}</span></a>`
+        : `<div class="ep-row off"><span class="th ph">✦</span><span class="mid"><span class="no">${U.epShort(k)}</span><span class="q">${W.titles[k]}</span></span><span class="tag">${U.soon}</span></div>`;
+    }
+    if (X.quiz[s.n]) h += `<a class="ep-row quizrow" href="#quiz-${s.n}"><span class="no">Q</span><span class="q">${t.quiz(s.n)}${passed ? ' ✓' : ''}</span><span class="tag new">GO</span></a>`;
+    h += `</details>`;
+  });
+  return h;
+}
+
+function epExtras(n) {
+  const x = X.ep[n]; if (!x) return ''; const t = T(); let h = '';
+  if (x.real) h += `<div class="xcard real"><div class="xh">📍 ${t.realH}</div><img src="${x.real.img}" alt="" loading="lazy"><p>${x.real[LANG] || x.real.ko}</p>${n % 4 === 0 ? `<a class="yt" href="${X.youtube}" target="_blank" rel="noopener">▶ ${t.yt}</a>` : ''}</div>`;
+  if (x.tryit || x.talk) h += `<div class="xcard two">${x.tryit ? `<div class="xi"><div class="xh">✅ ${t.tryH}</div><p>${x.tryit[LANG] || x.tryit.ko}</p></div>` : ''}${x.talk ? `<div class="xi"><div class="xh">💬 ${t.talkH}</div><p>${x.talk[LANG] || x.talk.ko}</p>${LANG === 'ko' && x.talk.en ? `<p class="sub">${x.talk.en}</p>` : ''}</div>` : ''}</div>`;
+  return h;
+}
+
+function seasonGateNav(n) {
+  const s = seasonOf(n); if (!s || n !== s.eps[1] || !X.quiz[s.n] || quizPassed(s.n) || CAPTURE) return '';
+  const t = T();
+  return `<a class="quizgo" href="#quiz-${s.n}"><div class="k">QUIZ</div><div class="q">${t.quizGo(s.n)}</div><div class="h">${t.quizSub}</div></a>`;
+}
+
+function renderLock(s, k) {
+  const t = T(); document.title = t.quiz(s - 1);
+  app.innerHTML = `<div class="bar" id="bar"><a class="btn" href="#">${U.back}</a><div class="t">${t.season(s)}</div><div class="rt"></div></div>
+    <div class="quizbox"><div class="qimg"><img src="lock.jpg" alt=""></div><h2>${t.lockH}</h2><p class="pre">${t.lockP(s - 1)}</p>
+    <a class="qbtn p" href="#quiz-${s - 1}">${t.takeQuiz}</a>
+    <label class="qbtn ghost">${PTT().cardBtn}<input type="file" accept="image/*" hidden onchange="unlockByCard(this,${s},${k})"></label>
+    <div class="pastebox"><div class="xh">${PTT().pasteH}</div><p class="hint">${PTT().hint}</p><input id="plink" placeholder="${PTT().pastePh}"><button class="qbtn ghost" onclick="pasteProgress('#ep-${k}')">${PTT().pasteGo}</button></div>
+    <button class="qbtn link" onclick="skipSeason(${s},${k})">${t.skip}</button></div>`;
+  window.scrollTo(0, 0);
+}
+function skipSeason(s, k) { const sk = jget(SKIPK, {}); sk[s] = true; jset(SKIPK, sk); location.hash = '#ep-' + k; }
+
+let QS_ = null;
+function shuffle(a) { const b = a.slice(); for (let i = b.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [b[i], b[j]] = [b[j], b[i]]; } return b; }
+function renderQuiz(s) {
+  const Q = X.quiz[s]; if (!Q) { location.hash = ''; return; }
+  const t = T(); document.title = t.quiz(s);
+  QS_ = { s, i: -1, score: 0, wrong: [], pick: [], answered: false };
+  app.innerHTML = `<div class="bar" id="bar"><a class="btn" href="#">${U.back}</a><div class="t">${t.quiz(s)}</div><div class="rt"><button class="lg" onclick="toggleLang()">${LANG === 'en' ? '한' : 'EN'}</button></div></div><div id="qz"></div>`;
+  document.getElementById('qz').innerHTML = `<div class="quizbox"><div class="qimg"><img src="lock.jpg" alt=""></div><div class="qtag">${t.season(s)} · ${(X.seasons[s - 1][LANG] || X.seasons[s - 1].ko).title}</div><h2 class="pre">${t.intro(s)}</h2><p>${t.quizSub}</p><button class="qbtn p" onclick="qNext()">${t.start}</button></div>`;
+  window.scrollTo(0, 0);
+}
+function qNext() {
+  const Q = X.quiz[QS_.s]; QS_.i++; QS_.answered = false; QS_.pick = [];
+  if (QS_.i >= Q.q.length) return qResult();
+  const t = T(); const it = Q.q[QS_.i]; const L = it[LANG] || it.ko;
+  let body = '';
+  if (it.type === 'ox') body = `<div class="ox"><button onclick="qAns(true)">${t.o}</button><button onclick="qAns(false)">${t.x}</button></div>`;
+  else if (it.type === 'mc') { QS_.mcp = it.fixed ? L.o.map((o, k) => k) : shuffle(L.o.map((o, k) => k)); body = `<div class="mc">${QS_.mcp.map((k, j) => `<button data-k="${k}" onclick="qAns(${k})"><b>${j + 1}</b>${L.o[k]}</button>`).join('')}</div>`; }
+  else if (it.type === 'order') { QS_.ord = shuffle(L.o.map((o, k) => k)); body = `<p class="hint">${t.orderHint}</p><div class="ord" id="ord">${QS_.ord.map(k => `<button data-k="${k}" onclick="qOrd(${k},this)">${L.o[k]}<i></i></button>`).join('')}</div><button class="qbtn p" id="ordok" disabled onclick="qAns('order')">${t.check}</button>`; }
+  document.getElementById('qz').innerHTML = `<div class="quizbox q"><div class="qprog"><span style="width:${(QS_.i / Q.q.length * 100).toFixed(0)}%"></span></div><div class="qtag">${t.qof(QS_.i + 1, Q.q.length)}</div><h2>${L.q}</h2>${body}<div id="fb"></div></div>`;
+  window.scrollTo(0, 0);
+}
+function qOrd(k, el) {
+  const p = QS_.pick; const at = p.indexOf(k);
+  if (QS_.answered) return;
+  if (at >= 0) p.splice(at, 1); else p.push(k);
+  document.querySelectorAll('#ord button').forEach(b => { const kk = +b.dataset.k; const ix = p.indexOf(kk); b.classList.toggle('on', ix >= 0); b.querySelector('i').textContent = ix >= 0 ? ix + 1 : ''; });
+  document.getElementById('ordok').disabled = p.length !== QS_.ord.length;
+}
+function qAns(v) {
+  if (QS_.answered) return; QS_.answered = true;
+  const Q = X.quiz[QS_.s]; const it = Q.q[QS_.i]; const L = it[LANG] || it.ko; const t = T();
+  let ok;
+  if (it.type === 'order') ok = QS_.pick.every((k, i) => k === i);
+  else ok = v === it.a;
+  if (ok) QS_.score++; else QS_.wrong.push(QS_.i);
+  document.querySelectorAll('.quizbox.q button').forEach(b => b.disabled = true);
+  if (it.type === 'ox') { const bs = document.querySelectorAll('.ox button'); bs[it.a ? 0 : 1].classList.add('right'); if (!ok) bs[v ? 0 : 1].classList.add('bad'); }
+  if (it.type === 'mc') { const bk = k => document.querySelector(`.mc button[data-k="${k}"]`); bk(it.a).classList.add('right'); if (!ok) bk(v).classList.add('bad'); }
+  if (it.type === 'order') document.querySelectorAll('#ord button').forEach(b => b.classList.add(ok ? 'right' : 'bad'));
+  const last = QS_.i === Q.q.length - 1;
+  document.getElementById('fb').innerHTML = `<div class="fb ${ok ? 'ok' : 'no'}"><div class="who">${ok ? t.host : t.dad}</div><div class="say">${ok ? t.right[QS_.i % t.right.length] : t.wrong}</div><p>${L.ex}</p><a href="#ep-${it.ep}" class="epl">${t.readMore} ${t.inEp(it.ep)}</a></div><button class="qbtn p" onclick="qNext()">${last ? t.result : t.next}</button>`;
+  document.getElementById('fb').scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+}
+function qResult() {
+  const s = QS_.s; const Q = X.quiz[s]; const t = T(); const sc = QS_.score; const tot = Q.q.length; const pass = sc >= Q.pass;
+  const best = jget(QK, {}); if (!best[s] || sc > best[s]) { best[s] = sc; jset(QK, best); }
+  const nextS = X.seasons[s]; const wrongEps = [...new Set(QS_.wrong.map(i => Q.q[i].ep))];
+  let h = `<div class="quizbox"><div class="big ${pass ? 'ok' : ''}">${sc}<small>/${tot}</small></div><h2>${pass ? t.pass : t.fail}</h2><p>${t.score(sc, tot)}</p>`;
+  if (wrongEps.length) h += `<div class="review"><div class="xh">${t.review}</div>${wrongEps.map(e => `<a href="#ep-${e}">${U.ep(e)} · ${W.titles[e]}</a>`).join('')}</div>`;
+  if (pass) h += `<div class="certbox"><div class="xh">🎓 ${t.certT}</div><input id="cname" placeholder="${t.namePh}" value="${(localStorage.getItem(NAMEK) || '').replace(/"/g, '')}" maxlength="16"><button class="qbtn p" onclick="makeCert(${s},${sc},${tot})">${t.cert}</button><div id="certout"></div></div>`
+    + (nextS ? `<a class="qbtn p" href="#ep-${nextS.eps[0]}">${t.goNext(nextS.n)}</a>` : '') + `<button class="qbtn ghost" onclick="shareProgress()">${PTT().btn}</button>`;
+  else h += `<button class="qbtn p" onclick="renderQuiz(${s})">${t.retry}</button>`;
+  h += `<a class="qbtn link" href="#">${t.home}</a></div>`;
+  document.getElementById('qz').innerHTML = h; window.scrollTo(0, 0);
+}
+async function makeCert(s, sc, tot) {
+  const t = T(); const name = (document.getElementById('cname').value || '').trim(); localStorage.setItem(NAMEK, name);
+  const st = X.seasons[s - 1][LANG] || X.seasons[s - 1].ko;
+  const c = document.createElement('canvas'); c.width = 1080; c.height = 1350; const g = c.getContext('2d');
+  try { await document.fonts.ready; } catch (e) {}
+  const F = (w, z) => `${w} ${z}px Pretendard, 'Apple SD Gothic Neo', sans-serif`;
+  g.fillStyle = '#1F2A44'; g.fillRect(0, 0, 1080, 1350);
+  g.strokeStyle = '#C9A45C'; g.lineWidth = 6; g.strokeRect(50, 50, 980, 1250); g.lineWidth = 2; g.strokeRect(70, 70, 940, 1210);
+  const img = new Image(); img.src = 'lock.jpg';
+  await new Promise(r => { img.onload = r; img.onerror = r; });
+  if (img.naturalWidth) { g.save(); g.beginPath(); g.arc(540, 420, 190, 0, Math.PI * 2); g.clip(); g.drawImage(img, 540 - 240, 420 - 300, 480, 600); g.restore(); g.strokeStyle = '#C9A45C'; g.lineWidth = 6; g.beginPath(); g.arc(540, 420, 190, 0, Math.PI * 2); g.stroke(); }
+  g.textAlign = 'center'; g.fillStyle = '#C9A45C'; g.font = F(700, 34); g.fillText(LANG === 'en' ? 'BETHANY WAY, METHODIST WAY' : '베다니다움 감리교다움', 540, 160);
+  g.fillStyle = '#fff'; g.font = F(800, 74); g.fillText(t.certLine(s), 540, 720);
+  g.fillStyle = '#E9DDBE'; g.font = F(600, 40); g.fillText(st.title, 540, 790);
+  g.fillStyle = '#fff'; g.font = F(800, 88); g.fillText(name || (LANG === 'en' ? 'Bethany Friend' : '베다니 가족'), 540, 950);
+  g.fillStyle = '#C9A45C'; g.fillRect(340, 985, 400, 3);
+  g.fillStyle = '#E9DDBE'; g.font = F(500, 36); g.fillText(t.score(sc, tot), 540, 1060);
+  const d = new Date(); g.font = F(500, 30); g.fillText(LANG === 'en' ? d.toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' }) : `${d.getFullYear()}년 ${d.getMonth() + 1}월 ${d.getDate()}일`, 540, 1110);
+  g.fillStyle = '#fff'; g.font = F(700, 34); g.fillText(LANG === 'en' ? 'Bethany Korean United Methodist Church' : '베다니 한인연합감리교회', 540, 1220);
+  const tag = certTag(s, sc); g.textAlign = 'right'; g.fillStyle = 'rgba(233,221,190,.55)'; g.font = F(500, 20); g.fillText(tag, 1000, 1282);
+  let url = c.toDataURL('image/png');
+  try { const u8 = pngAddText(b64d(url.split(',')[1].replace(/\+/g, '-').replace(/\//g, '_')), 'bwt', tag); let bin = ''; for (let i = 0; i < u8.length; i += 32768) bin += String.fromCharCode.apply(null, u8.subarray(i, i + 32768)); url = 'data:image/png;base64,' + btoa(bin); } catch (e) {}
+  const out = document.getElementById('certout');
+  out.innerHTML = `<img src="${url}" alt="" class="certimg"><button class="qbtn p" id="certsave">${t.save}</button>`;
+  document.getElementById('certsave').onclick = async () => {
+    try { const blob = await (await fetch(url)).blob(); const file = new File([blob], `bethany-season${s}-${tag}.png`, { type: 'image/png' });
+      if (navigator.canShare && navigator.canShare({ files: [file] })) { await navigator.share({ files: [file], title: t.certLine(s) }); return; } } catch (e) {}
+    const a = document.createElement('a'); a.href = url; a.download = `bethany-season${s}-${tag}.png`; a.click();
+  };
+}
+
+function fitBubbles() {
+  document.querySelectorAll('.panel').forEach(p => {
+    const pr = p.getBoundingClientRect(), W = pr.width, H = W * 1.25, m = 4;
+    p.querySelectorAll('.bub,.sfx').forEach(b => {
+      b.style.marginLeft = ''; b.style.marginTop = '';
+      const q = b.getBoundingClientRect(); let dx = 0, dy = 0;
+      if (q.right > pr.left + W - m) dx = pr.left + W - m - q.right;
+      if (q.left + dx < pr.left + m) dx = pr.left + m - q.left;
+      if (q.bottom > pr.top + H - m) dy = pr.top + H - m - q.bottom;
+      if (q.top + dy < pr.top + m) dy = pr.top + m - q.top;
+      if (dx) b.style.marginLeft = dx.toFixed(1) + 'px'; if (dy) b.style.marginTop = dy.toFixed(1) + 'px';
+    });
+  });
+}
+window.addEventListener('resize', () => { if (location.hash.startsWith('#ep-')) fitBubbles(); });
+
+// ===== 내 진도 링크 · 수료 카드로 열기 (서버 없이 동작) =====
+const PT = {
+  ko: { btn: '🔗 내 진도 링크 복사·공유', copied: '진도 링크를 복사했어요. 카톡 ‘나와의 채팅’에 붙여 두면 다른 폰에서도 이어 볼 수 있어요.', shareT: '베다니 웹툰 내 진도', loaded: '진도를 불러왔어요', bad: '진도 링크를 읽지 못했어요. 주소 전체를 붙여 넣어 주세요.',
+    cardBtn: '🎓 이미 수료하셨나요? 수료 카드로 열기', cardFail: '수료 카드 확인이 어려우면 퀴즈를 다시 풀거나 ‘그냥 볼게요’를 눌러 주세요.', cardOk: n => `시즌 ${n} 수료 카드를 확인했어요`, pasteH: '진도 링크 붙여넣기', pastePh: 'https://dduru77.github.io/esther-webtoon/?p=…', pasteGo: '불러오기', hint: '다른 폰에서 받은 진도 링크가 있으면 붙여 넣으세요.' },
+  en: { btn: '🔗 Copy / share my progress link', copied: 'Progress link copied. Paste it into a chat with yourself to continue on another phone.', shareT: 'My Bethany Webtoon progress', loaded: 'Progress loaded', bad: 'Couldn\'t read that link. Please paste the whole address.',
+    cardBtn: '🎓 Already completed? Unlock with your card', cardFail: 'If your card can\'t be verified, retake the quiz or tap “Just let me read.”', cardOk: n => `Season ${n} card verified`, pasteH: 'Paste a progress link', pastePh: 'https://dduru77.github.io/esther-webtoon/?p=…', pasteGo: 'Load', hint: 'If you have a progress link from another phone, paste it here.' },
+};
+const PTT = () => PT[LANG] || PT.ko;
+const b64e = u8 => btoa(String.fromCharCode(...u8)).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
+const b64d = str => { str = str.replace(/-/g, '+').replace(/_/g, '/'); while (str.length % 4) str += '='; return Uint8Array.from(atob(str), c => c.charCodeAt(0)); };
+function encodeProgress() {
+  const rd = jget(READK, []); const bm = new Uint8Array(8); rd.forEach(n => { if (n >= 1 && n <= 64) bm[(n - 1) >> 3] |= 1 << ((n - 1) & 7); });
+  const sk = Object.keys(jget(SKIPK, {})).filter(k => jget(SKIPK, {})[k]).map(Number);
+  const o = { v: 1, q: jget(QK, {}), s: sk, r: b64e(bm), l: +localStorage.getItem(lastKey) || 0, n: localStorage.getItem(NAMEK) || '', g: LANG };
+  return b64e(new TextEncoder().encode(JSON.stringify(o)));
+}
+function mergeProgress(code) {
+  const o = JSON.parse(new TextDecoder().decode(b64d(code))); if (!o || o.v !== 1) throw new Error('bad');
+  const q = jget(QK, {}); for (const k in (o.q || {})) q[k] = Math.max(q[k] || 0, +o.q[k] || 0); jset(QK, q);
+  const sk = jget(SKIPK, {}); (o.s || []).forEach(k => { sk[k] = true; }); jset(SKIPK, sk);
+  const rd = new Set(jget(READK, [])); if (o.r) { const bm = b64d(o.r); for (let n = 1; n <= 64; n++) if (bm[(n - 1) >> 3] & (1 << ((n - 1) & 7))) rd.add(n); } jset(READK, [...rd].sort((a, b) => a - b));
+  if (o.l && !(+localStorage.getItem(lastKey))) localStorage.setItem(lastKey, o.l); else if (o.l) localStorage.setItem(lastKey, Math.max(o.l, +localStorage.getItem(lastKey)));
+  if (o.n && !localStorage.getItem(NAMEK)) localStorage.setItem(NAMEK, o.n);
+  if ((o.g === 'en' || o.g === 'ko') && !QS.get('lang')) { LANG = o.g; localStorage.setItem(langKey, LANG); }
+  return o;
+}
+function toast(msg) { let el = document.getElementById('toast'); if (!el) { el = document.createElement('div'); el.id = 'toast'; document.body.appendChild(el); } el.textContent = msg; el.classList.add('show'); clearTimeout(el._t); el._t = setTimeout(() => el.classList.remove('show'), 3200); }
+function restoreFromUrl() {
+  const hp = location.hash.match(/^#p=([\w-]+)/); const code = QS.get('p') || (hp && hp[1]); if (!code) return false;
+  let ok = false; try { mergeProgress(code); ok = true; } catch (e) {}
+  QS.delete('p'); history.replaceState(null, '', location.pathname + (QS.toString() ? '?' + QS : '') + (hp ? '' : location.hash));
+  setTimeout(() => toast(ok ? PTT().loaded : PTT().bad), 300); return ok;
+}
+async function shareProgress() {
+  const url = location.origin + location.pathname + '?p=' + encodeProgress(); const t = PTT();
+  try { if (navigator.share) { await navigator.share({ title: t.shareT, url }); return; } } catch (e) { if (e && e.name === 'AbortError') return; }
+  try { await navigator.clipboard.writeText(url); alert(t.copied); } catch (e) { prompt(t.copied, url); }
+}
+function pasteProgress(go) {
+  const v = (document.getElementById('plink').value || '').trim(); const m = v.match(/[?&#]p=([\w-]+)/) || v.match(/^([\w-]{20,})$/);
+  try { if (!m) throw 0; mergeProgress(m[1]); toast(PTT().loaded); if (go) location.hash = go; else route(); } catch (e) { toast(PTT().bad); }
+}
+// 수료 카드: 오른쪽 아래 표시 글자 + PNG tEXt 청크(bwt)에 시즌 정보
+const certSum = str => { let h = 7; for (const ch of str) h = (h * 31 + ch.charCodeAt(0)) >>> 0; return (h % 46656).toString(36).padStart(3, '0').toUpperCase(); };
+const certTag = (s, sc) => `BWT-S${s}-${sc}${certSum(`BWT|${s}|${sc}`)}`;
+function certTagOk(tag) { const m = /^BWT-S(\d)-(\d{1,2})([0-9A-Z]{3})$/.exec(tag || ''); if (!m) return 0; return certSum(`BWT|${m[1]}|${m[2]}`) === m[3] && +m[2] >= ((X.quiz[+m[1]] || {}).pass || 6) ? +m[1] : 0; }
+const CRC_T = (() => { const t = new Uint32Array(256); for (let n = 0; n < 256; n++) { let c = n; for (let k = 0; k < 8; k++) c = c & 1 ? 0xEDB88320 ^ (c >>> 1) : c >>> 1; t[n] = c >>> 0; } return t; })();
+const crc32 = u8 => { let c = 0xFFFFFFFF; for (const b of u8) c = CRC_T[(c ^ b) & 255] ^ (c >>> 8); return (c ^ 0xFFFFFFFF) >>> 0; };
+function pngAddText(u8, key, val) {
+  const data = new TextEncoder().encode(key + '\0' + val); const type = new TextEncoder().encode('tEXt');
+  const chunk = new Uint8Array(12 + data.length); const dv = new DataView(chunk.buffer);
+  dv.setUint32(0, data.length); chunk.set(type, 4); chunk.set(data, 8); const ci = new Uint8Array(4 + data.length); ci.set(type); ci.set(data, 4); dv.setUint32(8 + data.length, crc32(ci));
+  const iend = u8.length - 12; const out = new Uint8Array(u8.length + chunk.length); out.set(u8.subarray(0, iend)); out.set(chunk, iend); out.set(u8.subarray(iend), iend + chunk.length); return out;
+}
+function pngReadText(u8, key) {
+  if (u8.length < 16 || u8[1] !== 0x50) return null; const dv = new DataView(u8.buffer, u8.byteOffset); let i = 8;
+  while (i + 8 <= u8.length) { const len = dv.getUint32(i); const type = String.fromCharCode.apply(null, u8.subarray(i + 4, i + 8));
+    if (type === 'tEXt') { const d = new TextDecoder().decode(u8.subarray(i + 8, i + 8 + len)); const z = d.indexOf('\0'); if (d.slice(0, z) === key) return d.slice(z + 1); }
+    if (type === 'IEND') break; i += 12 + len; } return null;
+}
+async function unlockByCard(inp, s, k) {
+  const f = inp.files && inp.files[0]; if (!f) return; let cs = 0;
+  try { const u8 = new Uint8Array(await f.arrayBuffer()); cs = certTagOk(pngReadText(u8, 'bwt')); } catch (e) {}
+  if (!cs) { const m = /BWT-S\d-\d{1,2}[0-9A-Z]{3}/.exec(f.name || ''); if (m) cs = certTagOk(m[0]); }
+  if (cs && cs >= s - 1) { const q = jget(QK, {}); for (let j = 1; j <= cs; j++) q[j] = Math.max(q[j] || 0, (X.quiz[j] || {}).pass || 6); jset(QK, q); toast(PTT().cardOk(cs)); location.hash = '#ep-' + k; }
+  else toast(PTT().cardFail);
+  inp.value = '';
+}
+function route() {
+  window.onscroll = null; { const pb = document.getElementById('prog'), fn = document.getElementById('fnext'); if (pb) pb.style.width = '0'; if (fn) { fn.classList.remove('show'); fn.style.display = 'none'; } }
+  const m = location.hash.match(/^#ep-(\d+)/), q = location.hash.match(/^#quiz-(\d+)/), l = location.hash.match(/^#lock-(\d+)-(\d+)/);
+  if (m) renderEp(+m[1]); else if (q) renderQuiz(+q[1]); else if (l) renderLock(+l[1], +l[2]); else renderHome();
+}
+
+// 방문자 수 (구글 Apps Script + 시트, 개인정보 없음: 기기별 임의 ID만 사용)
+const VC_URL = ''; // 방문자 카운터: 배포 후 이 사이트 전용 주소로 연결
+let VC = null;
+function vcKST() { return new Date(Date.now() + 9 * 3600e3).toISOString().slice(0, 10); }
+function paintVC() {
+  const el = document.getElementById('vc'); if (!el || !VC) return;
+  const f = x => Number(x || 0).toLocaleString('ko-KR');
+  el.innerHTML = LANG === 'en'
+    ? `Today <b>${f(VC.todayV)}</b><i></i>Total <b>${f(VC.totalV)}</b> visitors`
+    : `오늘 방문 <b>${f(VC.todayV)}</b><i></i>누적 방문 <b>${f(VC.totalV)}</b>`;
+  el.classList.add('on');
+}
+function vcHit() {
+  if (CAPTURE || !VC_URL) return;
+  if (QS.get('nocount') === '1') localStorage.setItem('et_nocount', '1');
+  if (QS.get('nocount') === '0') localStorage.removeItem('et_nocount');
+  const m = location.hash.match(/^#ep-(\d+)/), q = location.hash.match(/^#quiz-(\d+)/);
+  const t = m ? 'ep' : q ? 'quiz' : 'home', n = m ? m[1] : q ? q[1] : '';
+  const sk = 'et_seen_' + t + n;
+  let seen = false; try { seen = sessionStorage.getItem(sk) === '1'; sessionStorage.setItem(sk, '1'); } catch (e) {}
+  const skip = seen || localStorage.getItem('et_nocount') === '1';
+  const P = new URLSearchParams();
+  if (skip) { P.set('a', 'stats'); }
+  else {
+    let v = localStorage.getItem('et_vid'), nv = 0, nd = 0;
+    if (!v) { v = Math.random().toString(36).slice(2, 10) + Date.now().toString(36).slice(-4); localStorage.setItem('et_vid', v); nv = 1; }
+    const d = vcKST(); if (localStorage.getItem('et_vday') !== d) { localStorage.setItem('et_vday', d); nd = 1; }
+    let r = 'direct'; try { if (/KAKAOTALK/i.test(navigator.userAgent)) r = 'kakaotalk'; else if (document.referrer) { const hn = new URL(document.referrer).hostname; if (hn !== location.hostname) r = hn; else r = ''; } } catch (e) {}
+    if (r === '') r = 'internal';
+    P.set('a', 'hit'); P.set('v', v); P.set('t', t); P.set('n', n); P.set('l', LANG); P.set('d', /Mobi|Android|iPhone/i.test(navigator.userAgent) ? 'm' : 'p'); P.set('r', r); P.set('nv', nv); P.set('nd', nd);
+  }
+  if (skip && VC) { paintVC(); return; }
+  fetch(VC_URL + '?' + P).then(r => r.json()).then(j => { if (j && j.ok) { VC = j; paintVC(); } }).catch(() => {});
+}
+window.addEventListener('hashchange', vcHit);
+restoreFromUrl();
+buildLang();
+window.addEventListener('hashchange', route);
+route();
+vcHit();
+</script>
+</body>
+</html>
