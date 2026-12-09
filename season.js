@@ -26,6 +26,9 @@ window.WEBTOON_X = {
       talk: { ko: '에스더는 “사람들이 저를 죽인다 해도”라고 고백했어요. 내가 예수님을 위해 내려놓기 가장 어려운 것은 무엇인가요?', en: 'Esther said, “even if people kill me.” What is hardest for me to give up for Jesus?' } },
     7: { tryit: { ko: '이번 주, 슬픔을 겪고 있는 이웃이나 교우에게 위로의 말 한마디나 카드를 전해 보기', en: 'This week, give a word of comfort or a card to a neighbor or church friend who is grieving.' },
       talk: { ko: '에스더는 큰 슬픔 뒤에 오히려 꿈을 향해 일어섰어요. 슬플 때 나를 다시 일어서게 하는 말씀이나 사람은 누구인가요?', en: 'After great sorrow, Esther rose toward her dream. What Scripture or person helps me stand again when I am sad?' } },
+    8: { real: { img: 'real_ep08.jpg', ko: '1895년 9월 미국에서 찍은 사진. 뒷줄 왼쪽이 양장을 입은 박에스더, 오른쪽이 박여선입니다. 가운데는 로제타 홀, 앞은 셔우드와 갓 태어난 이디스입니다. 한복 대신 양장을 입고, 낯선 땅에서 의사의 꿈을 준비하던 무렵입니다.', en: 'A photo taken in America in September 1895. In the back row, Esther Pak (left, in Western dress) and Pak Yeo-seon (right); in the middle, Rosetta Hall; in front, Sherwood and baby Edith. This was when Esther, now in Western clothes, was preparing for her dream of becoming a doctor in a new land.' },
+      tryit: { ko: '이번 주, 미루거나 포기하고 싶던 일 한 가지를 골라 “최선을 다해 보기” 목표를 세우고 실천해 보기', en: 'This week, choose one thing you wanted to put off or give up, and set a goal to give it your very best.' },
+      talk: { ko: '에스더는 “최선을 다한 뒤가 아니면 포기하지 않겠다”고 했어요. 내가 포기하고 싶을 때 나를 붙들어 주는 사람과 말씀은 무엇인가요?', en: 'Esther said she would not give up “before I have done my best.” When I want to give up, what people or Scriptures hold me up?' } },
   },
   // 시즌 퀴즈 (정답·해설은 소책자 문장 기준). 시즌 1 퀴즈는 1~3화 완성 후 추가
   quiz: {
