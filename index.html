@@ -248,9 +248,9 @@ button.right{border-color:#3E9B4F!important;background:#EAF6EC!important}button.
 <body>
 <div id="prog"></div><a id="fnext" href="#" style="display:none"></a>
 <div class="app wrap" id="app"></div>
-<script src="data.js?v=2026120885"></script>
-<script src="data_en.js?v=2026120885"></script>
-<script src="season.js?v=2026120885"></script>
+<script src="data.js?v=2026120990"></script>
+<script src="data_en.js?v=2026120990"></script>
+<script src="season.js?v=2026120990"></script>
 <script>
 const K = window.WEBTOON, EN = window.WEBTOON_EN;
 const QS = new URLSearchParams(location.search);
@@ -334,7 +334,7 @@ function renderEp(n) {
   const prev = n - 1, next = n + 1;
   h += `<div class="closing">${nl(ep.closing)}</div>${epExtras(n)}${seasonGateNav(n)}<div class="nav">`;
   if (prev >= 1 && !CAPTURE) h += ready(prev) ? `<a href="#ep-${prev}"><div class="k">${U.prev}</div><div class="q">${U.ep(prev)}</div></a>` : `<span><div class="k">${U.prev}</div><div class="q">${U.ep(prev)}</div></span>`;
-  const gate = seasonGateNav(n) !== '';
+  const gate = false;
   if (next <= 63) h += ready(next) ? `<a href="#ep-${next}"${gate ? ' class="skipnext"' : ''}><div class="k">${gate ? T().justNext : U.next}</div><div class="q">${U.ep(next)} · ${W.titles[next]}</div>${ep.hook ? `<div class="h">${ep.hook}</div>` : ''}</a>` : `<span><div class="k">${U.nextSoon}</div><div class="q">${U.ep(next)} · ${W.titles[next]}</div>${ep.hook ? `<div class="h">${ep.hook}</div>` : ''}</span>`;
   if (next > 63) h += `<a href="#ep-1"><div class="k">THE END</div><div class="q">${U.restart}</div></a>`;
   h += `</div><a class="toc" href="#">${U.toc}</a><div class="efoot"><img src="logo.png" alt="Bethany Korean United Methodist Church"><div class="s">${U.foot}</div></div>`;
@@ -361,20 +361,20 @@ const jget = (k, d) => { try { return JSON.parse(localStorage.getItem(k)) ?? d; 
 const jset = (k, v) => localStorage.setItem(k, JSON.stringify(v));
 const QT = {
   ko: { season: n => `시즌 ${n}`, eps: (a, b) => `${a}~${b}화`, lockT: n => `시즌 ${n} 퀴즈를 풀면 열려요`, open: '열림', done: '수료',
-    read: (a, b) => `${a}/${b}화 읽음`, quiz: n => `시즌 ${n} 퀴즈`, quizGo: n => `시즌 ${n} 완주! 퀴즈 풀고 다음 시즌 열기`, quizSub: (n, p) => `${n}문제 중 ${p}개 이상 맞히면 다음 시즌이 열려요`,
+    read: (a, b) => `${a}/${b}화 읽음`, quiz: n => `시즌 ${n} 퀴즈`, quizGo: n => `시즌 ${n} 완주! 퀴즈로 정리해 보기`, quizSub: (n, p) => `${n}문제 중 ${p}개 이상 맞히면 수료! 안 풀어도 다음 화를 볼 수 있어요`,
     justNext: '퀴즈 없이 다음 화 보기', lockH: '잠깐! 다음 시즌은 퀴즈를 풀면 열려요', lockP: (s) => `시즌 ${s} 내용을 퀴즈로 한 번 정리해 볼까요?\n10문제 중 6개 이상이면 통과예요. 몇 번이든 다시 도전할 수 있어요.`,
     takeQuiz: '퀴즈 풀러 가기', skip: '그냥 볼게요', start: '시작하기', qof: (i, t) => `${i} / ${t}`, o: 'O 맞아요', x: 'X 아니에요', check: '확인', next: '다음 문제', result: '결과 보기',
     orderHint: '순서대로 눌러 주세요. 다시 누르면 취소돼요.', right: ['정답! 나 천재 아니야?', '딩동댕~!', '와, 완전 정답!'], wrong: '근데 그건 왜 그런 거예요?', host: '하민', dad: '아빠',
-    score: (s, t) => `${t}문제 중 ${s}개 정답`, pass: '통과! 다음 시즌이 열렸어요', fail: p => `아쉬워요! ${p}개 이상 맞히면 열려요`, retry: '다시 도전', review: '다시 보면 좋은 화', goNext: n => `시즌 ${n} 시작하기`,
+    score: (s, t) => `${t}문제 중 ${s}개 정답`, pass: '통과! 시즌 수료를 축하해요', fail: p => `아쉬워요! ${p}개 이상 맞히면 수료예요`, retry: '다시 도전', review: '다시 보면 좋은 화', goNext: n => `시즌 ${n} 시작하기`,
     cert: '수료 카드 만들기', namePh: '이름을 적어 주세요', save: '카드 저장·공유', certT: '수료 카드', certLine: (s) => `시즌 ${s} 수료`, home: '목차로',
     intro: n => `시즌 ${n}에서 만난 ${n === 1 ? '점동이' : '에스더'} 이야기를\n퀴즈로 정리해 볼까요?`, readMore: '이 내용은', inEp: n => `${n}화에 있어요`,
     realH: '실제 기록에서는', tryH: '이번 주에 해 보기', talkH: '가족과 나눌 질문', yt: '박에스더 이야기 더 보기', allSeasons: '시즌별 보기', partLabel: '소책자' },
   en: { season: n => `Season ${n}`, eps: (a, b) => `Ep. ${a}–${b}`, lockT: n => `Unlocks after the Season ${n} quiz`, open: 'Open', done: 'Completed',
-    read: (a, b) => `${a}/${b} read`, quiz: n => `Season ${n} Quiz`, quizGo: n => `Season ${n} complete! Take the quiz to unlock the next season`, quizSub: (n, p) => `Get ${p} out of ${n} right to unlock the next season`,
+    read: (a, b) => `${a}/${b} read`, quiz: n => `Season ${n} Quiz`, quizGo: n => `Season ${n} complete! Review it with a quiz`, quizSub: (n, p) => `Get ${p} out of ${n} right to complete the season. You can keep reading either way`,
     justNext: 'Skip the quiz and keep reading', lockH: 'Hold on! The next season unlocks with a quiz', lockP: (s) => `Want to review Season ${s} with a quick quiz?\nGet 6 out of 10 to pass. You can retry as many times as you like.`,
     takeQuiz: 'Take the quiz', skip: 'Just let me read', start: 'Start', qof: (i, t) => `${i} / ${t}`, o: 'O  True', x: 'X  False', check: 'Check', next: 'Next', result: 'See results',
     orderHint: 'Tap in order. Tap again to undo.', right: ['Correct! Am I a genius or what?', 'Ding-ding-ding!', 'Totally right!'], wrong: 'Wait, but why is that?', host: 'Hamin', dad: 'Dad',
-    score: (s, t) => `${s} of ${t} correct`, pass: 'You passed! The next season is unlocked', fail: p => `So close! You need ${p} to pass`, retry: 'Try again', review: 'Episodes worth another look', goNext: n => `Start Season ${n}`,
+    score: (s, t) => `${s} of ${t} correct`, pass: 'You passed! Season completed', fail: p => `So close! You need ${p} to pass`, retry: 'Try again', review: 'Episodes worth another look', goNext: n => `Start Season ${n}`,
     cert: 'Make my completion card', namePh: 'Your name', save: 'Save / share card', certT: 'Completion Card', certLine: (s) => `Season ${s} Completed`, home: 'Contents',
     intro: n => `Ready to review what you learned\nin Season ${n}?`, readMore: 'Find this in', inEp: n => `Episode ${n}`,
     realH: 'From the Real Record', tryH: 'Try It This Sunday', talkH: 'Talk About It as a Family', yt: 'More about Esther Pak', allSeasons: 'By Season', partLabel: 'Book' },
@@ -382,7 +382,7 @@ const QT = {
 const T = () => QT[LANG] || QT.ko;
 const seasonOf = n => X.seasons.find(s => n >= s.eps[0] && n <= s.eps[1]);
 const quizPassed = s => (jget(QK, {})[s] || 0) >= ((X.quiz[s] || {}).pass || 6);
-const seasonUnlocked = s => s <= 1 || !X.quiz[s - 1] || quizPassed(s - 1) || (jget(SKIPK, {})[s] === true);
+const seasonUnlocked = s => true; // 퀴즈는 선택: 모든 시즌 열림
 function markRead(n) { const r = jget(READK, []); if (!r.includes(n)) { r.push(n); jset(READK, r); } }
 
 function seasonTOC() {
