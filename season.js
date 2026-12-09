@@ -35,6 +35,9 @@ window.WEBTOON_X = {
     10: { real: { img: 'real_ep10.jpg', ko: '볼티모어 로레인 파크 공동묘지에 있는 박여선의 옛 묘비. “YOUSAN CHAIRU PAK / BORN IN KOREA / SEPT. 21 1868 / DIED IN BALTIMORE / APRIL 28 1900 / I WAS A STRANGER AND YE TOOK ME IN. MATTHEW 25:35” 지금은 땅에 누운 채 남아 있고, 2018년 그 뒤에 부부의 이름을 함께 새긴 기념비가 세워졌습니다.', en: 'Pak Yeo-seon’s original gravestone at Lorraine Park Cemetery, Baltimore: “YOUSAN CHAIRU PAK / BORN IN KOREA / SEPT. 21 1868 / DIED IN BALTIMORE / APRIL 28 1900 / I WAS A STRANGER AND YE TOOK ME IN. MATTHEW 25:35.” It now lies flat in the grass, and in 2018 a memorial bearing both their names was placed behind it.' },
       tryit: { ko: '이번 주, 먼저 떠나보낸 가족이나 믿음의 선배를 떠올리며 감사 기도를 드리고, 그분께 받은 사랑을 가족과 나눠 보기', en: 'This week, remember a loved one or a faithful elder who has gone before us, give thanks in prayer, and share with your family the love you received.' },
       talk: { ko: '에스더는 가장 슬픈 16일 동안에도 시험을 포기하지 않았어요. 슬픔 속에서도 우리가 붙들 수 있는 하나님의 약속은 무엇일까요?', en: 'Even in her saddest sixteen days, Esther did not give up her exams. What promises of God can we hold on to in our sorrow?' } },
+    11: { real: { img: 'real_ep11.jpg', ko: '학위 가운에 메달을 단 박에스더. 1909년 경희궁 ‘초대 여자 외국 유학생 환영회’에서 은장을 받은 뒤 찍은 사진으로 알려져 있습니다. 이때 이미 폐결핵이 깊어진 뒤였습니다.', en: 'Esther Pak in her academic gown with a medal, thought to be taken after she received a silver medal at the 1909 reception at Gyeonghuigung Palace for Korea’s first women to study abroad. Her tuberculosis was already advanced.' },
+      tryit: { ko: '이번 주, 아픈 이웃이나 교우를 찾아가거나 전화로 안부를 묻고 함께 기도해 보기', en: 'This week, visit or call a neighbor or church member who is sick, ask how they are, and pray together.' },
+      talk: { ko: '에스더는 자기 몸보다 환자를 먼저 생각했어요. 내가 받은 재능과 배움으로 섬길 수 있는 사람은 누구일까요?', en: 'Esther put her patients before herself. Whom can I serve with the gifts and learning God has given me?' } },
   },
   // 시즌 퀴즈 (정답·해설은 소책자 문장 기준). 시즌 1 퀴즈는 1~3화 완성 후 추가
   quiz: {
