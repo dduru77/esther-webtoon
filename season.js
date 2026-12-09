@@ -22,6 +22,8 @@ window.WEBTOON_X = {
     5: { real: { img: 'real_ep05.jpg', ko: '한복을 입은 박에스더와 박여선. 결혼 무렵(1893년경) 사진으로 알려져 있으며, 2018년 볼티모어에 세운 부부 기념비에도 이 사진이 새겨졌습니다. 바느질보다 “하나님을 위해 일하는 여자”를 택한 남편과, “하나님이 보내시는 곳이라면 어디든 가겠다”던 아내입니다.', en: 'Esther Pak and Pak Yeo-seon in hanbok, thought to be taken around their marriage (c. 1893). This photo is also on the couple’s memorial stone erected in Baltimore in 2018: a husband who chose “a woman who works for God,” and a wife who said, “If God sends me anywhere, I will go.”' },
       tryit: { ko: '이번 주, 가족이나 배우자가 하나님의 일을 하도록 내가 대신 맡아 줄 수 있는 일 한 가지를 해 보기', en: 'This week, take on one task so that a family member or your spouse can serve God more freely.' },
       talk: { ko: '박여선은 왜 “하나님을 위해 일하는 여자”를 택했을까요? 우리 가족은 서로의 꿈을 위해 무엇을 내어 줄 수 있을까요?', en: 'Why do you think Pak Yeo-seon chose “a woman who works for God”? What can our family give up for one another’s dreams?' } },
+    6: { tryit: { ko: '이번 주, 신앙 때문에 어려움을 겪는 세계 곳곳의 성도들을 위해 날마다 한 번씩 기도하기', en: 'This week, pray once a day for believers around the world who suffer for their faith.' },
+      talk: { ko: '에스더는 “사람들이 저를 죽인다 해도”라고 고백했어요. 내가 예수님을 위해 내려놓기 가장 어려운 것은 무엇인가요?', en: 'Esther said, “even if people kill me.” What is hardest for me to give up for Jesus?' } },
   },
   // 시즌 퀴즈 (정답·해설은 소책자 문장 기준). 시즌 1 퀴즈는 1~3화 완성 후 추가
   quiz: {
