@@ -32,6 +32,9 @@ window.WEBTOON_X = {
     9: { real: { img: 'real_ep09.jpg', ko: '양장에 모자와 안경을 쓴 박에스더의 모습입니다(촬영 연도 미상). 미국에서 공부하며 이런 차림으로 교회와 강연장을 찾아 조선을 알렸습니다.', en: 'Esther Pak in Western dress, with a hat and glasses (date unknown). Dressed like this while studying in America, she visited churches and meetings to tell people about Korea.' },
       tryit: { ko: '이번 주, 가족이나 교우의 꿈을 위해 내가 대신 해 줄 수 있는 일 한 가지를 찾아 조용히 섬겨 보기', en: 'This week, quietly serve someone in your family or church by doing one thing that helps their dream.' },
       talk: { ko: '박여선은 아내가 의사가 되는 것을 무엇보다 원했어요. 우리 가족은 서로의 꿈을 위해 어떻게 응원하고 있나요?', en: 'Pak Yeo-seon wanted his wife to become a doctor more than anything. How does our family cheer for one another’s dreams?' } },
+    10: { real: { img: 'real_ep10.jpg', ko: '볼티모어 로레인 파크 공동묘지에 있는 박여선의 옛 묘비. “YOUSAN CHAIRU PAK / BORN IN KOREA / SEPT. 21 1868 / DIED IN BALTIMORE / APRIL 28 1900 / I WAS A STRANGER AND YE TOOK ME IN. MATTHEW 25:35” 지금은 땅에 누운 채 남아 있고, 2018년 그 뒤에 부부의 이름을 함께 새긴 기념비가 세워졌습니다.', en: 'Pak Yeo-seon’s original gravestone at Lorraine Park Cemetery, Baltimore: “YOUSAN CHAIRU PAK / BORN IN KOREA / SEPT. 21 1868 / DIED IN BALTIMORE / APRIL 28 1900 / I WAS A STRANGER AND YE TOOK ME IN. MATTHEW 25:35.” It now lies flat in the grass, and in 2018 a memorial bearing both their names was placed behind it.' },
+      tryit: { ko: '이번 주, 먼저 떠나보낸 가족이나 믿음의 선배를 떠올리며 감사 기도를 드리고, 그분께 받은 사랑을 가족과 나눠 보기', en: 'This week, remember a loved one or a faithful elder who has gone before us, give thanks in prayer, and share with your family the love you received.' },
+      talk: { ko: '에스더는 가장 슬픈 16일 동안에도 시험을 포기하지 않았어요. 슬픔 속에서도 우리가 붙들 수 있는 하나님의 약속은 무엇일까요?', en: 'Even in her saddest sixteen days, Esther did not give up her exams. What promises of God can we hold on to in our sorrow?' } },
   },
   // 시즌 퀴즈 (정답·해설은 소책자 문장 기준). 시즌 1 퀴즈는 1~3화 완성 후 추가
   quiz: {
