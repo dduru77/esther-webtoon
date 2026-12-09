@@ -24,6 +24,8 @@ window.WEBTOON_X = {
       talk: { ko: '박여선은 왜 “하나님을 위해 일하는 여자”를 택했을까요? 우리 가족은 서로의 꿈을 위해 무엇을 내어 줄 수 있을까요?', en: 'Why do you think Pak Yeo-seon chose “a woman who works for God”? What can our family give up for one another’s dreams?' } },
     6: { tryit: { ko: '이번 주, 신앙 때문에 어려움을 겪는 세계 곳곳의 성도들을 위해 날마다 한 번씩 기도하기', en: 'This week, pray once a day for believers around the world who suffer for their faith.' },
       talk: { ko: '에스더는 “사람들이 저를 죽인다 해도”라고 고백했어요. 내가 예수님을 위해 내려놓기 가장 어려운 것은 무엇인가요?', en: 'Esther said, “even if people kill me.” What is hardest for me to give up for Jesus?' } },
+    7: { tryit: { ko: '이번 주, 슬픔을 겪고 있는 이웃이나 교우에게 위로의 말 한마디나 카드를 전해 보기', en: 'This week, give a word of comfort or a card to a neighbor or church friend who is grieving.' },
+      talk: { ko: '에스더는 큰 슬픔 뒤에 오히려 꿈을 향해 일어섰어요. 슬플 때 나를 다시 일어서게 하는 말씀이나 사람은 누구인가요?', en: 'After great sorrow, Esther rose toward her dream. What Scripture or person helps me stand again when I am sad?' } },
   },
   // 시즌 퀴즈 (정답·해설은 소책자 문장 기준). 시즌 1 퀴즈는 1~3화 완성 후 추가
   quiz: {
