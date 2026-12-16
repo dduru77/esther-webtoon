@@ -10,7 +10,7 @@ window.WEBTOON_X = {
   ],
   // 화별 카드
   ep: {
-    1: { real: { img: 'real_ep01.jpg', ko: '소녀 시절의 김점동(박에스더). 정동의 셋째 딸 김점동이 훗날 조선 최초의 여의사가 됩니다. 그동안 태어난 해가 1876년으로 알려졌지만, 1900년 6월 미국 인구조사 기록에는 1877년으로 적혀 있습니다.', en: 'Kim Jeom-dong (Esther Pak) as a girl. The third daughter of a poor family in Jeong-dong would become Korea’s first woman doctor. Her birth year is often given as 1876, but the June 1900 U.S. Census records it as 1877.' },
+    1: { real: { img: 'real_ep01.jpg', ko: '1890년, 로제타 홀을 돕기 시작할 즈음의 소녀 김점동(박에스더). 로제타 홀의 일기와 두루마리 기행편지에 끼워져 있던 사진입니다(양화진기록관 소장, Y-00004180). 정동의 셋째 딸 김점동이 훗날 조선 최초의 여의사가 됩니다. 그동안 태어난 해가 1876년으로 알려졌지만, 1900년 6월 미국 인구조사 기록에는 1877년으로 적혀 있습니다.', en: 'Kim Jeom-dong (Esther Pak) as a girl in 1890, around the time she began helping Rosetta Hall. The photo was kept in Hall’s diary and her scroll travel letter (Yanghwajin Archives, Y-00004180). The third daughter of a poor family in Jeong-dong would become Korea’s first woman doctor. Her birth year is often given as 1876, but the June 1900 U.S. Census records it as 1877.' },
       tryit: { ko: '이번 주, 가족과 교우의 이름을 불러 주며 한 사람씩 축복해 보기', en: 'This week, call family members and church friends by name and bless them one by one.' },
       talk: { ko: '내 이름에는 어떤 뜻과 사연이 담겨 있나요? 하나님은 내 이름을 어떻게 부르실까요?', en: 'What meaning or story is in my name? How do you think God calls my name?' } },
     2: { tryit: { ko: '이번 주, 잠들기 전 가족이 함께 무릎 꿇고 3분 동안 기도해 보기', en: 'This week, kneel together as a family for three minutes of prayer before bed.' },
