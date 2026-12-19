@@ -1,69 +1,727 @@
-// 시즌 구성 · 화별 카드(실제 기록/이번 주에 해 보기/가족과 나눌 질문) · 시즌 퀴즈
-// data.js(대본)와 따로 두어 대본 작업과 겹치지 않게 함
 window.WEBTOON_X = {
-  youtube: 'https://esther.churchhistory.kr/',
-  seasons: [
-    { n: 1, eps: [1, 3], ko: { title: '김점동, 정동의 셋째 딸', parts: '1. 김점동으로의 삶' }, en: { title: 'Jeom-dong, the Third Daughter of Jeong-dong', parts: '1. Life as Kim Jeom-dong' } },
-    { n: 2, eps: [4, 5], ko: { title: '김에스더, 별이 된 이름', parts: '2. 김에스더로의 삶' }, en: { title: 'Esther, a Name Like a Star', parts: '2. Life as Esther Kim' } },
-    { n: 3, eps: [6, 9], ko: { title: '박에스더, 바다를 건너', parts: '3. 박에스더로의 삶' }, en: { title: 'Esther Pak, Across the Sea', parts: '3. Life as Esther Pak' } },
-    { n: 4, eps: [10, 12], ko: { title: '의사 박에스더, 빛의 빚', parts: '3. 박에스더로의 삶 · 나오며' }, en: { title: 'Dr. Esther Pak, a Debt of Light', parts: '3. Life as Esther Pak · Epilogue' } },
+  "youtube": "https://esther.churchhistory.kr/",
+  "seasons": [
+    {
+      "n": 1,
+      "eps": [
+        1,
+        3
+      ],
+      "ko": {
+        "title": "김점동, 정동의 셋째 딸",
+        "parts": "1. 김점동으로의 삶"
+      },
+      "en": {
+        "title": "Jeom-dong, the Third Daughter of Jeong-dong",
+        "parts": "1. Life as Kim Jeom-dong"
+      }
+    },
+    {
+      "n": 2,
+      "eps": [
+        4,
+        5
+      ],
+      "ko": {
+        "title": "김에스더, 별이 된 이름",
+        "parts": "2. 김에스더로의 삶"
+      },
+      "en": {
+        "title": "Esther, a Name Like a Star",
+        "parts": "2. Life as Esther Kim"
+      }
+    },
+    {
+      "n": 3,
+      "eps": [
+        6,
+        9
+      ],
+      "ko": {
+        "title": "박에스더, 바다를 건너",
+        "parts": "3. 박에스더로의 삶"
+      },
+      "en": {
+        "title": "Esther Pak, Across the Sea",
+        "parts": "3. Life as Esther Pak"
+      }
+    },
+    {
+      "n": 4,
+      "eps": [
+        10,
+        12
+      ],
+      "ko": {
+        "title": "의사 박에스더, 빛의 빚",
+        "parts": "3. 박에스더로의 삶 · 나오며"
+      },
+      "en": {
+        "title": "Dr. Esther Pak, a Debt of Light",
+        "parts": "3. Life as Esther Pak · Epilogue"
+      }
+    }
   ],
-  // 화별 카드
-  ep: {
-    1: { real: { img: 'real_ep01.jpg', ko: '1890년, 로제타 홀을 돕기 시작할 즈음의 소녀 김점동(박에스더). 로제타 홀의 일기와 두루마리 기행편지에 끼워져 있던 사진입니다(양화진기록관 소장, Y-00004180). 정동의 셋째 딸 김점동이 훗날 조선 최초의 여의사가 됩니다. 그동안 태어난 해가 1876년으로 알려졌지만, 1900년 6월 미국 인구조사 기록에는 1877년으로 적혀 있습니다.', en: 'Kim Jeom-dong (Esther Pak) as a girl in 1890, around the time she began helping Rosetta Hall. The photo was kept in Hall’s diary and her scroll travel letter (Yanghwajin Archives, Y-00004180). The third daughter of a poor family in Jeong-dong would become Korea’s first woman doctor. Her birth year is often given as 1876, but the June 1900 U.S. Census records it as 1877.' },
-      tryit: { ko: '이번 주, 가족과 교우의 이름을 불러 주며 한 사람씩 축복해 보기', en: 'This week, call family members and church friends by name and bless them one by one.' },
-      talk: { ko: '내 이름에는 어떤 뜻과 사연이 담겨 있나요? 하나님은 내 이름을 어떻게 부르실까요?', en: 'What meaning or story is in my name? How do you think God calls my name?' } },
-    2: { tryit: { ko: '이번 주, 잠들기 전 가족이 함께 무릎 꿇고 3분 동안 기도해 보기', en: 'This week, kneel together as a family for three minutes of prayer before bed.' },
-      talk: { ko: '요즘 내 마음을 가장 두렵게 하는 것은 무엇인가요? 그 두려움을 하나님께 어떻게 말씀드릴 수 있을까요?', en: 'What makes you most afraid these days? How could you tell God about that fear?' } },
-    3: { tryit: { ko: '이번 주, 아프거나 외로운 사람 한 명에게 안부 전화나 카드를 보내 보기', en: 'This week, call or send a card to one person who is sick or lonely.' },
-      talk: { ko: '내가 누군가를 돕고 싶다고 느낀 때는 언제였나요? 그 마음이 어떤 꿈이 될 수 있을까요?', en: 'When did you feel you wanted to help someone? What dream could that feeling become?' } },
-    4: { tryit: { ko: '이번 주, 기쁜 일도 속상한 일도 숨김없이 담아 하나님께 편지 한 통 써 보기', en: 'This week, write one honest letter to God about both your joys and your hurts.' },
-      talk: { ko: '에스더처럼 내 마음이 난로처럼 ‘빨갛게 달아오르는’ 때는 언제인가요? 어떻게 하면 유리처럼 맑고 세상처럼 넓은 마음이 될까요?', en: 'When does your heart get “red hot” like Esther’s stove? How can it become clear as glass and wide as the world?' } },
-    5: { real: { img: 'real_ep05.jpg', ko: '한복을 입은 박에스더와 박여선. 결혼 무렵(1893년경) 사진으로 알려져 있으며, 2018년 볼티모어에 세운 부부 기념비에도 이 사진이 새겨졌습니다. 바느질보다 “하나님을 위해 일하는 여자”를 택한 남편과, “하나님이 보내시는 곳이라면 어디든 가겠다”던 아내입니다.', en: 'Esther Pak and Pak Yeo-seon in hanbok, thought to be taken around their marriage (c. 1893). This photo is also on the couple’s memorial stone erected in Baltimore in 2018: a husband who chose “a woman who works for God,” and a wife who said, “If God sends me anywhere, I will go.”' },
-      tryit: { ko: '이번 주, 가족이나 배우자가 하나님의 일을 하도록 내가 대신 맡아 줄 수 있는 일 한 가지를 해 보기', en: 'This week, take on one task so that a family member or your spouse can serve God more freely.' },
-      talk: { ko: '박여선은 왜 “하나님을 위해 일하는 여자”를 택했을까요? 우리 가족은 서로의 꿈을 위해 무엇을 내어 줄 수 있을까요?', en: 'Why do you think Pak Yeo-seon chose “a woman who works for God”? What can our family give up for one another’s dreams?' } },
-    6: { tryit: { ko: '이번 주, 신앙 때문에 어려움을 겪는 세계 곳곳의 성도들을 위해 날마다 한 번씩 기도하기', en: 'This week, pray once a day for believers around the world who suffer for their faith.' },
-      talk: { ko: '에스더는 “사람들이 저를 죽인다 해도”라고 고백했어요. 내가 예수님을 위해 내려놓기 가장 어려운 것은 무엇인가요?', en: 'Esther said, “even if people kill me.” What is hardest for me to give up for Jesus?' } },
-    7: { tryit: { ko: '이번 주, 슬픔을 겪고 있는 이웃이나 교우에게 위로의 말 한마디나 카드를 전해 보기', en: 'This week, give a word of comfort or a card to a neighbor or church friend who is grieving.' },
-      talk: { ko: '에스더는 큰 슬픔 뒤에 오히려 꿈을 향해 일어섰어요. 슬플 때 나를 다시 일어서게 하는 말씀이나 사람은 누구인가요?', en: 'After great sorrow, Esther rose toward her dream. What Scripture or person helps me stand again when I am sad?' } },
-    8: { real: { img: 'real_ep08.jpg', ko: '1895년 9월 미국에서 찍은 사진. 뒷줄 왼쪽이 양장을 입은 박에스더, 오른쪽이 박여선입니다. 가운데는 로제타 홀, 앞은 셔우드와 갓 태어난 이디스입니다. 한복 대신 양장을 입고, 낯선 땅에서 의사의 꿈을 준비하던 무렵입니다.', en: 'A photo taken in America in September 1895. In the back row, Esther Pak (left, in Western dress) and Pak Yeo-seon (right); in the middle, Rosetta Hall; in front, Sherwood and baby Edith. This was when Esther, now in Western clothes, was preparing for her dream of becoming a doctor in a new land.' },
-      tryit: { ko: '이번 주, 미루거나 포기하고 싶던 일 한 가지를 골라 “최선을 다해 보기” 목표를 세우고 실천해 보기', en: 'This week, choose one thing you wanted to put off or give up, and set a goal to give it your very best.' },
-      talk: { ko: '에스더는 “최선을 다한 뒤가 아니면 포기하지 않겠다”고 했어요. 내가 포기하고 싶을 때 나를 붙들어 주는 사람과 말씀은 무엇인가요?', en: 'Esther said she would not give up “before I have done my best.” When I want to give up, what people or Scriptures hold me up?' } },
-    9: { real: { img: 'real_ep09.jpg', ko: '양장에 모자와 안경을 쓴 박에스더의 모습입니다(촬영 연도 미상). 미국에서 공부하며 이런 차림으로 교회와 강연장을 찾아 조선을 알렸습니다.', en: 'Esther Pak in Western dress, with a hat and glasses (date unknown). Dressed like this while studying in America, she visited churches and meetings to tell people about Korea.' },
-      tryit: { ko: '이번 주, 가족이나 교우의 꿈을 위해 내가 대신 해 줄 수 있는 일 한 가지를 찾아 조용히 섬겨 보기', en: 'This week, quietly serve someone in your family or church by doing one thing that helps their dream.' },
-      talk: { ko: '박여선은 아내가 의사가 되는 것을 무엇보다 원했어요. 우리 가족은 서로의 꿈을 위해 어떻게 응원하고 있나요?', en: 'Pak Yeo-seon wanted his wife to become a doctor more than anything. How does our family cheer for one another’s dreams?' } },
-    10: { real: { img: 'real_ep10.jpg', ko: '볼티모어 로레인 파크 공동묘지에 있는 박여선의 옛 묘비. “YOUSAN CHAIRU PAK / BORN IN KOREA / SEPT. 21 1868 / DIED IN BALTIMORE / APRIL 28 1900 / I WAS A STRANGER AND YE TOOK ME IN. MATTHEW 25:35” 처음에는 받침돌 위에 세워져 있었지만, 돌보는 이 없이 세월이 흐르며 쓰러졌고 받침돌(시단석)도 사라져 지금은 땅에 눕혀 있습니다. 2018년 그 뒤에 부부의 이름을 함께 새긴 기념비가 세워졌습니다.', en: 'Pak Yeo-seon’s original gravestone at Lorraine Park Cemetery, Baltimore: “YOUSAN CHAIRU PAK / BORN IN KOREA / SEPT. 21 1868 / DIED IN BALTIMORE / APRIL 28 1900 / I WAS A STRANGER AND YE TOOK ME IN. MATTHEW 25:35.” It once stood upright on a base, but with no one to care for it over the years it fell, the base was lost, and it now lies in the ground. In 2018 a memorial bearing both their names was placed behind it.' },
-      tryit: { ko: '이번 주, 먼저 떠나보낸 가족이나 믿음의 선배를 떠올리며 감사 기도를 드리고, 그분께 받은 사랑을 가족과 나눠 보기', en: 'This week, remember a loved one or a faithful elder who has gone before us, give thanks in prayer, and share with your family the love you received.' },
-      talk: { ko: '에스더는 가장 슬픈 16일 동안에도 시험을 포기하지 않았어요. 슬픔 속에서도 우리가 붙들 수 있는 하나님의 약속은 무엇일까요?', en: 'Even in her saddest sixteen days, Esther did not give up her exams. What promises of God can we hold on to in our sorrow?' } },
-    11: { real: { img: 'real_ep11.jpg', ko: '학사모와 학위 가운 차림의 박에스더. 볼티모어 여자의과대학 졸업(1900년) 무렵의 모습으로 보이며, 정확한 촬영 연도는 확인이 필요합니다. 10년 뒤, 그녀는 조선 땅에서 생을 마쳤습니다.', en: 'Esther Pak in cap and academic gown, likely around her graduation from the Woman’s Medical College of Baltimore (1900); the exact date needs confirmation. Ten years later, she died in Korea.' },
-      tryit: { ko: '이번 주, 아픈 이웃이나 교우를 찾아가거나 전화로 안부를 묻고 함께 기도해 보기', en: 'This week, visit or call a neighbor or church member who is sick, ask how they are, and pray together.' },
-      talk: { ko: '에스더는 자기 몸보다 환자를 먼저 생각했어요. 내가 받은 재능과 배움으로 섬길 수 있는 사람은 누구일까요?', en: 'Esther put her patients before herself. Whom can I serve with the gifts and learning God has given me?' } },
+  "ep": {
+    "1": {
+      "real": {
+        "img": "real_ep01.jpg",
+        "ko": "1890년 소녀 김점동. 양화진기록관 소장(Y-00004180). 로제타 홀의 1897년 전기에는 1876년생으로 나옵니다. 1895년 승객명부의 18세 9개월도 이쪽에 가깝습니다. 반면 1900년 미국 인구조사에는 1877년 3월, 1911년 『코리아 미션 필드』에는 1877년 3월 16일로 적혀 있습니다.",
+        "en": "Kim Jeom-dong in 1890. Yanghwajin Archives (Y-00004180). Hall’s 1897 biography gives 1876, consistent with the age of 18 years and 9 months on the 1895 passenger list. The 1900 U.S. census records March 1877, and The Korea Mission Field in 1911 gives March 16, 1877."
+      },
+      "tryit": {
+        "ko": "나에게 배울 기회를 열어 준 분께 그때 무엇이 힘이 되었는지 전해 보세요.",
+        "en": "Tell someone who helped you learn exactly what their help meant."
+      },
+      "talk": {
+        "ko": "내가 시간을 조금 내면 배움을 이어 갈 수 있는 사람은 누구인가요?",
+        "en": "Who could keep learning if I gave some of my time?"
+      }
+    },
+    "2": {
+      "tryit": {
+        "ko": "걱정 한 가지를 가족과 나누고 서로를 위해 짧게 기도해 보세요.",
+        "en": "Share a worry at home and pray for one another."
+      },
+      "talk": {
+        "ko": "두 아이의 기도 모임처럼, 누구와 함께 기도를 시작해 볼까요?",
+        "en": "Whom could we invite to pray with us, as the two girls did?"
+      }
+    },
+    "3": {
+      "tryit": {
+        "ko": "아픈 분께 안부를 묻고, 대답하는 동안 조언을 미루고 끝까지 들어 보세요.",
+        "en": "Call someone who is ill. Listen to their whole answer before offering advice."
+      },
+      "talk": {
+        "ko": "내가 아는 말이나 기술로 누구의 어려움을 대신 전해 줄 수 있을까요?",
+        "en": "Whose needs could I help communicate with a language or skill I know?"
+      }
+    },
+    "4": {
+      "tryit": {
+        "ko": "하나님께 드리는 편지에 요즘 가장 감추고 싶은 마음을 한 줄 적어 보세요.",
+        "en": "Write God a line about a feeling you have been hiding."
+      },
+      "talk": {
+        "ko": "에스더처럼 내 부족함을 솔직히 고백하려면 어떤 용기가 필요할까요?",
+        "en": "What would it take to admit a fault as honestly as Esther did?"
+      }
+    },
+    "5": {
+      "real": {
+        "img": "real_ep05.jpg",
+        "ko": "한복 차림의 박에스더와 박여선. 결혼 무렵의 사진으로 전해지지만 정확한 촬영일은 모릅니다. 2018년 볼티모어 지역에 세운 부부 기념비에도 이 모습이 새겨져 있습니다.",
+        "en": "Esther and Pak Yeo-seon in hanbok. This portrait is thought to date from around their marriage, but its exact date is unknown. It also appears on their 2018 memorial in the Baltimore area."
+      },
+      "tryit": {
+        "ko": "가족에게 “당신이 꼭 하고 싶은 일은 무엇인가요?” 묻고, 그 시간을 위해 집안일 하나를 맡아 보세요.",
+        "en": "Ask a family member what they long to do. Take on a chore to give them time for it."
+      },
+      "talk": {
+        "ko": "박여선처럼 사랑하는 사람이 주님의 일을 하도록 무엇을 내어 줄 수 있나요?",
+        "en": "What could we offer so someone we love can serve God?"
+      }
+    },
+    "6": {
+      "tryit": {
+        "ko": "신앙 때문에 어려움을 겪는 이들을 위해 한 주 동안 매일 기도해 보세요.",
+        "en": "Pray each day this week for people suffering because of their faith."
+      },
+      "talk": {
+        "ko": "매를 맞고 돌아온 이들과 함께 예배한 부부처럼, 지금 우리는 누구 곁을 지켜야 할까요?",
+        "en": "The couple worshipped with people who had been beaten. Who needs us beside them today?"
+      }
+    },
+    "7": {
+      "tryit": {
+        "ko": "가족을 잃은 분께 연락해 보세요. 위로할 말을 찾기보다 그분이 들려주는 추억을 들어 보세요.",
+        "en": "Reach out to someone who is grieving. Listen to a memory rather than searching for the right words."
+      },
+      "talk": {
+        "ko": "슬픔이 오래갈 때 내 곁을 지켜 준 사람은 누구였나요?",
+        "en": "Who stayed with me when grief lasted longer than I expected?"
+      }
+    },
+    "8": {
+      "real": {
+        "img": "real_ep08.jpg",
+        "ko": "1895년 미국에서 찍은 사진입니다. 뒤에는 양장을 입은 에스더와 박여선, 가운데에는 로제타 홀, 앞에는 셔우드와 아기 이디스가 있습니다.",
+        "en": "In America, 1895. Esther, in Western dress, and Yeo-seon stand in the back. Rosetta Hall is in the middle, with Sherwood and baby Edith in front."
+      },
+      "tryit": {
+        "ko": "오래 미루어 온 일의 첫걸음을 정하고, 그 일을 도와줄 한 사람에게 부탁해 보세요.",
+        "en": "Take one step toward a goal you have put off. Ask someone for help."
+      },
+      "talk": {
+        "ko": "에스더가 다시 도전할 수 있도록 곁에서 도운 사람들은 무엇을 내어 주었나요?",
+        "en": "What did the people around Esther offer that helped her keep going?"
+      }
+    },
+    "9": {
+      "real": {
+        "img": "real_ep09.jpg",
+        "ko": "양장에 모자와 안경을 쓴 박에스더입니다. 사진을 찍은 때와 장소는 확인되지 않았습니다. 미국 유학 중에는 교회 모임에서 조선 이야기를 들려주었습니다.",
+        "en": "Esther in a hat and glasses. The date and place of this portrait are unknown. While studying in America, she told church audiences about Korea."
+      },
+      "tryit": {
+        "ko": "환자를 돌보는 가족에게 식사 한 끼나 한 시간의 쉼을 선물해 보세요.",
+        "en": "Bring a meal or offer an hour of relief to a caregiver."
+      },
+      "talk": {
+        "ko": "도움을 주던 사람이 도움을 받아야 할 때, 우리 가족은 역할을 어떻게 나눌 수 있을까요?",
+        "en": "How can we share the work when the person who used to help us needs care?"
+      }
+    },
+    "10": {
+      "real": {
+        "img": "real_ep10.jpg",
+        "ko": "볼티모어 로레인 파크 공동묘지에 있는 박여선의 옛 묘비. “YOUSAN CHAIRU PAK / BORN IN KOREA / SEPT. 21 1868 / DIED IN BALTIMORE / APRIL 28 1900 / I WAS A STRANGER AND YE TOOK ME IN. MATTHEW 25:35” 처음에는 받침돌 위에 세워져 있었지만, 돌보는 이 없이 세월이 흐르며 쓰러졌고 받침돌(시단석)도 사라져 지금은 땅에 눕혀 있습니다. 2018년 그 뒤에 부부의 이름을 함께 새긴 기념비가 세워졌습니다.",
+        "en": "Pak Yeo-seon’s original gravestone at Lorraine Park Cemetery, Baltimore: “YOUSAN CHAIRU PAK / BORN IN KOREA / SEPT. 21 1868 / DIED IN BALTIMORE / APRIL 28 1900 / I WAS A STRANGER AND YE TOOK ME IN. MATTHEW 25:35.” It once stood upright on a base, but with no one to care for it over the years it fell, the base was lost, and it now lies in the ground. In 2018 a memorial bearing both their names was placed behind it."
+      },
+      "tryit": {
+        "ko": "먼저 떠난 분에게서 배운 사랑의 방법을 한 가지 떠올리고 그대로 실천해 보세요.",
+        "en": "Remember an act of love you learned from someone you lost. Do it for another person."
+      },
+      "talk": {
+        "ko": "박여선이 에스더에게 남긴 것처럼, 내가 누군가의 앞날에 남겨 주고 싶은 것은 무엇인가요?",
+        "en": "What can I leave in someone’s life, as Yeo-seon did in Esther’s?"
+      }
+    },
+    "11": {
+      "real": {
+        "img": "real_ep11.jpg",
+        "ko": "학위 가운을 입은 박에스더입니다. 사진을 찍은 날짜와 장소는 확인되지 않았습니다. 볼티모어 여자의과대학 졸업식은 1900년 5월 14일에 열렸습니다.",
+        "en": "Esther Pak in an academic gown. The date and place of the photograph remain unknown. Her medical school commencement took place on May 14, 1900."
+      },
+      "tryit": {
+        "ko": "병원에 가기 어려운 이웃에게 차편이나 통역이 필요한지 먼저 물어보세요.",
+        "en": "Ask a neighbor whether they need a ride or an interpreter at a medical visit."
+      },
+      "talk": {
+        "ko": "에스더가 환자의 집으로 찾아갔듯이, 우리가 먼저 찾아갈 사람은 누구인가요?",
+        "en": "Esther went to her patients. Whom could we go out to meet?"
+      }
+    },
+    "12": {
+      "real": {
+        "img": "real_ep12.jpg",
+        "ko": "볼티모어 로레인 파크 묘지. 앞에 누운 돌이 박여선의 옛 묘비이고, 뒤쪽은 2018년에 세운 부부 기념비입니다. 두 사람의 이름이 함께 새겨져 있지만 박에스더의 장지는 지금까지 확인되지 않았습니다.",
+        "en": "Lorraine Park Cemetery, Baltimore. Yousan’s old gravestone lies in front of the 2018 memorial to the couple. Their names appear together, but Esther’s burial place remains unconfirmed."
+      },
+      "tryit": {
+        "ko": "오늘 한 사람에게 물어보세요. “다음에 병원 가실 때 제가 같이 가도 될까요?”",
+        "en": "Ask someone today, “May I come with you to your next appointment?”"
+      },
+      "talk": {
+        "ko": "두 사람에게서 배운 사랑을 누구에게, 언제, 어떻게 전하겠습니까?",
+        "en": "Who will receive the care we learned from these two lives? When and how?"
+      }
+    }
   },
-  // 시즌 퀴즈 (정답·해설은 소책자 문장 기준). 시즌 1 퀴즈는 1~3화 완성 후 추가
-  quiz: {
-    1: { pass: 4, q: [
-      { type: 'mc', a: 2, fixed: 1, ep: 1, ko: { q: '점동이는 김홍택의 네 딸 가운데 몇째 딸이었을까요?', o: ['첫째', '둘째', '셋째', '넷째'], ex: '점동이는 네 딸 가운데 셋째 딸입니다. 1877년 3월 16일 서울 정동에서 태어났습니다.' }, en: { q: 'Which of Kim Hong-taek’s four daughters was Jeom-dong?', o: ['The first', 'The second', 'The third', 'The fourth'], ex: 'Jeom-dong was the third of four daughters, born on March 16, 1877, in Jeong-dong, Seoul.' } },
-      { type: 'ox', a: true, ep: 1, ko: { q: '미국 벨뷰의 작은 감리교 여선교회가 해마다 40달러씩 점동이의 공부를 후원했다.', ex: '맞습니다. 피츠버그 근처 벨뷰(Bellevue)의 여선교회가 해마다 40달러를 보냈습니다.' }, en: { q: 'A small Methodist women’s society in Bellevue, USA, gave $40 a year for Jeom-dong’s schooling.', ex: 'True. The society in Bellevue, near Pittsburgh, sent forty dollars every year.' } },
-      { type: 'mc', a: 0, ep: 2, ko: { q: '장맛비가 쏟아지던 밤, 점동이는 무엇을 떠올리며 두려워했을까요?', o: ['노아의 홍수', '요나와 큰 물고기', '홍해를 건넌 일', '엘리야의 불'], ex: '막 배운 노아의 홍수 이야기를 떠올리며, 하나님이 큰 물로 벌을 내리실까 두려워했습니다.' }, en: { q: 'On the night of pouring rain, what story made Jeom-dong afraid?', o: ['Noah’s flood', 'Jonah and the great fish', 'Crossing the Red Sea', 'Elijah’s fire'], ex: 'She remembered the story of Noah’s flood she had just learned and feared God would punish the people with a flood.' } },
-      { type: 'ox', a: false, ep: 2, ko: { q: '점동이 방의 기도 모임에는 끝까지 학생들만 모였다.', ex: '아닙니다. 조선인 선생님과 다른 여인들도 함께하면서 조선 최초의 여성 기도회의 시작이 되었습니다.' }, en: { q: 'Only schoolgirls ever came to the prayer meeting in Jeom-dong’s room.', ex: 'False. Their Korean teacher and other women joined, and it became the beginning of the first women’s prayer meeting in Korea.' } },
-      { type: 'mc', a: 0, ep: 3, ko: { q: '점동이가 의사가 되고 싶다고 처음 말한 것은 어떤 일을 겪은 뒤였을까요?', o: ['구순열 수술을 도운 뒤', '영어 시험에서 1등을 한 뒤', '미국에 다녀온 뒤', '결혼한 뒤'], ex: '로제타의 구순열 수술을 도운 뒤 “저도 이런 수술을 하고 싶어요” 하고 말했습니다.' }, en: { q: 'After what experience did Jeom-dong first say she wanted to be a doctor?', o: ['Assisting at a cleft-lip operation', 'Winning first place in English', 'Visiting America', 'Getting married'], ex: 'After assisting Rosetta at a cleft-lip operation, she said she wanted to be able to do such an operation herself.' } },
-      { type: 'order', ep: 3, ko: { q: '일어난 순서대로 눌러 보세요.', o: ['이화학당 입학', '장마철 밤의 기도', '보구여관 통역', '의사의 꿈을 품음'], ex: '1886년 무렵 입학, 1887년 여름 기도, 1890년 10월 통역, 그 뒤 수술을 도우며 꿈을 품었습니다.' }, en: { q: 'Tap them in the order they happened.', o: ['Entering Ewha school', 'Prayer on a rainy night', 'Interpreting at Bogu Yeogwan', 'Dreaming of becoming a doctor'], ex: 'She entered school around 1886, prayed in summer 1887, interpreted from October 1890, and then dreamed of becoming a doctor after the operation.' } },
-    ] },
-    2: { pass: 4, q: [
-      { type: 'mc', a: 0, fixed: 1, ep: 4, ko: { q: '1891년 1월 25일, 세례를 받으며 김점동이 받은 새 이름은 무엇일까요?', o: ['에스더', '마리아', '룻', '한나'], ex: '올링거 목사에게 세례를 받고 ‘에스더’라는 이름을 받아 김에스더로 불리게 되었습니다.' }, en: { q: 'On January 25, 1891, what new name did Kim Jeom-dong receive at her baptism?', o: ['Esther', 'Mary', 'Ruth', 'Hannah'], ex: 'Baptized by Rev. Ohlinger, she received the name Esther and was called Esther Kim.' } },
-      { type: 'ox', a: true, ep: 4, ko: { q: '에스더는 로제타에게 보낸 편지에서 “제 마음은 선생님 난로처럼 금방 빨갛게 달아올라요”라고 고백했다.', ex: '맞습니다. 그리고 “제 마음이 유리처럼 맑고 세상처럼 넓어지면 좋겠어요”라고 적었습니다.' }, en: { q: 'In a letter to Rosetta, Esther wrote, “My heart is just like your stove that gets red hot so quickly.”', ex: 'True. She added, “I hope my heart will become clear like glass, and wide like the world.”' } },
-      { type: 'mc', a: 0, ep: 4, ko: { q: '그 시절, 결혼하지 않은 처녀임을 알려 주던 머리 모양은 무엇일까요?', o: ['길게 땋아 늘인 머리', '쪽 찐 머리', '짧은 단발머리', '상투'], ex: '처녀는 머리를 길게 땋아 늘였습니다. 그래서 환자들까지 에스더의 땋은 머리를 보고 수군거렸습니다.' }, en: { q: 'In those days, which hairstyle showed that a girl was unmarried?', o: ['A long braid down the back', 'A bun', 'Short bobbed hair', 'A topknot'], ex: 'Unmarried girls wore a long braid, so even patients whispered when they saw Esther’s braid.' } },
-      { type: 'mc', a: 1, ep: 5, ko: { q: '박여선이 서울에서 하던 일은 무엇이었을까요?', o: ['서당 훈장', '마부', '약방 주인', '뱃사공'], ex: '훈장의 아들이었지만 서울에서 마부로 일했고, 1892년 가을 윌리엄 홀의 평양 여행에 동행했습니다.' }, en: { q: 'What work did Pak Yeo-seon do in Seoul?', o: ['Village schoolmaster', 'Horse groom', 'Pharmacy owner', 'Boatman'], ex: 'Though a schoolmaster’s son, he worked as a horse groom in Seoul and traveled with William Hall to Pyongyang in the fall of 1892.' } },
-      { type: 'mc', a: 0, ep: 5, ko: { q: '어떤 신부가 좋으냐는 윌리엄 홀의 물음에 박여선은 무엇이라고 대답했을까요?', o: ['하나님을 위해 일하는 여자', '음식과 바느질을 잘하는 여자', '부잣집 딸', '양반집 딸'], ex: '“나는 주님의 일을 할 수 있는 신부가 좋다고 대답했습니다.” 박여선이 1897년에 쓴 글입니다.' }, en: { q: 'When William Hall asked what kind of bride he wanted, what did Pak Yeo-seon answer?', o: ['A woman who works for God', 'A woman who cooks and sews well', 'A rich man’s daughter', 'A noble family’s daughter'], ex: '“I told him I preferred the bride that could work for the Lord,” Pak wrote in 1897.' } },
-      { type: 'order', ep: 5, ko: { q: '일어난 순서대로 눌러 보세요.', o: ['세례를 받고 에스더가 됨', '로제타가 윌리엄 홀과 결혼', '박여선이 홀과 평양에 감', '에스더와 박여선의 결혼'], ex: '1891년 1월 세례, 1892년 6월 로제타의 결혼, 1892년 가을 평양 여행, 1893년 5월 24일 결혼 순서입니다.' }, en: { q: 'Tap them in the order they happened.', o: ['Esther’s baptism', 'Rosetta marries William Hall', 'Pak travels to Pyongyang with Hall', 'Esther and Pak are married'], ex: 'Baptism in January 1891, Rosetta’s wedding in June 1892, the Pyongyang trip in fall 1892, and the wedding on May 24, 1893.' } },
-    ] },
-    3: { pass: 4, q: [
-      { type: 'mc', a: 0, fixed: 1, ep: 6, ko: { q: '1894년 평양으로 가는 증기선에서 에스더 일행을 가장 괴롭힌 것은 무엇이었을까요?', o: ['뱃멀미', '폭풍으로 부서진 배', '해적', '길을 잃은 배'], ex: '에스더는 “토하고 또 토했다… 배 위에서 죽는 줄 알았다”고 편지에 적었습니다(홀 전기 206쪽).' }, en: { q: 'On the steamer to Pyongyang in 1894, what troubled Esther’s party the most?', o: ['Seasickness', 'A storm wrecked the ship', 'Pirates', 'The ship got lost'], ex: 'Esther wrote, “I vomit and vomit… I thought I was going to die on the steamer” (Hall, p. 206).' } },
-      { type: 'ox', a: true, ep: 6, ko: { q: '평양 박해 때 박여선은 상투를 잡혀 끌려갈 뻔했지만 윌리엄 홀이 구해 주었다.', ex: '맞습니다. 박여선은 상투를 잡힌 채 맞고 차이며 감옥으로 끌려갈 뻔했지만, 홀이 그를 구해 냈습니다(홀 전기 207쪽).' }, en: { q: 'During the persecution in Pyongyang, Pak Yeo-seon was seized by his topknot, but William Hall rescued him.', ex: 'True. He was beaten and kicked and ordered to prison, but Dr. Hall was able to rescue him (Hall, p. 207).' } },
-      { type: 'mc', a: 0, ep: 7, ko: { q: '1894년 11월 24일, 윌리엄 홀이 세상을 떠나며 아내에게 남긴 말은 무엇일까요?', o: ['나는 예수님을 위해 갔고, 그분께서 갚아 주실 것이오', '평양에는 다시 가지 마시오', '조선을 떠나 미국에 머무시오', '병원을 더 크게 지으시오'], ex: '“내가 평양에 간 것을 후회하지 마시오. 나는 예수님을 위해 갔고, 그분께서 갚아 주실 것이오.”(홀 전기 347~349쪽)' }, en: { q: 'On November 24, 1894, what did William Hall say to his wife before he died?', o: ['I did it for Jesus’ sake, and He will reward me', 'Never go back to Pyongyang', 'Leave Korea and stay in America', 'Build a bigger hospital'], ex: '“Don’t regret my going to Pyongyang. I did it for Jesus’ sake, and He will reward me.” (Hall, pp. 347-349)' } },
-      { type: 'mc', a: 2, ep: 8, ko: { q: '1895년 미국 입국 승객 명단에 에스더의 직업은 무엇이라고 적혔을까요?', o: ['의사', '학생', '하인(Servant)', '선교사'], ex: 'S.S. China호 승객 명단에 에스더는 하인(Servant), 박여선은 요리사(Cook)로 적혀 있습니다.' }, en: { q: 'On the 1895 passenger list, what was Esther’s occupation recorded as?', o: ['Doctor', 'Student', 'Servant', 'Missionary'], ex: 'On the S.S. China list, Esther was recorded as a Servant and Pak Yeo-seon as a Cook.' } },
-      { type: 'ox', a: true, ep: 8, ko: { q: '에스더는 로제타에게 “최선을 다한 후에도 배울 수 없다면 그때 포기하겠다. 그 이전에는 절대 포기할 수 없다”고 답장했다.', ex: '맞습니다. 그리고 1896년 10월 1일 볼티모어 여자의과대학에 입학했습니다.' }, en: { q: 'Esther wrote to Rosetta, “After I have done all my best and can’t learn, then I have to give it up, but not before.”', ex: 'True. And on October 1, 1896, she entered the Woman’s Medical College of Baltimore.' } },
-      { type: 'order', ep: 9, ko: { q: '일어난 순서대로 눌러 보세요.', o: ['볼티모어 여자의과대학 입학', '박여선이 리버티에서 홀 추모글을 씀', '스티븐슨 부인이 “졸업까지 1년”이라고 씀', '졸업 시험을 앞둔 1900년 봄'], ex: '1896년 10월 입학, 1897년 8월 추모글, 1899년 4월 스티븐슨 부인의 글, 1900년 봄 졸업 시험 순서입니다.' }, en: { q: 'Tap them in the order they happened.', o: ['Entering the medical college in Baltimore', 'Pak writes his tribute to Hall in Liberty', 'Mrs. Stevens writes, “one more year”', 'Spring 1900, before final exams'], ex: 'Entered in October 1896, the tribute in August 1897, Mrs. Stevens’s letter in April 1899, and final exams in spring 1900.' } },
-    ] },
-  },
+  "quiz": {
+    "1": {
+      "pass": 4,
+      "q": [
+        {
+          "type": "mc",
+          "a": 2,
+          "fixed": 1,
+          "ep": 1,
+          "ko": {
+            "q": "점동이는 네 자매 가운데 몇째였을까요?",
+            "o": [
+              "첫째",
+              "둘째",
+              "셋째",
+              "넷째"
+            ],
+            "ex": "서울 정동에서 태어난 셋째 딸입니다. 태어난 해는 기록에 따라 1876년과 1877년으로 다릅니다."
+          },
+          "en": {
+            "q": "Where did Jeom-dong come among the four sisters?",
+            "o": [
+              "The first",
+              "The second",
+              "The third",
+              "The fourth"
+            ],
+            "ex": "Born in Jeong-dong, Seoul, she was the third daughter. Sources differ on her birth year: 1876 or 1877."
+          }
+        },
+        {
+          "type": "ox",
+          "a": true,
+          "ep": 1,
+          "ko": {
+            "q": "미국 벨뷰의 작은 감리교 여선교회가 해마다 40달러씩 점동이의 공부를 후원했다.",
+            "ex": "맞습니다. 피츠버그 근처 벨뷰(Bellevue)의 여선교회가 해마다 40달러를 보냈습니다."
+          },
+          "en": {
+            "q": "A small Methodist women’s society in Bellevue, USA, gave $40 a year for Jeom-dong’s schooling.",
+            "ex": "True. The society in Bellevue, near Pittsburgh, sent forty dollars every year."
+          }
+        },
+        {
+          "type": "mc",
+          "a": 0,
+          "ep": 2,
+          "ko": {
+            "q": "장맛비가 쏟아지던 밤, 점동이는 무엇을 떠올리며 두려워했을까요?",
+            "o": [
+              "노아의 홍수",
+              "요나와 큰 물고기",
+              "홍해를 건넌 일",
+              "엘리야의 불"
+            ],
+            "ex": "막 배운 노아의 홍수 이야기를 떠올리며, 하나님이 큰 물로 벌을 내리실까 두려워했습니다."
+          },
+          "en": {
+            "q": "On the night of pouring rain, what story made Jeom-dong afraid?",
+            "o": [
+              "Noah’s flood",
+              "Jonah and the great fish",
+              "Crossing the Red Sea",
+              "Elijah’s fire"
+            ],
+            "ex": "She remembered the story of Noah’s flood she had just learned and feared God would punish the people with a flood."
+          }
+        },
+        {
+          "type": "ox",
+          "a": false,
+          "ep": 2,
+          "ko": {
+            "q": "점동이 방의 기도 모임에는 끝까지 학생들만 모였다.",
+            "ex": "아닙니다. 조선인 선생님과 다른 여성들도 함께했습니다. 홀은 이를 조선 최초의 여성 기도회의 시작이라고 기록했습니다."
+          },
+          "en": {
+            "q": "Only schoolgirls ever came to the prayer meeting in Jeom-dong’s room.",
+            "ex": "False. Their teacher and other women joined them. Hall called this the beginning of Korea’s first women’s prayer meeting."
+          }
+        },
+        {
+          "type": "mc",
+          "a": 0,
+          "ep": 3,
+          "ko": {
+            "q": "점동이가 의사가 되고 싶다고 처음 말한 것은 어떤 일을 겪은 뒤였을까요?",
+            "o": [
+              "구순열 수술을 도운 뒤",
+              "영어 시험에서 1등을 한 뒤",
+              "미국에 다녀온 뒤",
+              "결혼한 뒤"
+            ],
+            "ex": "처음에는 수술을 무서워했지만, 구순열 수술을 도운 뒤 자신도 그런 수술을 하고 싶다고 했습니다."
+          },
+          "en": {
+            "q": "After what experience did Jeom-dong first say she wanted to be a doctor?",
+            "o": [
+              "Assisting at a cleft-lip operation",
+              "Winning first place in English",
+              "Visiting America",
+              "Getting married"
+            ],
+            "ex": "She had been afraid of surgery. After helping with a cleft-lip operation, she wanted to perform one herself."
+          }
+        },
+        {
+          "type": "order",
+          "ep": 3,
+          "ko": {
+            "q": "일어난 순서대로 눌러 보세요.",
+            "o": [
+              "이화학당 입학",
+              "장마철 밤의 기도",
+              "보구여관 통역",
+              "의사의 꿈을 품음"
+            ],
+            "ex": "입학한 지 거의 한 해가 된 장마철에 함께 기도했고, 1890년 통역을 맡은 뒤 수술을 도우며 의사의 꿈을 품었습니다."
+          },
+          "en": {
+            "q": "Tap them in the order they happened.",
+            "o": [
+              "Entering Ewha school",
+              "Prayer on a rainy night",
+              "Interpreting at Bogu Yeogwan",
+              "Dreaming of becoming a doctor"
+            ],
+            "ex": "The girls prayed nearly a year after she entered school. In 1890 she began interpreting, and assisting at surgery later inspired her dream."
+          }
+        }
+      ]
+    },
+    "2": {
+      "pass": 4,
+      "q": [
+        {
+          "type": "mc",
+          "a": 0,
+          "fixed": 1,
+          "ep": 4,
+          "ko": {
+            "q": "1891년 1월 25일, 세례를 받으며 김점동이 받은 새 이름은 무엇일까요?",
+            "o": [
+              "에스더",
+              "마리아",
+              "룻",
+              "한나"
+            ],
+            "ex": "올링거 목사에게 세례를 받고 ‘에스더’라는 이름을 받아 김에스더로 불리게 되었습니다."
+          },
+          "en": {
+            "q": "On January 25, 1891, what new name did Kim Jeom-dong receive at her baptism?",
+            "o": [
+              "Esther",
+              "Mary",
+              "Ruth",
+              "Hannah"
+            ],
+            "ex": "Baptized by Rev. Ohlinger, she received the name Esther and was called Esther Kim."
+          }
+        },
+        {
+          "type": "ox",
+          "a": true,
+          "ep": 4,
+          "ko": {
+            "q": "에스더는 금방 화가 나는 자기 마음을 로제타의 난로에 비유했다.",
+            "ex": "맞습니다. 유리처럼 맑고 세상처럼 넓은 마음을 갖고 싶다고도 썼습니다."
+          },
+          "en": {
+            "q": "Esther compared her quick temper to Rosetta’s stove.",
+            "ex": "True. She also hoped for a heart as clear as glass and as wide as the world."
+          }
+        },
+        {
+          "ep": 4,
+          "type": "mc",
+          "a": 1,
+          "ko": {
+            "q": "혼인을 앞둔 에스더가 계속하고 싶었던 일은 무엇이었나요?",
+            "o": [
+              "옷을 만드는 일",
+              "환자를 돕는 일",
+              "가게를 여는 일"
+            ],
+            "ex": "에스더는 결혼한 뒤에도 로제타를 도와 환자들을 만나고 싶어 했습니다."
+          },
+          "en": {
+            "q": "What did Esther hope to continue after marriage?",
+            "o": [
+              "Making clothes",
+              "Helping patients",
+              "Running a shop"
+            ],
+            "ex": "She wanted to continue helping Rosetta care for patients."
+          }
+        },
+        {
+          "type": "mc",
+          "a": 1,
+          "ep": 5,
+          "ko": {
+            "q": "박여선이 서울에서 하던 일은 무엇이었을까요?",
+            "o": [
+              "서당 훈장",
+              "마부",
+              "약방 주인",
+              "뱃사공"
+            ],
+            "ex": "서울에서 말을 돌보던 마부였습니다. 1892년 가을 윌리엄 홀의 평양 여행에 동행했습니다."
+          },
+          "en": {
+            "q": "What work did Pak Yeo-seon do in Seoul?",
+            "o": [
+              "Village schoolmaster",
+              "Horse groom",
+              "Pharmacy owner",
+              "Boatman"
+            ],
+            "ex": "He tended horses in Seoul and accompanied William Hall to Pyongyang in the fall of 1892."
+          }
+        },
+        {
+          "type": "mc",
+          "a": 0,
+          "ep": 5,
+          "ko": {
+            "q": "어떤 신부가 좋으냐는 윌리엄 홀의 물음에 박여선은 무엇이라고 대답했을까요?",
+            "o": [
+              "하나님을 위해 일하는 여자",
+              "음식과 바느질을 잘하는 여자",
+              "부잣집 딸",
+              "양반집 딸"
+            ],
+            "ex": "박여선은 주님의 일을 할 수 있는 신부가 좋았다고 1897년 회고에 썼습니다. 에스더가 영어로 옮겼습니다."
+          },
+          "en": {
+            "q": "When William Hall asked what kind of bride he wanted, what did Pak Yeo-seon answer?",
+            "o": [
+              "A woman who works for God",
+              "A woman who cooks and sews well",
+              "A rich man’s daughter",
+              "A noble family’s daughter"
+            ],
+            "ex": "In his 1897 account, translated by Esther, he wrote, “I told him I preferred the bride that could work for the Lord.”"
+          }
+        },
+        {
+          "type": "order",
+          "ep": 5,
+          "ko": {
+            "q": "일어난 순서대로 눌러 보세요.",
+            "o": [
+              "세례를 받고 에스더가 됨",
+              "로제타가 윌리엄 홀과 결혼",
+              "박여선이 홀과 평양에 감",
+              "에스더와 박여선의 결혼"
+            ],
+            "ex": "1891년 1월 세례, 1892년 6월 로제타의 결혼, 1892년 가을 평양 여행, 1893년 5월 24일 결혼 순서입니다."
+          },
+          "en": {
+            "q": "Tap them in the order they happened.",
+            "o": [
+              "Esther’s baptism",
+              "Rosetta marries William Hall",
+              "Pak travels to Pyongyang with Hall",
+              "Esther and Pak are married"
+            ],
+            "ex": "Baptism in January 1891, Rosetta’s wedding in June 1892, the Pyongyang trip in fall 1892, and the wedding on May 24, 1893."
+          }
+        }
+      ]
+    },
+    "3": {
+      "pass": 4,
+      "q": [
+        {
+          "ep": 6,
+          "type": "mc",
+          "a": 1,
+          "ko": {
+            "q": "박해를 겪은 뒤 박여선과 에스더는 무엇을 했나요?",
+            "o": [
+              "곧바로 미국으로 떠났다",
+              "교인들과 함께 예배했다",
+              "선교 활동을 그만두었다"
+            ],
+            "ex": "두 사람은 김창식과 함께 말씀을 읽고 찬양하는 자리에 있었습니다."
+          },
+          "en": {
+            "q": "What did the couple do after the persecution?",
+            "o": [
+              "Left for America at once",
+              "Worshipped with other believers",
+              "Stopped their work"
+            ],
+            "ex": "They gathered with Kim Chang-sik and fellow believers for Scripture and praise."
+          }
+        },
+        {
+          "type": "ox",
+          "a": true,
+          "ep": 6,
+          "ko": {
+            "q": "평양에서 박여선이 맞을 때, 윌리엄 홀이 공문을 내주자 관원이 물러갔다.",
+            "ex": "맞습니다. 이튿날 밤 박여선과 에스더는 김창식과 함께 찬양 모임에 참석했습니다(홀 일기 4권 필기 198~199, 205쪽)."
+          },
+          "en": {
+            "q": "When an officer beat Pak in Pyongyang, William Hall handed over the official notice and the officer left.",
+            "ex": "True. The next evening Pak and Esther joined Kim Chang-sik for worship (Hall’s diary, vol. 4, manuscript pp. 198–199, 205)."
+          }
+        },
+        {
+          "type": "mc",
+          "a": 0,
+          "ep": 7,
+          "ko": {
+            "q": "세상을 떠나기 이틀 전, 윌리엄 홀은 평양에 간 일을 두고 아내에게 무엇이라고 했을까요?",
+            "o": [
+              "나는 예수님을 위해 갔고, 그분께서 갚아 주실 것이오",
+              "평양에는 다시 가지 마시오",
+              "조선을 떠나 미국에 머무시오",
+              "병원을 더 크게 지으시오"
+            ],
+            "ex": "11월 22일 목요일 오후에 예수님을 위해 한 일이라고 말했고, 24일 토요일 해 질 무렵 세상을 떠났습니다(홀 전기 347쪽)."
+          },
+          "en": {
+            "q": "Two days before his death, what did William Hall tell his wife about going to Pyongyang?",
+            "o": [
+              "I did it for Jesus’ sake, and He will reward me",
+              "Never go back to Pyongyang",
+              "Leave Korea and stay in America",
+              "Build a bigger hospital"
+            ],
+            "ex": "He said, “I did it for Jesus’ sake, and He will reward me,” on Thursday, November 22. He died at sunset on Saturday, November 24 (Hall, p. 347)."
+          }
+        },
+        {
+          "type": "mc",
+          "a": 2,
+          "ep": 8,
+          "ko": {
+            "q": "1895년 미국 입국 승객 명단에 에스더의 직업은 무엇이라고 적혔을까요?",
+            "o": [
+              "의사",
+              "학생",
+              "하인(Servant)",
+              "선교사"
+            ],
+            "ex": "S.S. China호 승객 명단에 에스더는 하인(Servant), 박여선은 요리사(Cook)로 적혀 있습니다. 기재 이유는 명부에 없습니다."
+          },
+          "en": {
+            "q": "On the 1895 passenger list, what was Esther’s occupation recorded as?",
+            "o": [
+              "Doctor",
+              "Student",
+              "Servant",
+              "Missionary"
+            ],
+            "ex": "On the S.S. China list, Esther was recorded as a Servant and Pak Yeo-seon as a Cook. The list does not say why."
+          }
+        },
+        {
+          "type": "ox",
+          "a": true,
+          "ep": 8,
+          "ko": {
+            "q": "에스더는 최선을 다해 보기 전에는 포기하지 않겠다는 뜻을 로제타 홀에게 편지로 전했다.",
+            "ex": "맞습니다. 그리고 1896년 10월 1일 볼티모어 여자의과대학에 입학했습니다."
+          },
+          "en": {
+            "q": "Esther wrote to Rosetta Hall that she would not give up before doing her best.",
+            "ex": "True. And on October 1, 1896, she entered the Woman’s Medical College of Baltimore."
+          }
+        },
+        {
+          "type": "order",
+          "ep": 9,
+          "ko": {
+            "q": "일어난 순서대로 눌러 보세요.",
+            "o": [
+              "볼티모어 여자의과대학 입학",
+              "박여선이 리버티에서 홀 추모글을 씀",
+              "스티븐스 부인이 졸업까지 1년 남았다고 씀",
+              "졸업 시험을 앞둔 1900년 봄"
+            ],
+            "ex": "1896년 10월 입학, 1897년 8월 추모글, 1899년 4월 27일 스티븐스 부인의 편지, 1900년 봄 의대 졸업시험 순서입니다."
+          },
+          "en": {
+            "q": "Tap them in the order they happened.",
+            "o": [
+              "Entering the medical college in Baltimore",
+              "Pak writes his tribute to Hall in Liberty",
+              "Mrs. Stevens writes that a year of study remains",
+              "Spring 1900, before final exams"
+            ],
+            "ex": "Enrollment in October 1896, the tribute in August 1897, Mrs. Stevens’s letter on April 27, 1899, then medical school finals in spring 1900."
+          }
+        }
+      ]
+    },
+    "4": {
+      "pass": 4,
+      "q": [
+        {
+          "ep": 10,
+          "type": "ox",
+          "a": false,
+          "ko": {
+            "q": "에스더가 졸업식 단상에 오를 때 여선은 객석에 있었다.",
+            "ex": "박여선은 졸업식 16일 전인 1900년 4월 28일 세상을 떠났습니다."
+          },
+          "en": {
+            "q": "Yousan watched Esther graduate.",
+            "ex": "He died on April 28, 1900, sixteen days before commencement."
+          }
+        },
+        {
+          "type": "mc",
+          "ep": 10,
+          "a": 1,
+          "ko": {
+            "q": "에스더가 의학 학위를 받은 학교는 어디일까요?",
+            "o": [
+              "존스홉킨스 의대",
+              "볼티모어 여자의과대학",
+              "펜실베이니아 여자의과대학"
+            ],
+            "ex": "1900년 5월 14일 볼티모어 여자의과대학에서 M.D.를 받았습니다."
+          },
+          "en": {
+            "q": "Where did Esther earn her medical degree?",
+            "o": [
+              "Johns Hopkins",
+              "Woman’s Medical College of Baltimore",
+              "Woman’s Medical College of Pennsylvania"
+            ],
+            "ex": "Her commencement was on May 14, 1900, in Baltimore."
+          }
+        },
+        {
+          "ep": 11,
+          "type": "ox",
+          "a": true,
+          "ko": {
+            "q": "에스더는 귀국한 뒤 서울과 평양에서 환자를 돌봤다.",
+            "ex": "서울 보구여관과 평양 광혜여원에서 일했습니다."
+          },
+          "en": {
+            "q": "Esther cared for patients in both Seoul and Pyongyang.",
+            "ex": "She worked at women’s hospitals in both cities."
+          }
+        },
+        {
+          "ep": 11,
+          "type": "ox",
+          "a": false,
+          "ko": {
+            "q": "부부 기념비가 있으니 에스더의 묘도 볼티모어에 있다.",
+            "ex": "기념비와 실제 묘는 다릅니다. 에스더의 장지는 아직 확인되지 않았습니다."
+          },
+          "en": {
+            "q": "The memorial proves that Esther is buried in Baltimore.",
+            "ex": "The memorial honors both of them. Her burial place remains unknown."
+          }
+        },
+        {
+          "type": "mc",
+          "a": 2,
+          "ep": 12,
+          "ko": {
+            "q": "박여선이 쓴 추모글을 영어로 옮긴 사람은?",
+            "o": [
+              "셔우드 홀",
+              "로제타 홀",
+              "박에스더"
+            ],
+            "ex": "1897년 홀 전기에 글쓴이와 옮긴이가 함께 기록되어 있습니다."
+          },
+          "en": {
+            "q": "Who translated Yousan’s tribute into English?",
+            "o": [
+              "Sherwood Hall",
+              "Rosetta Hall",
+              "Esther Pak"
+            ],
+            "ex": "The 1897 biography credits both writer and translator."
+          }
+        },
+        {
+          "ep": 12,
+          "type": "ox",
+          "a": true,
+          "ko": {
+            "q": "셔우드 홀은 결핵 퇴치를 위해 크리스마스 씰 모금을 시작했다.",
+            "ex": "1932년 12월부터 편지를 보내는 사람들도 이 일에 참여할 수 있었습니다."
+          },
+          "en": {
+            "q": "Sherwood Hall launched the Christmas Seal campaign to fight tuberculosis.",
+            "ex": "In December 1932 people could help by buying seals for their letters."
+          }
+        }
+      ]
+    }
+  }
 };
