@@ -349,15 +349,66 @@ html[lang="en"] #seat12 .heading h1{font-size: 8cqw;}
 #seat12.large article.say p{white-space: normal;}
 @media (max-width: 365px){#seat12 .n,#seat12 .quote,#seat12 .prayer,#seat12 .verse,#seat12 .say p{white-space: normal;}
 #seat12 .heading h1{font-size: 8.5cqw;}}
-#seat12{background:var(--paper);container-type:inline-size}#seat12 .intro img{height:auto}#seat12 .intro small{display:block}#seat12 .intro div{flex:1}#seat12 .intro{white-space:pre-line}#seat12 #seatNotes{max-width:none}#seat12 #seatNotes a{text-decoration:underline}#seat12 .echo img:first-child{height:auto}#seat12 .say{line-height:normal}#seat12 .heading{font-weight:400}#seat12 .heading h1{font-weight:700}#seat12 .heading p{line-height:1.4} #seat12 #seatNotes cite{display:block} #seat12 .intro img{flex-shrink:0}
+#seat12 .heading{inset: 6% 3% auto;}
+#seat12 .heading h1{margin-top: 2.4cqw; font-weight: 700; font-size: 9.2cqw; line-height: 1.1; letter-spacing: -0.04em;}
+#seat12 .heading p{font-size: 3.4cqw; margin-top: 3.2cqw; color: rgb(241, 212, 155);}
+#seat12 .heading span{font-size: 3.05cqw; color: rgb(255, 246, 228);}
+#seat12 .intro div{flex: 1 1 0%;}
+#seat12 .intro img{flex-shrink: 0;}
+#seat12 .intro{padding: 8% 6.5%; gap: 6%; text-wrap: pretty;}
+#seat12 .quote,#seat12 .verse{font-family: Batang, AppleMyungjo, Georgia, serif; line-height: 1.83;}
+#seat12 .plate{background: rgb(233, 223, 201); padding: 5cqw 22cqw 0px;}
+#seat12 .plate img{box-shadow: rgba(80, 48, 12, 0.2) 0px 5px 14px; transform: rotate(-2deg); border: 3px solid rgb(255, 249, 232);}
+#seat12 .caption{background: rgb(233, 223, 201); font-size: max(13px, 3.1cqw); color: rgb(97, 72, 39); padding: 5cqw 5cqw 6cqw; text-align: center;}
+#seat12 .say:has(+ .prayer),#seat12 .say:has(+ .quote),#seat12 .say:has(+ .later){padding-bottom: 7cqw;}
+#seat12 .say + .n{padding-top: 8cqw;}
+#seat12 .n,#seat12 .verse,#seat12 .quote,#seat12 .prayer,#seat12 .say p{white-space: normal; text-wrap-style: pretty;}
+#seat12 .n,#seat12 .verse,#seat12 .quote,#seat12 .prayer{padding-inline: 6.25cqw; line-height: 1.76; font-size: var(--size); letter-spacing: -0.018em;}
+#seat12 .n b{color: rgb(128, 65, 30);}
+#seat12 .para + .para{margin-top: 5cqw;}
+#seat12 .label{font-size: clamp(13px, 3.8cqw, 17px); letter-spacing: 0px; padding: 7cqw 3.5cqw 5cqw;}
+#seat12 .label::before,#seat12 .label::after{width: 3.7cqw; margin: 0px 2.2cqw;}
+#seat12 .say p{line-height: 1.64;}
+#seat12 .w3 p{background: rgb(248, 237, 246); border-color: rgb(211, 184, 210);}
+#seat12 .w3 .tag{color: rgb(121, 66, 116);}
+#seat12 .prayer::before{content: none;}
+#seat12 .prayer{font-weight: 500; padding: 12cqw 8cqw;}
+#seat12 .echo1{border-bottom: 1.4cqw solid rgb(23, 36, 62);}
+#seat12 .echo2 + .later{background: rgb(24, 38, 64); color: rgb(234, 210, 172); padding: 12cqw 5cqw 0px; font-size: var(--size);}
+#seat12 .end{line-height: 1.65; background: rgb(24, 38, 64); font-size: calc(1.23 * var(--size)); padding: 7cqw 4cqw 12cqw;}
+#seat12 .end .by{color: rgb(245, 223, 168); font-size: 14px; font-weight: 400;}
+#seat12 .finish{padding: 8cqw 4cqw; font-size: 3.6cqw; letter-spacing: 0.1em; border-top: 1px solid rgba(167, 133, 78, 0.533);}
+#seat12 .thought img{aspect-ratio: 2.15 / 1; object-fit: cover; object-position: 50% 39%;}
+#seat12 .thought{background: rgb(255, 251, 244);}
+#seat12 details cite{display: block; margin-top: 1em;}
+#seat12 #seatNotes{padding: 28px 7% 32px;}
+#seat12 .source{font-size: 15px; display: block; color: rgb(115, 68, 21); text-decoration: underline; margin: 15px 0px 25px;}
+#seat12 .notice{font-size: max(13px, 3.2cqw); padding: 4.4cqw 6cqw; color: rgb(110, 96, 72); line-height: 1.6; background: rgb(247, 240, 223); text-align: center; border-top: 1px solid rgb(231, 213, 183);}
+#seat12 .intro small{letter-spacing: 0px;}
+#seat12 .label,#seat12 .n,#seat12 .verse,#seat12 .quote,#seat12 .caption,#seat12 .prayer,#seat12 .later,#seat12 .end{word-break: keep-all; overflow-wrap: anywhere;}
+html[lang="en"] #seat12 article{word-break: normal;}
+#seat12 .intro,#seat12 .say p{overflow-wrap: anywhere;}
+html[lang="en"] #seat12 .heading h1{font-size: 7.9cqw;}
+html[lang="en"] #seat12 .heading span{letter-spacing: 0.1em;}
+html[lang="en"] #seat12 .n,html[lang="en"] #seat12 .verse,html[lang="en"] #seat12 .quote{line-height: 1.63;}
+#seat12 #seatNotes{container-type: inline-size;}
+#seat12 #seatNotes .credit{font-size: 14px;}
+#seat12 .say + .say{padding-top: 4cqw;}
+#seat12 .n + .label{padding-top: 3cqw;}
+#seat12 .n + .say{padding-top: 1cqw;}
+#seat12 .label + .n{padding-top: 3cqw;}
+#seat12 .quote + .n{padding-top: 9cqw;}
+#seat12 .say p{max-width: 93%;}
+#seat12 .by{letter-spacing: 0px;}
+#seat12{background:var(--paper);container-type:inline-size}#seat12 .intro img{height:auto}#seat12 .intro small{display:block}#seat12 .intro div{flex:1}#seat12 .intro{white-space:normal}#seat12 #seatNotes{max-width:none}#seat12 #seatNotes a{text-decoration:underline}#seat12 .thought img{height:auto} #seat12 .plate img{height:auto} #seat12 .intro img{height:auto}#seat12 .say{line-height:normal}#seat12 .heading{font-weight:400}#seat12 .heading h1{font-weight:700}#seat12 .heading p{line-height:1.4} #seat12 #seatNotes cite{display:block} #seat12 .intro img{flex-shrink:0}
 </style>
 </head>
 <body>
 <div id="prog"></div><a id="fnext" href="#" style="display:none"></a>
 <div class="app wrap" id="app"></div>
-<script src="data.js?v=20261219seat2"></script>
-<script src="data_en.js?v=20261219seat2"></script>
-<script src="season.js?v=20261219seat2"></script>
+<script src="data.js?v=20261220sw1"></script>
+<script src="data_en.js?v=20261220sw1"></script>
+<script src="season.js?v=20261220sw1"></script>
 <script>
 const webStorage=(()=>{try{return window.localStorage}catch{const m={};return {getItem:k=>m[k]??null,setItem:(k,v)=>{m[k]=String(v)},removeItem:k=>{delete m[k]}}}})();
 Object.assign(window.WEBTOON_EN.ui,{cont:n=>'Continue · Ep. '+n,cnt:n=>n+' eps',ep:n=>'Episode '+n,epShort:n=>'Ep. '+n});
@@ -419,7 +470,7 @@ function renderHome() {
     <div class="cta"><a class="p" href="#ep-${firstReady}">${U.start}</a>${last && ready(last) ? `<a class="s" href="#ep-${last}">${U.cont(last)}</a>` : ''}</div>
     <div class="sec"><h2>${U.starterH}</h2><div class="sub">${U.starterSub}</div></div>
     <div class="chips">${W.starter.map(n => ready(n)
-      ? `<a class="chip" href="#ep-${n}"><img src="${Number(n)===12?'thumb_ep12seat.webp':'thumb_ep'+String(n).padStart(2,'0')+'.webp'}" alt=""><div class="n">${U.ep(n)}</div><div class="q">${W.titles[n]}</div></a>`
+      ? `<a class="chip" href="#ep-${n}"><img src="${Number(n)===12?'thumb_ep12sw.webp':'thumb_ep'+String(n).padStart(2,'0')+'.webp'}" alt=""><div class="n">${U.ep(n)}</div><div class="q">${W.titles[n]}</div></a>`
       : `<div class="chip off"><div class="n">${U.ep(n)} · ${U.soon}</div><div class="q">${W.titles[n]}</div></div>`).join('')}</div>
     <div class="sec"><h2>${U.tocH}</h2><div class="sub">${U.tocSub} · ${T().allSeasons}</div></div><div class="pbtnwrap"><button class="pbtn" onclick="shareProgress()">${PTT().btn}</button></div>`;
   h += seasonTOC();
@@ -529,7 +580,7 @@ function seasonTOC() {
       const p = W.parts.find(pp => pp.eps.includes(k));
 
       const href = un ? `#ep-${k}` : `#lock-${s.n}-${k}`;
-      const th = `<img class="th" src="${Number(k)===12?'thumb_ep12seat.webp':'thumb_ep'+String(k).padStart(2,'0')+'.webp'}" alt="" loading="lazy" onerror="this.outerHTML='<span class=&quot;th ph&quot;>✦</span>'">`;
+      const th = `<img class="th" src="${Number(k)===12?'thumb_ep12sw.webp':'thumb_ep'+String(k).padStart(2,'0')+'.webp'}" alt="" loading="lazy" onerror="this.outerHTML='<span class=&quot;th ph&quot;>✦</span>'">`;
       h += ready(k) ? `<a class="ep-row${rd.includes(k) ? ' rd' : ''}" href="${href}">${th}<span class="mid"><span class="no">${U.epShort(k)}</span><span class="q">${W.titles[k]}</span></span><span class="tag new">${rd.includes(k) ? '✓' : U.read}</span></a>`
         : `<div class="ep-row off"><span class="th ph">✦</span><span class="mid"><span class="no">${U.epShort(k)}</span><span class="q">${W.titles[k]}</span></span><span class="tag">${U.soon}</span></div>`;
     }
