@@ -248,13 +248,116 @@ button.right{border-color:#3E9B4F!important;background:#EAF6EC!important}button.
 .hero .tx{top:12%;padding:0 11px}.hero .ey{font-size:12px;color:#674b1c}.hero h1{font-size:clamp(25px,8.35cqw,43px);margin-top:9px;text-wrap:balance}.hero .shade{background:linear-gradient(180deg,#fcf6e9ed,#fff9e6b0 23%,transparent 49%,transparent 84%,#f6f1e7)}
 .intro20{padding:9px 6% 22px;color:#17263c;font-weight:550;font-size:clamp(17px,4.7cqw,21px);line-height:1.72;text-align:center;word-break:keep-all;text-wrap:pretty;background:#f6f1e7;letter-spacing:-.025em}.intro20 strong{color:#724d16}.intro20 p+p{margin-top:.6em}.intro20 p{margin:0}.cta{background:#f6f1e7;padding-top:2px}.sec h2{font-size:clamp(20px,5.1cqw,24px);word-break:keep-all}.sec .sub{font-size:15px;color:#62543f}
 .chips{display:grid;grid-template-columns:1fr 1fr;gap:13px;padding:12px 18px 5px;overflow:visible}.chip{min-width:0;padding:0;overflow:hidden;justify-content:flex-start;box-shadow:0 4px 11px #4329070c;border:1px solid #e5d9c4;background:#fff;border-radius:14px}.chip img{display:block;width:100%;aspect-ratio:5/3;object-fit:cover;object-position:center}.chip .n{font-size:13px;margin:11px 12px 0}.chip .q{font-weight:750;font-size:clamp(15.5px,4.15cqw,18px);line-height:1.38;word-break:keep-all;margin:4px 12px 14px}.chip:last-child{grid-column:1/-1;display:grid;grid-template-columns:40% 1fr;align-items:center;min-height:0;background:#1d2b45;border-color:#1d2b45}.chip:last-child img{grid-row:1/3;height:100%;aspect-ratio:1.32;object-position:50% 49%}.chip:last-child .n{align-self:end;color:#f8d598}.chip:last-child .q{align-self:start;color:white}.chip:focus-visible{outline:3px solid #94622b}.part .pt small{font-size:13px}.episode-scene{background:#fffdf9;position:relative}.scene-label{font-size:clamp(14px,3.65cqw,17px);font-weight:700;padding:12px 6%;letter-spacing:.025em;background:#243552;color:#fff;text-align:center;word-break:keep-all}.lines20{display:flex;flex-direction:column;gap:12px;padding:20px 5.2% 14px;background:linear-gradient(#eee5d5,#fffdf9);border-bottom:1px solid #eee5d5}.voice20{position:relative;align-self:flex-start;max-width:92%;font-size:clamp(16px,4.45cqw,21px);line-height:1.5;letter-spacing:-.015em;color:#1c2a40;font-weight:550;background:#fff;padding:11px 17px;border:1.4px solid #a39885;border-radius:18px;box-shadow:0 2px 3px #372c1720;word-break:keep-all;overflow-wrap:anywhere;text-wrap:pretty}.voice20.r{align-self:flex-end;background:#edf3f9;border-color:#9eaec4}.voice20:not(.inner):before{content:'';position:absolute;top:-6px;left:22px;width:9px;height:9px;background:inherit;border-top:inherit;border-left:inherit;transform:rotate(45deg)}.voice20.r:before{left:auto;right:22px}.voice20.inner{background:#fffbef;border-style:dashed;border-color:#a28755;color:#584425}.voice20.shout{font-weight:850}.voice20 .speaker{display:block;color:#755121;font-size:max(13px,3.35cqw);font-weight:750;margin-bottom:3px}.voice20.fx{border:0;box-shadow:none;background:none;color:#705728;font-weight:800;font-style:italic;letter-spacing:.09em;padding:1px;align-self:center}.voice20.fx:before{display:none}.narr{font-size:clamp(17px,4.6cqw,22px);padding:8cqw 6.8cqw;line-height:1.74}.xcard.two p{font-size:clamp(16px,4.25cqw,20px);line-height:1.65}.sum li{font-size:clamp(15px,4cqw,19px)}.note19{font-size:clamp(14px,3.65cqw,17px)}.facts>summary{font-size:16px;cursor:pointer;color:#6b4b20;font-weight:bold;text-align:center;padding:16px 0;background:#f9f2e5}.facts[open]>summary{margin-bottom:15px}.xcard.two{margin-top:6cqw}.ep-row .q{font-size:16px}.ep-row .no,.ep-row .tag{font-size:13px}.panel:not(.cover) img{object-fit:contain}.panel:not(.cover){background:#fffdf9}html[lang=en] .intro20,html[lang=en] .voice20{word-break:normal;letter-spacing:0}.finale .title{line-height:1.18}
-</style></head>
+</style><style>
+
+
+#seat12{margin: 0px; color: rgb(36, 40, 58); font-family: "Apple SD Gothic Neo", "Malgun Gothic", system-ui, sans-serif; word-break: keep-all; overflow-wrap: anywhere; --paper: #fffcf6; --navy: #1c2a44; --size: clamp(17px,4.8vw,21px);}
+#seat12.large{--size: clamp(20px,5.55vw,25px);}
+html[lang="en"] #seat12{word-break: normal;}
+#seat12 a,#seat12 summary{font-family: inherit; cursor: pointer; -webkit-tap-highlight-color: transparent;}
+#seat12 a{color: inherit;}
+
+#seat12 a:focus-visible,#seat12 summary:focus-visible{outline: 3px solid rgb(214, 150, 66);}
+#seat12 #seatNotes{max-width: 570px; margin: 0px auto;}
+
+
+
+
+
+
+
+#seat12 figure,#seat12 p,#seat12 h1,#seat12 h2,#seat12 blockquote{margin: 0px;}
+#seat12 img{display: block; width: 100%; height: auto;}
+#seat12 #cover{position: relative; color: rgb(255, 239, 208); isolation: isolate;}
+#seat12 #cover img{aspect-ratio: 1122 / 1402;}
+#seat12 #cover::after{content: ""; position: absolute; inset: 0px; background: linear-gradient(rgba(18, 26, 61, 0.2), rgba(26, 32, 69, 0.165) 30%, transparent 46%); z-index: 0;}
+#seat12 .heading{position: absolute; inset: 10.7% 3% auto; text-align: center; z-index: 1; text-shadow: rgb(27, 36, 78) 0px 2px 15px;}
+#seat12 .heading span{font-size: clamp(12px, 3.4cqw, 16px); letter-spacing: 0.16em;}
+#seat12 .heading h1{font-family: Batang, AppleMyungjo, Georgia, serif; letter-spacing: -0.05em; font-size: 8.85cqw; line-height: 1.26; margin-top: 4cqw; color: rgb(255, 251, 237);}
+#seat12 .heading p{margin-top: 4.4cqw; font-size: 3.6cqw; letter-spacing: 0.06em; font-weight: 500;}
+#seat12 .intro{background: rgb(248, 240, 223); display: flex; align-items: center; gap: 6%; padding: 10% 8%; font-size: var(--size); line-height: 1.65;}
+#seat12 .intro img{width: 33%; border: 5px solid rgb(255, 255, 255); box-shadow: rgba(107, 80, 57, 0.17) 0px 6px 15px; transform: rotate(-4deg);}
+#seat12 .intro small,#seat12 #seatNotes small,#seat12 .label,#seat12 .by,#seat12 .tag{display: block; font-size: clamp(13px, 3.28cqw, 15px); line-height: 1.6; letter-spacing: 0.04em; color: rgb(128, 85, 34); font-weight: 700;}
+#seat12 .intro small{margin-bottom: 10px;}
+#seat12 .label{text-align: center; padding: 7cqw 4cqw 4.4cqw;}
+#seat12 .label::before,#seat12 .label::after{content: ""; vertical-align: middle; width: 5cqw; height: 1px; background: rgb(191, 154, 99); display: inline-block; margin: 0px 3cqw;}
+#seat12 .n,#seat12 .quote,#seat12 .verse,#seat12 .later,#seat12 .pause,#seat12 .prayer,#seat12 .end{white-space: pre-line; text-align: center; line-height: 1.85; font-size: var(--size); padding: 10cqw 5.2cqw; letter-spacing: -0.018em; text-wrap-style: pretty;}
+#seat12 .n b{color: rgb(119, 72, 35);}
+#seat12 article + article.n{padding-top: 0px;}
+#seat12 .say{display: flex; align-items: flex-start; flex-direction: column; padding: 6.5cqw 5.5cqw 0px;}
+#seat12 .say + .say{padding-top: 3cqw;}
+#seat12 .say:has(+ figure),#seat12 .say:has(+ .label),#seat12 .say:has(+ .verse),#seat12 .say:has(+ .pause),#seat12 .say:has(+ .end){padding-bottom: 7.3cqw;}
+#seat12 .say p{line-height: 1.6; font-size: var(--size); border: 1px solid rgb(215, 197, 167); border-radius: 4.6cqw 4.6cqw 4.6cqw 0px; background: rgb(255, 255, 255); padding: 3.2cqw 4.6cqw; max-width: 92%; white-space: pre-line; box-shadow: rgba(140, 117, 65, 0.05) 0px 3px 4px;}
+#seat12 .tag{font-size: max(13px, 3.3cqw); margin-bottom: 1.1cqw; padding: 0px 1cqw;}
+#seat12 .w1{align-items: flex-end;}
+#seat12 .w1 p{background: rgb(234, 240, 235); border-color: rgb(190, 205, 196); border-radius: 4.6cqw 4.6cqw 0px;}
+#seat12 .w1 .tag{color: rgb(52, 88, 72);}
+#seat12 .w2 p{background: rgb(240, 244, 250); border-color: rgb(194, 206, 223);}
+#seat12 .w2 .tag{color: rgb(62, 87, 127);}
+#seat12 .w3 p,#seat12 .w4 p{background: rgb(255, 241, 228); border-color: rgb(228, 186, 153);}
+#seat12 .quote,#seat12 .verse,#seat12 .prayer,#seat12 .end{background: var(--navy); color: rgb(255, 249, 236); font-family: Batang, AppleMyungjo, Georgia, serif; font-size: calc(var(--size) * 1.04); line-height: 1.9; padding: 10cqw 5.2cqw;}
+#seat12 .quote .by,#seat12 .verse .by{font-family: system-ui, sans-serif; color: rgb(234, 208, 160); letter-spacing: 0px; font-weight: 500; font-size: max(13px, 3.3cqw); margin-top: 5cqw;}
+#seat12 .quote + .say,#seat12 .verse + .n,#seat12 .n + .say{padding-top: 8.2cqw;}
+#seat12 .verse{background: linear-gradient(rgb(35, 52, 83), rgb(20, 33, 59)); padding: 16cqw 6cqw;}
+#seat12 .verse b{color: rgb(251, 214, 144);}
+#seat12 .stone{padding: 5cqw 12cqw 0px; background: rgb(28, 42, 68);}
+#seat12 .stone img{border: 5px solid rgb(255, 250, 239);}
+#seat12 .tall img{aspect-ratio: 4 / 5;}
+#seat12 .pause{background: linear-gradient(rgb(255, 250, 240), rgb(238, 227, 213)); padding: 13cqw 4cqw;}
+#seat12 .prayer{padding: 17cqw 4cqw; background: radial-gradient(150% 110% at 50% 125%, rgb(117, 71, 44), rgb(37, 49, 80) 53%, rgb(25, 36, 59)); font-weight: 600;}
+#seat12 .prayer::before{content: "✦"; display: block; color: rgb(255, 220, 148); font-size: 23px; margin: 0px auto 3cqw;}
+#seat12 .memory{filter: sepia(0.18) saturate(0.82);}
+#seat12 .later{font-size: calc(.96 * var(--size)); padding: 18cqw 4cqw;}
+#seat12 .end{background: rgb(23, 36, 62); padding: 11cqw 4cqw 12cqw; font-size: calc(1.38 * var(--size)); font-weight: bold; color: rgb(255, 226, 164);}
+#seat12 .end .by{font: 12px system-ui, sans-serif; letter-spacing: 0.25em; margin-top: 8cqw; color: rgb(255, 255, 255);}
+#seat12 #seatNotes{background: rgb(248, 241, 228); padding: 34px 7% 42px; box-sizing: border-box; font-size: var(--size); line-height: 1.72; text-align: center;}
+#seat12 #seatNotes h2{font-size: 1.12em; margin: 14px 0px; font-weight: 700; color: rgb(28, 41, 69); text-wrap: balance;}
+#seat12 #seatNotes small{letter-spacing: 0.04em;}
+#seat12 #seatNotes p{font-size: 0.94em;}
+#seat12 details{border-top: 1px solid rgb(202, 188, 158); border-bottom: 1px solid rgb(202, 188, 158); margin: 30px 0px 22px; text-align: left; line-height: 1.72; font-size: max(15px, 0.84em);}
+#seat12 summary{padding: 15px 0px; color: rgb(37, 52, 82); font-weight: 700; text-align: center;}
+#seat12 details h3{margin: 18px 0px 5px; color: rgb(116, 71, 23); font-size: 1.03em;}
+#seat12 details p{margin: 0px 0px 12px; font-size: 1em;}
+#seat12 details cite{font: 0.94em / 1.6 Georgia; color: rgb(82, 75, 64);}
+#seat12 details section{margin-bottom: 24px;}
+#seat12 #seatNotes nav{display: flex; justify-content: center; flex-wrap: wrap; gap: 8px;}
+#seat12 #seatNotes nav a{display: block; text-decoration: none; background: rgb(30, 44, 70); color: rgb(255, 255, 255); padding: 10px 16px; border-radius: 24px; font-size: 15px;}
+#seat12 #seatNotes nav a + a{background: none; border: 1px solid rgb(152, 134, 105); color: rgb(38, 51, 74);}
+#seat12 #seatNotes .credit{margin: 27px auto 0px; font-size: 13px; color: rgb(107, 97, 78);}
+html[lang="en"] #seat12 .n,html[lang="en"] #seat12 .verse,html[lang="en"] #seat12 .quote{line-height: 1.6;}
+@media (min-width: 590px){#seat12 #seatNotes{padding: 44px 45px 55px;}}
+@media (max-width: 360px){
+
+#seat12 .n,#seat12 .quote,#seat12 .verse{padding-left: 4cqw; padding-right: 4cqw;}}
+#seat12 .document{padding: 5cqw; background: rgb(244, 236, 213);}
+#seat12 .document img{box-shadow: rgba(57, 36, 20, 0.15) 0px 3px 10px;}
+#seat12 .echo{background: rgb(23, 36, 62); display: grid; gap: 2cqw;}
+#seat12 .echo img:first-child{aspect-ratio: 834 / 468; object-fit: cover; object-position: 50% 92%;}
+#seat12 .finish{padding: 11cqw 3cqw; background: rgb(23, 36, 62); text-align: center; font-size: 16px; color: rgb(255, 223, 173); letter-spacing: 0.14em;}
+#seat12 .tall img{aspect-ratio: auto;}
+#seat12 #seatNotes details{margin-top: 0px;}
+#seat12 .heading h1{text-wrap: balance;}
+html[lang="en"] #seat12 .heading h1{font-size: 8cqw;}
+#seat12 .intro div{min-width: 0px;}
+#seat12 .say p,#seat12 .n,#seat12 .quote,#seat12 .prayer,#seat12 .verse{text-wrap: pretty;}
+#seat12 .say p{max-width: 95%;}
+#seat12 .end .by{margin-top: 3cqw;}
+#seat12 .end{padding: 10cqw 3cqw;}
+
+
+#seat12.large article:not(.end){white-space: normal;}
+#seat12.large article.say p{white-space: normal;}
+@media (max-width: 365px){#seat12 .n,#seat12 .quote,#seat12 .prayer,#seat12 .verse,#seat12 .say p{white-space: normal;}
+#seat12 .heading h1{font-size: 8.5cqw;}}
+#seat12{background:var(--paper);container-type:inline-size}#seat12 .intro img{height:auto}#seat12 .intro small{display:block}#seat12 .intro div{flex:1}#seat12 .intro{white-space:pre-line}#seat12 #seatNotes{max-width:none}#seat12 #seatNotes a{text-decoration:underline}#seat12 .echo img:first-child{height:auto}#seat12 .say{line-height:normal}#seat12 .heading{font-weight:400}#seat12 .heading h1{font-weight:700}#seat12 .heading p{line-height:1.4} #seat12 #seatNotes cite{display:block} #seat12 .intro img{flex-shrink:0}
+</style>
+</head>
 <body>
 <div id="prog"></div><a id="fnext" href="#" style="display:none"></a>
 <div class="app wrap" id="app"></div>
-<script src="data.js?v=20261219f1"></script>
-<script src="data_en.js?v=20261219f1"></script>
-<script src="season.js?v=20261219f1"></script>
+<script src="data.js?v=20261219seat2"></script>
+<script src="data_en.js?v=20261219seat2"></script>
+<script src="season.js?v=20261219seat2"></script>
 <script>
 const webStorage=(()=>{try{return window.localStorage}catch{const m={};return {getItem:k=>m[k]??null,setItem:(k,v)=>{m[k]=String(v)},removeItem:k=>{delete m[k]}}}})();
 Object.assign(window.WEBTOON_EN.ui,{cont:n=>'Continue · Ep. '+n,cnt:n=>n+' eps',ep:n=>'Episode '+n,epShort:n=>'Ep. '+n});
@@ -281,7 +384,7 @@ function buildLang() {
   for (const n in K.episodes) {
     const k = K.episodes[n], e = EN.episodes[n];
     if (!e) continue;
-    eps[n] = { ...k, coverTitle: e.coverTitle, closing: e.closing, hook: e.hook, summary: e.summary,
+    eps[n] = { ...k, finale:e.finale, records:e.records, coverTitle: e.coverTitle, closing: e.closing, hook: e.hook, summary: e.summary,
       facts: k.facts && e.facts ? k.facts.map((b, i) => ({ ...b, ...(e.facts[i] || {}) })) : k.facts,
       blocks: k.blocks.map((b, i) => {
         const o = e.blocks[i]; if (!o) return b;
@@ -316,7 +419,7 @@ function renderHome() {
     <div class="cta"><a class="p" href="#ep-${firstReady}">${U.start}</a>${last && ready(last) ? `<a class="s" href="#ep-${last}">${U.cont(last)}</a>` : ''}</div>
     <div class="sec"><h2>${U.starterH}</h2><div class="sub">${U.starterSub}</div></div>
     <div class="chips">${W.starter.map(n => ready(n)
-      ? `<a class="chip" href="#ep-${n}"><img src="thumb_ep${String(n).padStart(2,'0')}.webp" alt=""><div class="n">${U.ep(n)}</div><div class="q">${W.titles[n]}</div></a>`
+      ? `<a class="chip" href="#ep-${n}"><img src="${Number(n)===12?'thumb_ep12seat.webp':'thumb_ep'+String(n).padStart(2,'0')+'.webp'}" alt=""><div class="n">${U.ep(n)}</div><div class="q">${W.titles[n]}</div></a>`
       : `<div class="chip off"><div class="n">${U.ep(n)} · ${U.soon}</div><div class="q">${W.titles[n]}</div></div>`).join('')}</div>
     <div class="sec"><h2>${U.tocH}</h2><div class="sub">${U.tocSub} · ${T().allSeasons}</div></div><div class="pbtnwrap"><button class="pbtn" onclick="shareProgress()">${PTT().btn}</button></div>`;
   h += seasonTOC();
@@ -325,12 +428,23 @@ function renderHome() {
   window.scrollTo(0, 0);
 }
 
+function seatResize(btn){
+  const root=document.getElementById('seat12');const ref=Array.from(root.children).find(el=>el.getBoundingClientRect().bottom>52);const top=ref?.getBoundingClientRect().top;
+  const big=root.classList.toggle('large');btn.setAttribute('aria-pressed',String(big));btn.textContent=(LANG==='en'?'A':'가')+(big?'−':'+');if(ref)window.scrollBy(0,ref.getBoundingClientRect().top-top);
+}
+function seatLanguage(){const root=document.getElementById('seat12'),children=[...root.children],idx=children.findIndex(el=>el.getBoundingClientRect().bottom>52),y=idx<0?0:children[idx].getBoundingClientRect().top,wasLarge=root.classList.contains('large'),records=root.querySelector('details').open,fromEnd=document.documentElement.scrollHeight-window.scrollY;
+  toggleLang();const next=document.getElementById('seat12');next.querySelector('details').open=records;if(wasLarge)seatResize(document.getElementById('resize12'));if(idx>=0)window.scrollBy(0,next.children[idx].getBoundingClientRect().top-y);else window.scrollTo(0,document.documentElement.scrollHeight-fromEnd);
+}
 function renderEp(n) {
   const ep = W.episodes[n];
   if (!ep) { location.hash = ''; return; }
   webStorage.setItem(lastKey, n); if (!CAPTURE) markRead(n);
   document.title = `${U.ep(n)} ${W.titles[n]} · ${LANG === 'en' ? 'Bethany Webtoon' : '베다니 웹툰'}`;
   let h = `<div class="bar" id="bar"><a class="btn" href="#">${U.back}</a><div class="t">${U.ep(n)}</div><div class="rt"><button class="lg" onclick="toggleLang()">${LANG === 'en' ? '한' : 'EN'}</button><button class="share" onclick="share(${n})">${U.share}</button></div></div>`;
+  if (n===12 && ep.finale) {
+    h = h.replace('onclick="toggleLang()"','onclick="seatLanguage()"').replace('<div class="rt">','<div class="rt"><button class="lg" id="resize12" onclick="seatResize(this)" aria-pressed="false" aria-label="'+(LANG==='en'?'Change text size':'글자 크기 조절')+'">'+(LANG==='en'?'A+':'가+')+'</button>');
+    h+='<section id="seat12">'+ep.finale+'<div id="seatNotes">'+ep.records+'</div></section>';
+  }
   for (const b of ep.blocks) {
     if(b===ep.blocks[1]) h+='<div class="note19">'+(LANG==='en'?'Illustrated history. Dialogue, thoughts and the present-day family are dramatized. See the records at the end.':'기록에 바탕을 둔 웹툰입니다. 말풍선과 속마음, 오늘의 가족 이야기는 극화했습니다. 실제 기록은 각 화 끝에서 확인할 수 있습니다.')+'</div>';
     if (b.cover) h += `<div class="panel cover${n===12?' finale':''}"><img src="${b.cover}" alt=""><div class="shade"></div><div class="t"><div class="eyebrow">${W.series}</div><div class="epno">${U.ep(n)}</div><div class="title">${nl(ep.coverTitle || W.titles[n])}</div></div></div>`;
@@ -343,10 +457,12 @@ function renderEp(n) {
     else if (b.chips) h += `<div class="info"><div class="it">${b.chips.label || U.flow}</div><div class="ih">${nl(b.chips.title)}</div><div class="chips2">${b.chips.items.map(t => `<span>${t}</span>`).join('<i>›</i>')}</div></div>`;
     else if (b.stat) h += `<div class="info"><div class="it">${b.stat.label || U.stat}</div><div class="stat"><div class="big">${b.stat.big}</div><div class="d">${nl(b.stat.d)}</div></div></div>`;
   }
-  if(n===12) h+='<div class="endstamp">'+(LANG==='en'?'THE END':'제4부 끝 · 완결')+'</div>';
+  if(n===12 && !ep.finale) h+='<div class="endstamp">'+(LANG==='en'?'THE END':'제4부 끝 · 완결')+'</div>';
   if (ep.summary) h += `<div class="sum"><div class="it">${U.sum}</div><ol>${ep.summary.map(s => `<li><span>${s}</span></li>`).join('')}</ol></div>`;
   const prev = n - 1, next = n + 1;
-  h += `<div class="closing">${nl(ep.closing)}</div>${epExtras(n)}${seasonGateNav(n)}<div class="nav">`;
+  if(!ep.finale) h += `<div class="closing">${nl(ep.closing)}</div>${epExtras(n)}`;
+  else h += `<div class="note19"><a href="${X.youtube}" target="_blank" rel="noopener">▶ ${T().yt}</a></div>`;
+  h += `${seasonGateNav(n)}<div class="nav">`;
   if (prev >= 1 && !CAPTURE) h += ready(prev) ? `<a href="#ep-${prev}"><div class="k">${U.prev}</div><div class="q">${U.ep(prev)}</div></a>` : `<span><div class="k">${U.prev}</div><div class="q">${U.ep(prev)}</div></span>`;
   const gate = false;
   if (next <= 12) h += ready(next) ? `<a href="#ep-${next}"${gate ? ' class="skipnext"' : ''}><div class="k">${gate ? T().justNext : U.next}</div><div class="q">${U.ep(next)} · ${W.titles[next]}</div>${ep.hook ? `<div class="h">${ep.hook}</div>` : ''}</a>` : `<span><div class="k">${U.nextSoon}</div><div class="q">${U.ep(next)} · ${W.titles[next]}</div>${ep.hook ? `<div class="h">${ep.hook}</div>` : ''}</span>`;
@@ -413,7 +529,7 @@ function seasonTOC() {
       const p = W.parts.find(pp => pp.eps.includes(k));
 
       const href = un ? `#ep-${k}` : `#lock-${s.n}-${k}`;
-      const th = `<img class="th" src="thumb_ep${String(k).padStart(2, '0')}.webp" alt="" loading="lazy" onerror="this.outerHTML='<span class=&quot;th ph&quot;>✦</span>'">`;
+      const th = `<img class="th" src="${Number(k)===12?'thumb_ep12seat.webp':'thumb_ep'+String(k).padStart(2,'0')+'.webp'}" alt="" loading="lazy" onerror="this.outerHTML='<span class=&quot;th ph&quot;>✦</span>'">`;
       h += ready(k) ? `<a class="ep-row${rd.includes(k) ? ' rd' : ''}" href="${href}">${th}<span class="mid"><span class="no">${U.epShort(k)}</span><span class="q">${W.titles[k]}</span></span><span class="tag new">${rd.includes(k) ? '✓' : U.read}</span></a>`
         : `<div class="ep-row off"><span class="th ph">✦</span><span class="mid"><span class="no">${U.epShort(k)}</span><span class="q">${W.titles[k]}</span></span><span class="tag">${U.soon}</span></div>`;
     }

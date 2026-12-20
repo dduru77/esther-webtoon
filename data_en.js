@@ -58,7 +58,7 @@ window.WEBTOON_EN = {
     "9": "A Korean Student in Baltimore",
     "10": "Sixteen Days",
     "11": "Home to Korea",
-    "12": "Those Who Owe a Debt of Light"
+    "12": "Who’s This Seat For?"
   },
   "episodes": {
     "1": {
@@ -2323,110 +2323,13 @@ window.WEBTOON_EN = {
       ]
     },
     "12": {
-      "coverTitle": "A Debt\nof Light",
-      "summary": [
-        "Sherwood Hall became a doctor and cared for people with tuberculosis. In December 1932 he launched Korea’s Christmas Seal campaign.",
-        "Yousan asked his readers to pray that he might live as William Hall had lived. Esther translated his words into English.",
-        "Rosetta Hall asked her readers, “Who will take up her work?”"
-      ],
-      "closing": "Who brought light into your life?\n<em>Whom could you sit beside today?</em>",
+      "coverTitle": "Who’s This Seat For?",
+      "summary": null,
+      "closing": "",
       "hook": "",
-      "blocks": [
-        null,
-        {
-          "narr": "“Pastor, what happened to the little boy?\nThe one who called her Aunt Esther?”"
-        },
-        null,
-        {
-          "narr": "The little boy at the lower left is\n<b>Sherwood Hall.</b>\n\nEsther and Yousan, Rosetta and her two children.\nFive lives in a single photograph."
-        },
-        {
-          "tag": "An illustrated house call"
-        },
-        {
-          "narr": "Esther, who cared for the sick, and Yousan,\nwho stood beside her, both died of tuberculosis.\n\nSherwood grew up to be a doctor.\nHe treated people with that very disease."
-        },
-        {
-          "tag": "December 1932 · Symbolic illustration"
-        },
-        {
-          "narr": "Sherwood Hall launched Korea’s\n<b>Christmas Seal campaign.</b>\n\nYou didn’t have to be a doctor to help.\nYou could buy a seal, put it on a letter,\nand help fund the fight against tuberculosis."
-        },
-        {
-          "bubbles": [
-            {
-              "t": "Then I could\nhelp, too?"
-            }
-          ]
-        },
-        {
-          "narr": "Ha-min looked up.\nThe pastor reached into his bag\nand took out a copy of an old letter."
-        },
-        {
-          "tag": "August 1897 · Liberty, New York"
-        },
-        {
-          "narr": "It was a tribute to William Hall.\n<b>Yousan wrote it. Esther translated it.</b>\n\nAt the end, Yousan had one request\nfor the people who would read it."
-        },
-        {
-          "narr": "<b>Would they pray for him</b>\nto live as Dr. Hall had lived?\n\n“People who read it…\nDoes that mean us, too?”"
-        },
-        null,
-        {
-          "narr": "Years later, Rosetta Hall told Esther’s story\nin a little book. Near the end,\nshe left her readers a question."
-        },
-        {
-          "narr": "<b>“Who will take up her work?”</b>\n\nRosetta Hall, in her booklet about Esther"
-        },
-        null,
-        {
-          "narr": "Ha-eun thought of someone\nshe had been worrying about.\n\n“Mom, remember the lady from church\nwho went to the hospital last week?\nWho’s going with her today?”"
-        },
-        null,
-        {
-          "narr": "“I’m not sure. Shall we call?”\n\n“Let me. She said the hardest part last time\nwas all the waiting.”"
-        },
-        {
-          "narrCard": "It’s Ha-eun from church.\n\nMay I come with you to your next appointment?\n\nI’d like to sit with you while you wait."
-        },
-        {
-          "narr": "Ha-min tugged at his sister’s sleeve.\n\n“Put my name on it, too.”"
-        },
-        null,
-        {
-          "narr": "One wrote the words.\nThe other carried them into another language.\n\nYears later, two more names stood together\nat the end of a little note.\n\n<b>With love, Ha-eun and Ha-min</b>"
-        }
-      ],
-      "facts": [
-        {
-          "stat": {
-            "label": "August 18, 1897 · Liberty, New York",
-            "big": "One tribute, <em>two voices</em>",
-            "d": "“From Mr. Yousan C. Pak, translated by Mrs. Pak”\nYousan’s closing request is paraphrased here.\nRosetta S. Hall, ed., The Life of Rev. William James Hall, M.D. (1897), 392–395."
-          }
-        },
-        {
-          "stat": {
-            "label": "A booklet by Rosetta Hall",
-            "big": "<em>Who</em> will take up her work?",
-            "d": "Hall called for more doctors to care for women and children.\nMrs. Esther Kim Pak, M.D.: Korea’s First Woman Doctor, 12-page Boston edition, 11–12."
-          }
-        },
-        {
-          "stat": {
-            "label": "December 1932 · Korean National Tuberculosis Association",
-            "big": "A letter and <em>a seal</em>",
-            "d": "Sherwood Hall launched the campaign to raise awareness and fund care. The seal in the illustration is symbolic, not a replica. The story does not assign Sherwood a specific vow or place at the time of Esther’s death."
-          }
-        },
-        {
-          "stat": {
-            "label": "A note to readers",
-            "big": "<em>Ha-eun and Ha-min</em> today",
-            "d": "The family, pastor and message to a church member are fictional. The photographs come from the research collection. The illustrations of the house call and summer in Liberty revisit earlier episodes."
-          }
-        }
-      ]
+      "blocks": [],
+      "finale": "<figure id=\"cover\"><img class=\"\" src=\"ep12_seat_cover.jpg\" alt=\"Yeo-seon and Esther sitting side by side in the lamplight\" width=\"1122\" height=\"1402\" decoding=\"async\"><div class=\"heading\"><span>EPISODE 12　·　FINALE</span><h1>Who’s This Seat For?</h1><p>A Debt of Light</p></div></figure><div class=\"intro\"><img class=\"\" src=\"real_ep08.jpg\" alt=\"The photograph from Episode 11\" width=\"550\" height=\"639\" decoding=\"async\"><div><small>From Episode 11 · Ha-min</small>“What did the little boy in the photograph\ngrow up to be?”</div></div><figure class=\"\"><img class=\"\" src=\"ep11_modern.jpg\" alt=\"Ha-min and Ha-eun sit with their pastor in the cemetery.\" width=\"1080\" height=\"608\" decoding=\"async\"></figure><article class=\"say w0\"><span class=\"tag\">Pastor</span><p>Sherwood became a doctor, too. He came back to Korea to care for people with tuberculosis.</p></article><article class=\"say w1\"><span class=\"tag\">Ha-min</span><p>Tuberculosis? The illness Aunt Esther and Uncle Yeo-seon had?</p></article><article class=\"say w0\"><span class=\"tag\">Pastor</span><p>Yes. And when Sherwood was still a little boy, there were people praying he would come back to Korea.</p></article><article class=\"label\">The life of William Hall, published in 1897 · p. 392</article><figure class=\"document\"><img class=\"\" src=\"ep12_page392.jpg\" alt=\"Page 392. A prayer for Sherwood is followed by the heading for Yeo-seon’s tribute and the translation credit.\" width=\"724\" height=\"399\" decoding=\"async\"></figure><article class=\"quote\">“… we pray earnestly for the only son to grow up like his dear father, and come to our country and take up his father’s work.”<span class=\"by\">O Syok-Hyong · A prayer for Sherwood · p. 392</span></article><article class=\"n\">Just below that prayer, Ha-min recognized a name.\n\n<b>Yeo-seon Pak.</b>\n\nHe had written a tribute to Sherwood’s father, William Hall. He, too, ended with a request for prayer.</article><figure class=\"\"><img class=\"\" src=\"ep09_summer.jpg\" alt=\"An illustration of Yeo-seon writing and Esther translating.\" width=\"1080\" height=\"608\" decoding=\"async\"></figure><article class=\"quote\">“O how much I would like to live like him. I ask the prayers of the readers of this book that I may live such a life as Dr. Hall did.”<span class=\"by\">Yeo-seon Pak · August 18, 1897</span></article><article class=\"say w2\"><span class=\"tag\">Ha-eun</span><p>Pastor, there’s another name right under his.</p></article><article class=\"say w0\"><span class=\"tag\">Pastor</span><p>Yes. Yeo-seon wrote in Korean, and his wife Esther translated it into English. Would you read what he wrote about her?</p></article><figure class=\"\"><img class=\"\" src=\"ep05_bible.jpg\" alt=\"The couple reading Scripture by lamplight.\" width=\"1080\" height=\"608\" decoding=\"async\"></figure><article class=\"quote\">“She read the Bible and prayed with me, and has taught me many lessons of patience and self-denial.”<span class=\"by\">Yeo-seon on his wife · Translated by Esther</span></article><article class=\"say w2\"><span class=\"tag\">Ha-eun</span><p>But you told us it was her husband who helped her go to school.</p></article><article class=\"say w1\"><span class=\"tag\">Ha-min</span><p>And Uncle Yeo-seon says Aunt Esther was the one who taught him.</p></article><figure class=\"tall\"><img class=\"\" src=\"ep09_night.jpg\" alt=\"Esther keeping watch beside her husband.\" width=\"1080\" height=\"1350\" decoding=\"async\"></figure><article class=\"n\">When Yeo-seon fell ill, Esther studied medicine by day and nursed him by night.</article><figure class=\"\"><img class=\"\" src=\"ep11_itinerate.jpg\" alt=\"Esther travelling through the snow to visit patients.\" width=\"1080\" height=\"608\" decoding=\"async\"></figure><article class=\"n\">Back in Korea, when patients could not make the long journey to the hospital, Esther made the journey to them.</article><article class=\"label\">Back at Lorraine Park Cemetery, Baltimore</article><figure class=\"\"><img class=\"\" src=\"ep09_modern.jpg\" alt=\"Ha-min, Ha-eun and the pastor bend over the old stone.\" width=\"1080\" height=\"608\" decoding=\"async\"></figure><article class=\"n\">Ha-min knelt again by the stone he had struggled to read.\n\nThis time, a single word beneath the name caught his eye.\n\n<b>“I.”</b></article><figure class=\"stone\"><img class=\"\" src=\"real_ep10.jpg\" alt=\"Original photograph of Yeo-seon’s gravestone with words from Matthew 25:35.\" width=\"1080\" height=\"1440\" decoding=\"async\"></figure><article class=\"quote\">I WAS A STRANGER\nAND YE TOOK ME IN.<span class=\"by\">Inscription · Matthew 25:35</span></article><article class=\"say w1\"><span class=\"tag\">Ha-min</span><p>Pastor, is Yeo-seon the “I” on the stone?</p></article><article class=\"say w0\"><span class=\"tag\">Pastor</span><p>It’s Jesus speaking. The people in the story wondered about that, too. They asked when they had ever welcomed him as a stranger.</p></article><article class=\"say w1\"><span class=\"tag\">Ha-min</span><p>What did Jesus say?</p></article><article class=\"verse\">Jesus told them that whatever they had done for one of the least of his brothers and sisters, <b>they had done for him.</b><span class=\"by\">Matthew 25:40 · paraphrase</span></article><article class=\"n\">Ha-min looked at the stone again.\n\n<b>A STRANGER.</b>\n\nSomeone he didn’t know.</article><article class=\"say w1\"><span class=\"tag\">Ha-min</span><p>Ha-eun, remember my backpack last Sunday?</p></article><article class=\"label\">The previous Sunday　·　After worship</article><figure class=\"memory\"><img class=\"\" src=\"ep12_scene0.jpg\" alt=\"A navy backpack on a wooden chair.\" width=\"834\" height=\"468\" decoding=\"async\"></figure><article class=\"say w3\"><span class=\"tag\">The boy</span><p>Can I sit here?</p></article><article class=\"say w1\"><span class=\"tag\">Ha-min</span><p>My friend’s coming.</p></article><article class=\"n\">The boy carried his tray away.</article><figure class=\"\"><img class=\"\" src=\"ep07_modern.jpg\" alt=\"Ha-min, his pastor and Ha-eun on the cemetery bench.\" width=\"1080\" height=\"608\" decoding=\"async\"></figure><article class=\"say w2\"><span class=\"tag\">Ha-eun</span><p>But nobody sat next to you that day.</p></article><article class=\"say w1\"><span class=\"tag\">Ha-min</span><p>I know. Nobody was coming.\nI just… didn’t want to eat with someone I didn’t know.</p></article><article class=\"pause\">That night, Ha-min prayed, too.</article><article class=\"prayer\">“Lord, if he comes back on Sunday,\nplease help me speak to him first.”</article><article class=\"label\">The following Sunday　·　The fellowship hall</article><figure class=\"\"><img class=\"\" src=\"ep12_scene1.jpg\" alt=\"A boy in a rust-colored sweater looking for a seat.\" width=\"834\" height=\"468\" decoding=\"async\"></figure><article class=\"say w1\"><span class=\"tag\">Ha-min</span><p>Hey, wait!</p></article><figure class=\"\"><img class=\"\" src=\"ep12_scene2.jpg\" alt=\"Ha-min lifts his bag off the chair to welcome the boy.\" width=\"834\" height=\"468\" decoding=\"async\"></figure><article class=\"say w1\"><span class=\"tag\">Ha-min</span><p>I lied to you last week.\nI’m sorry. Will you eat with me today?</p></article><article class=\"say w3\"><span class=\"tag\">The boy</span><p>Sure.</p></article><article class=\"say w1\"><span class=\"tag\">Ha-min</span><p>I’m Ha-min. What’s your name?</p></article><article class=\"say w4\"><span class=\"tag\">Min-woo</span><p>Min-woo.</p></article><article class=\"later\">One more week passed.</article><figure class=\"return\"><img class=\"\" src=\"ep12_scene0.jpg\" alt=\"The backpack is back on the very same chair.\" width=\"834\" height=\"468\" decoding=\"async\"></figure><article class=\"say w2\"><span class=\"tag\">Ha-eun</span><p>Ha-min, who’s this seat for?</p></article><article class=\"end\">“My friend’s coming.”<span class=\"by\">HA-MIN</span></article><figure class=\"echo\"><img class=\"\" src=\"ep12_seat_cover.jpg\" alt=\"Yeo-seon and Esther sitting side by side\" width=\"1122\" height=\"1402\" decoding=\"async\"><img class=\"\" src=\"ep12_scene3.jpg\" alt=\"The backpack on the floor, Ha-min and Min-woo side by side\" width=\"834\" height=\"468\" decoding=\"async\"></figure><div class=\"finish\">Esther Pak　·　The End</div>",
+      "records": "<details><summary>The records behind the story</summary><section><h3>A tribute in two voices</h3><p>The prayer at the top of page 392 concludes a separate contribution signed O Syok-Hyong. Yeo-seon’s tribute begins just below it. Yeo-seon Pak wrote his tribute to William Hall in Liberty on August 18, 1897. Esther translated it from Korean into English. The Korean edition of this episode translates the printed English; it does not claim to reproduce the original Korean manuscript.</p><cite>Rosetta S. Hall, ed., The Life of Rev. William James Hall, M.D. (New York: Eaton &amp; Mains, 1897), 392–395, esp. 394–395.</cite></section><section><h3>Work and care</h3><p>Hall describes Yeo-seon saving toward Esther’s medical education on page 207. Lewis recalls her studies by day and her care for her husband by night.</p><cite>Hall, Life of Rev. William James Hall, 207; W. Milton Lewis, Maryland Medical Journal 50, no. 10 (October 1907): 388–389.</cite></section><section><h3>The boy and the stone</h3><p>Sherwood Hall grew up to care for tuberculosis patients and launched Korea’s Christmas Seal campaign in 1932. The original stone at Lorraine Park Cemetery, Baltimore, marks Yeo-seon’s grave. We do not identify the person who chose the inscription. Esther’s burial place is unconfirmed.</p><cite></cite><a href=\"https://loveseal.knta.or.kr/christmas/business_introduce.html\" target=\"_blank\" rel=\"noopener\">Korean National Tuberculosis Association</a></section><section><h3>History and imagination</h3><p>The gravestone and family photographs are archival images. The cover imagines the couple side by side to represent their shared work, not a documented sitting. The pastor, children and fellowship hall story are fictional. The English reading quotes the stone and paraphrases the Gospel passage.</p><cite></cite></section></details>"
     }
   }
 };

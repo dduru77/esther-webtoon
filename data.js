@@ -59,7 +59,7 @@ window.WEBTOON = {
     "9": "볼티모어의 조선 유학생",
     "10": "16일",
     "11": "다시 조선으로",
-    "12": "빛의 빚을 진 사람들"
+    "12": "여기 누구 자리야?"
   },
   "episodes": {
     "1": {
@@ -3322,140 +3322,13 @@ window.WEBTOON = {
       ]
     },
     "12": {
-      "coverTitle": "빛의 빚을\n진 사람들",
-      "summary": [
-        "결핵으로 두 사람을 잃은 셔우드 홀은 의사가 되어 결핵 환자들을 돌봤습니다. 1932년 12월에는 조선에서 크리스마스 씰 모금을 시작했습니다.",
-        "박여선은 자신도 윌리엄 홀처럼 살 수 있도록 기도를 부탁했습니다. 그 글을 영어로 옮긴 이는 아내 박에스더였습니다.",
-        "로제타 홀은 에스더의 이야기를 쓴 뒤 독자에게 물었습니다. “누가 그 일을 이어 가겠습니까?”"
-      ],
-      "closing": "우리는 누구에게 빛을 받았나요?\n오늘은 누구의 곁에\n<em>앉아 드릴까요?</em>",
+      "coverTitle": "여기 누구 자리야?",
+      "summary": null,
+      "closing": "",
       "hook": "",
-      "blocks": [
-        {
-          "cover": "ep12_cover.jpg"
-        },
-        {
-          "narr": "“목사님, 그 아이는요?\n에스더 이모를 부르던 아이요.”"
-        },
-        {
-          "img": "ep12_family.jpg",
-          "h": 1255
-        },
-        {
-          "narr": "사진 왼쪽 아래에 서 있는 아이가\n<b>셔우드 홀</b>입니다.\n\n에스더와 여선, 로제타와 두 아이.\n다섯 사람이 한 장의 사진에 남았습니다."
-        },
-        {
-          "img": "ep11_housecall.jpg",
-          "h": 1350,
-          "tag": "에스더의 왕진을 그린 장면"
-        },
-        {
-          "narr": "환자의 이마에 손을 얹어 주던 에스더도,\n그 곁을 지킨 여선도\n결핵으로 세상을 떠났습니다.\n\n훗날 의사가 된 셔우드는\n바로 그 병을 앓는 사람들을 돌봤습니다."
-        },
-        {
-          "img": "ep12_seal.jpg",
-          "h": 870,
-          "tag": "1932년 12월 · 상징 그림"
-        },
-        {
-          "narr": "셔우드 홀은 조선에서\n<b>크리스마스 씰 모금</b>을 시작했습니다.\n\n의사가 아닌 사람도 편지 한 통에\n작은 씰을 붙여 결핵과 싸우는 이웃을\n도울 수 있게 된 겁니다."
-        },
-        {
-          "img": "ep06_modern.jpg",
-          "h": 608,
-          "bubbles": [
-            {
-              "t": "그럼 저도\n할 수 있겠네요?",
-              "x": 155,
-              "y": 35,
-              "tx": "42%",
-              "fs": 32
-            }
-          ]
-        },
-        {
-          "narr": "하민이가 물었습니다.\n목사님은 가방에서\n오래된 글 한 편을 꺼냈습니다."
-        },
-        {
-          "img": "ep09_summer.jpg",
-          "h": 608,
-          "tag": "1897년 8월 · 리버티"
-        },
-        {
-          "narr": "윌리엄 홀을 기억하며 쓴 글입니다.\n<b>박여선이 쓰고 박에스더가 옮겼습니다.</b>\n\n여선은 마지막에 글을 읽을 사람들에게\n한 가지를 부탁했습니다."
-        },
-        {
-          "narr": "그도 홀 의사처럼 살아갈 수 있도록\n<b>기도해 달라는 부탁이었습니다.</b>\n\n“이 글을 읽을 사람들이면…\n우리도 거기 들어가요?”"
-        },
-        {
-          "img": "ep12_pair.jpg",
-          "h": 1253
-        },
-        {
-          "narr": "훗날 로제타 홀은 에스더의 이야기를\n작은 책에 담았습니다.\n그 책 끝에도 물음 하나가 남아 있습니다."
-        },
-        {
-          "narr": "<b>“누가 그 일을 이어 가겠습니까?”</b>\n\nWho will take up her work?\n로제타 홀, 박에스더 전기 소책자"
-        },
-        {
-          "img": "ep10_modern.jpg",
-          "h": 608
-        },
-        {
-          "narr": "하은이는 아까부터 마음에 걸리던\n한 분을 떠올렸습니다.\n\n“엄마, 지난주에 병원에 가셨던 권사님이요.\n오늘은 누가 같이 가세요?”"
-        },
-        {
-          "img": "ep08_modern.jpg",
-          "h": 608
-        },
-        {
-          "narr": "“글쎄. 전화해 볼까?”\n\n“제가 할래요.\n지난번엔 기다리는 시간이\n제일 길다고 하셨거든요.”"
-        },
-        {
-          "letter": true,
-          "narrCard": "권사님, 저 하은이에요.\n\n다음에 병원 가실 때\n제가 같이 가도 될까요?\n\n기다리시는 동안\n옆에 앉아 있고 싶어요."
-        },
-        {
-          "narr": "하민이가 누나의 소매를 당겼습니다.\n\n“누나, 내 이름도 써 줘.”"
-        },
-        {
-          "img": "ep05_modern.jpg",
-          "h": 608
-        },
-        {
-          "narr": "한 사람은 글을 쓰고,\n한 사람은 그 글을 옮겼습니다.\n\n오랜 세월이 지나\n짧은 안부 끝에 또 두 이름이 나란히 섰습니다.\n\n<b>하은, 하민 드림</b>"
-        }
-      ],
-      "facts": [
-        {
-          "stat": {
-            "label": "1897년 8월 18일 · 뉴욕주 리버티",
-            "big": "한 편의 글, <em>두 사람</em>",
-            "d": "“From Mr. Yousan C. Pak, translated by Mrs. Pak”\n박여선의 추모글은 아내가 영어로 옮긴 글로 남아 있습니다. 마지막 부탁은 뜻을 풀어 썼습니다.\nRosetta S. Hall, ed., The Life of Rev. William James Hall, M.D. (1897), 392–395."
-          }
-        },
-        {
-          "stat": {
-            "label": "로제타 홀의 작은 책",
-            "big": "<em>누가</em> 그 일을 이어 가겠습니까?",
-            "d": "“Who will take up her work?”\n로제타 홀은 아픈 여성과 아이들에게 의사가 더 필요하다고 호소했습니다.\nMrs. Esther Kim Pak, M.D.: Korea’s First Woman Doctor, 보스턴 간행 12쪽판, 11–12쪽. 한글은 새로 옮겼습니다."
-          }
-        },
-        {
-          "stat": {
-            "label": "1932년 12월 · 대한결핵협회 모금사업 연혁",
-            "big": "한 통의 편지와 <em>씰</em>",
-            "d": "셔우드 홀은 결핵을 알리고 치료 사업을 돕기 위해 모금을 시작했습니다. 그림은 실제 초판 씰을 재현한 것이 아닙니다. 셔우드가 언제 어디서 어떤 말을 했는지는 극화하지 않았습니다."
-          }
-        },
-        {
-          "stat": {
-            "label": "작품을 마치며",
-            "big": "<em>하은과 하민</em>의 오늘",
-            "d": "묘역을 찾은 가족과 목사님, 권사님께 보낸 안부는 오늘의 우리를 위해 만든 이야기입니다. 사진은 소장 자료이며 환자를 돌보는 모습과 리버티의 여름은 앞선 화의 삽화를 다시 펼쳐 본 것입니다."
-          }
-        }
-      ]
+      "blocks": [],
+      "finale": "<figure id=\"cover\"><img class=\"\" src=\"ep12_seat_cover.jpg\" alt=\"저녁 등불 아래 나란히 앉은 박여선과 박에스더\" width=\"1122\" height=\"1402\" decoding=\"async\"><div class=\"heading\"><span>제12화　·　마지막 이야기</span><h1>여기 누구 자리야?</h1><p>빛의 빚을 진 사람들</p></div></figure><div class=\"intro\"><img class=\"\" src=\"real_ep08.jpg\" alt=\"11화 마지막의 부부와 홀 가족 사진\" width=\"550\" height=\"639\" decoding=\"async\"><div><small>11화 마지막 장면 · 하민</small>“사진 속 저 아이는\n어떤 어른이 되었을까요?”</div></div><figure class=\"\"><img class=\"\" src=\"ep11_modern.jpg\" alt=\"묘역에서 목사님 곁에 앉은 하민과 하은\" width=\"1080\" height=\"608\" decoding=\"async\"></figure><article class=\"say w0\"><span class=\"tag\">목사님</span><p>셔우드도 의사가 됐단다. 조선에 돌아와서 결핵 환자들을 돌봤어.</p></article><article class=\"say w1\"><span class=\"tag\">하민</span><p>결핵이요? 에스더 이모랑 여선 이모부가 앓았던 그 병이요?</p></article><article class=\"say w0\"><span class=\"tag\">목사님</span><p>그래. 그런데 셔우드가 저렇게 어릴 때, 그 아이가 다시 조선에 오기를 기도한 사람들이 있었단다.</p></article><article class=\"label\">1897년에 나온 윌리엄 홀의 전기 · 392쪽</article><figure class=\"document\"><img class=\"\" src=\"ep12_page392.jpg\" alt=\"1897년 홀 전기 392쪽 발췌. 셔우드를 위한 기도 아래 박여선의 이름과 아내의 번역자 표기가 있다.\" width=\"724\" height=\"399\" decoding=\"async\"></figure><article class=\"quote\">“또 그 외아들이 사랑하는 아버지를 닮아 자라서\n우리나라에 와 아버지의 일을 이어 가기를\n우리는 간절히 기도합니다.”<span class=\"by\">O Syok-Hyong · 셔우드를 위한 기도 · 392쪽</span></article><article class=\"n\">그 기도 바로 아래,\n하민이 눈에 익은 이름이 보였습니다.\n\n<b>박여선.</b>\n\n셔우드의 아버지 윌리엄 홀을 기리며\n그도 글 한 편을 남겼습니다.\n그 글 역시 기도 부탁으로 끝납니다.</article><figure class=\"\"><img class=\"\" src=\"ep09_summer.jpg\" alt=\"글을 쓰는 박여선과 영어로 옮기는 박에스더를 그린 삽화\" width=\"1080\" height=\"608\" decoding=\"async\"></figure><article class=\"quote\">“아, 나도 얼마나 그분처럼 살고 싶은지요.\n이 책을 읽는 분들께 부탁드립니다.\n저도 홀 선생님처럼 살 수 있도록\n기도해 주십시오.”<span class=\"by\">박여선 · 1897년 8월 18일</span></article><article class=\"say w2\"><span class=\"tag\">하은</span><p>그런데 목사님, 박여선 선생님 이름 밑에 또 한 분이 계세요.</p></article><article class=\"say w0\"><span class=\"tag\">목사님</span><p>그래. 박여선 선생님이 한글로 쓴 글을 아내인 에스더가 영어로 옮겼어. 그 글에 아내 이야기도 나오는데, 한번 읽어 볼래?</p></article><figure class=\"\"><img class=\"\" src=\"ep05_bible.jpg\" alt=\"등불 아래서 성경을 읽는 부부의 삽화\" width=\"1080\" height=\"608\" decoding=\"async\"></figure><article class=\"quote\">“아내는 나와 함께 성경을 읽고 기도했습니다.\n또 인내와 자기 부인을\n내게 많이 가르쳐 주었습니다.”<span class=\"by\">박여선의 회고 · 박에스더 영어 번역 · 394쪽</span></article><article class=\"say w2\"><span class=\"tag\">하은</span><p>아내가 공부할 수 있게 도와준 건\n남편이라고 하셨잖아요.</p></article><article class=\"say w1\"><span class=\"tag\">하민</span><p>그런데 여선 이모부는 자기가 에스더 이모한테 배웠대요.</p></article><figure class=\"tall\"><img class=\"\" src=\"ep09_night.jpg\" alt=\"의학 공부를 하며 남편 곁을 지킨 에스더\" width=\"1080\" height=\"1350\" decoding=\"async\"></figure><article class=\"n\">남편이 병들자, 에스더는\n낮에는 의학을 공부하고\n밤에는 남편을 돌봤습니다.</article><figure class=\"\"><img class=\"\" src=\"ep11_itinerate.jpg\" alt=\"환자를 찾아 겨울 산길을 가는 의사 박에스더의 삽화\" width=\"1080\" height=\"608\" decoding=\"async\"></figure><article class=\"n\">조선으로 돌아온 뒤에는\n병원까지 올 수 없는 이들을 찾아\n에스더가 그 먼 길을 갔습니다.</article><article class=\"label\">다시, 볼티모어의 로레인 파크 묘지</article><figure class=\"\"><img class=\"\" src=\"ep09_modern.jpg\" alt=\"옛 묘비 앞에 쪼그려 앉은 하민과 목사님, 하은\" width=\"1080\" height=\"608\" decoding=\"async\"></figure><article class=\"n\">하민이는 처음에 더듬더듬 읽었던\n그 묘비 앞에 다시 앉았습니다.\n\n이번에는 이름 아래 새겨진\n<b>‘나’</b>라는 말에 눈이 멈췄습니다.</article><figure class=\"stone\"><img class=\"\" src=\"real_ep10.jpg\" alt=\"박여선의 옛 묘비 원본 사진. 마태복음 25장 35절의 영문이 새겨져 있다.\" width=\"1080\" height=\"1440\" decoding=\"async\"></figure><article class=\"quote\">I WAS A STRANGER\nAND YE TOOK ME IN.\n\n“나그네 되었을 때에 영접하였고”<span class=\"by\">마태복음 25:35 중에서 · 개역개정</span></article><article class=\"say w1\"><span class=\"tag\">하민</span><p>목사님, 여기서 ‘나’는 박여선 선생님이에요?</p></article><article class=\"say w0\"><span class=\"tag\">목사님</span><p>여기서 ‘나’는 예수님이셔. 사람들도 궁금했나 봐. 언제 우리가 나그네로 오신 주님을 맞아 드렸느냐고 여쭤봤거든.</p></article><article class=\"say w1\"><span class=\"tag\">하민</span><p>예수님이 뭐라고 하셨어요?</p></article><article class=\"verse\">“너희가 여기 내 형제 중에\n지극히 작은 자 하나에게 한 것이\n<b>곧 내게 한 것이니라</b>”<span class=\"by\">마태복음 25:40 중에서 · 개역개정</span></article><article class=\"n\">하민이는 묘비를 다시 보았습니다.\n\n<b>A STRANGER.</b>\n\n처음 보는 사람.</article><article class=\"say w1\"><span class=\"tag\">하민</span><p>누나, 지난주에 내 옆에 있던 가방 기억나?</p></article><article class=\"label\">지난 주일　·　예배 후 친교실</article><figure class=\"memory\"><img class=\"\" src=\"ep12_scene0.jpg\" alt=\"나무 의자를 차지한 남색 가방\" width=\"834\" height=\"468\" decoding=\"async\"></figure><article class=\"say w3\"><span class=\"tag\">처음 본 아이</span><p>여기 앉아도 돼?</p></article><article class=\"say w1\"><span class=\"tag\">하민</span><p>여기 친구 올 거야.</p></article><article class=\"n\">그 아이는 식판을 들고\n다른 자리로 갔습니다.</article><figure class=\"\"><img class=\"\" src=\"ep07_modern.jpg\" alt=\"묘지 벤치에 앉은 하민과 목사님, 하은\" width=\"1080\" height=\"608\" decoding=\"async\"></figure><article class=\"say w2\"><span class=\"tag\">하은</span><p>그런데 그날 네 옆엔 아무도 안 앉았잖아.</p></article><article class=\"say w1\"><span class=\"tag\">하민</span><p>응. 올 사람 없었어.\n그냥… 모르는 애랑 먹기 싫었어.</p></article><article class=\"pause\">그날 밤, 하민이도 기도했습니다.</article><article class=\"prayer\">“주님, 그 아이가 주일에 또 오면\n제가 먼저 말을 걸 수 있게 해 주시옵소서.”</article><article class=\"label\">다음 주일　·　친교실 입구</article><figure class=\"\"><img class=\"\" src=\"ep12_scene1.jpg\" alt=\"식판을 들고 주위를 살피는 주황색 옷의 아이\" width=\"834\" height=\"468\" decoding=\"async\"></figure><article class=\"say w1\"><span class=\"tag\">하민</span><p>저기, 잠깐만!</p></article><figure class=\"\"><img class=\"\" src=\"ep12_scene2.jpg\" alt=\"하민이가 옆자리의 가방을 들어 올리며 아이를 맞이한다.\" width=\"834\" height=\"468\" decoding=\"async\"></figure><article class=\"say w1\"><span class=\"tag\">하민</span><p>지난주에 내가 거짓말했어.\n미안해. 오늘은 나랑 같이 먹을래?</p></article><article class=\"say w3\"><span class=\"tag\">처음 본 아이</span><p>응.</p></article><article class=\"say w1\"><span class=\"tag\">하민</span><p>난 하민이야. 너는?</p></article><article class=\"say w4\"><span class=\"tag\">민우</span><p>민우.</p></article><article class=\"later\">그리고 한 주가 더 지났습니다.</article><figure class=\"return\"><img class=\"\" src=\"ep12_scene0.jpg\" alt=\"같은 의자 위에 다시 놓인 가방\" width=\"834\" height=\"468\" decoding=\"async\"></figure><article class=\"say w2\"><span class=\"tag\">하은</span><p>하민아, 여기 누구 자리야?</p></article><article class=\"end\">“여기 친구 올 거야.”<span class=\"by\">하민</span></article><figure class=\"echo\"><img class=\"\" src=\"ep12_seat_cover.jpg\" alt=\"나란히 앉은 박여선과 박에스더\" width=\"1122\" height=\"1402\" decoding=\"async\"><img class=\"\" src=\"ep12_scene3.jpg\" alt=\"가방은 바닥에, 하민과 민우는 나란히\" width=\"834\" height=\"468\" decoding=\"async\"></figure><div class=\"finish\">조선의 별, 박에스더　·　완결</div>",
+      "records": "<details><summary>기록과 창작을 구분해 읽기</summary><section><h3>부부가 남긴 글</h3><p>392쪽 위의 기도는 O Syok-Hyong이 쓴 글의 끝부분입니다. 바로 아래에서 박여선의 글이 시작됩니다. 두 글의 저자는 다릅니다. 1897년 8월 18일 리버티에서 박여선이 윌리엄 홀을 기리며 쓴 회고입니다. 박에스더가 한글에서 영어로 옮겼습니다. 박여선의 글에서 인용한 두 대목은 당시 인쇄된 영문을 바탕으로 새로 옮겼습니다. 당시의 한글 원고 자체를 인용한 것은 아닙니다.</p><cite>Rosetta S. Hall, ed., The Life of Rev. William James Hall, M.D. (New York: Eaton &amp; Mains, 1897), 392–395, esp. 394–395.</cite></section><section><h3>박여선의 저축과 박에스더의 간호</h3><p>박여선이 아내의 의학 공부 준비를 도우려고 돈을 모은 일은 홀 전기 207쪽에, 에스더가 낮에는 공부하고 밤에는 남편을 간호한 일은 루이스의 회고에 나옵니다.</p><cite>Hall, Life of Rev. William James Hall, 207; W. Milton Lewis, Maryland Medical Journal 50, no. 10 (October 1907): 388–389.</cite></section><section><h3>사진 속 소년과 묘비</h3><p>11화 사진 속 셔우드 홀은 훗날 결핵 환자를 돌봤고 1932년 조선에서 크리스마스 씰 모금을 시작했습니다. 볼티모어 로레인 파크의 옛 비석은 박여선의 묘비입니다. 새긴 이나 구절을 택한 사람은 단정하지 않았습니다. 박에스더의 장지는 아직 확인되지 않았습니다.</p><cite></cite><a href=\"https://loveseal.knta.or.kr/christmas/business_introduce.html\" target=\"_blank\" rel=\"noopener\">대한결핵협회 · 크리스마스 씰 모금사업</a></section><section><h3>실제 기록과 창작</h3><p>박여선의 묘비 사진과 11화의 가족사진, 홀 전기 392쪽 발췌는 실제 자료입니다. 나란히 앉은 부부의 모습은 두 사람이 함께 남긴 글에서 착안한 상징적 삽화입니다. 박여선이 글을 쓸 때 에스더가 바로 옆에 앉아 있었다는 뜻은 아닙니다. 목사님과 아이들, 친교실 이야기는 오늘의 독자를 위한 창작입니다. 성경 인용은 개역개정입니다.</p><cite></cite></section></details>"
     }
   }
 };
